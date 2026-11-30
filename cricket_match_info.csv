@@ -5581,6 +5581,15 @@ match_id,date,format,team1,team2,venue
 1559566,2026-10-31,ODI,Netherlands,United Arab Emirates,"ICC Academy, Dubai"
 1558235,2026-11-01,ODI,Ireland,Namibia,"High Performance Oval, Windhoek"
 1559567,2026-11-02,ODI,Oman,Netherlands,"ICC Academy, Dubai"
+1539437,2026-11-04,ODI,New Zealand,India,"Eden Park, Auckland"
+1559568,2026-11-04,ODI,United Arab Emirates,Oman,"ICC Academy, Dubai"
+1539438,2026-11-07,ODI,New Zealand,India,"Hnry Stadium, Wellington"
+1528703,2026-11-13,ODI,England,Australia,Perth Stadium
+1539440,2026-11-13,ODI,New Zealand,India,"Bay Oval, Mount Maunganui"
+1528704,2026-11-15,ODI,England,Australia,Adelaide Oval
+1539441,2026-11-15,ODI,India,New Zealand,"Bay Oval, Mount Maunganui"
+1528705,2026-11-18,ODI,England,Australia,"Bellerive Oval, Hobart"
+1562348,2026-11-22,ODI,United Arab Emirates,Nepal,University of Doha for Science and Technology
 959175,2016-02-04,PSL,Islamabad United,Quetta Gladiators,Dubai International Cricket Stadium
 959177,2016-02-05,PSL,Lahore Qalandars,Karachi Kings,Dubai International Cricket Stadium
 959179,2016-02-05,PSL,Peshawar Zalmi,Islamabad United,Dubai International Cricket Stadium
@@ -11614,6 +11623,62 @@ match_id,date,format,team1,team2,venue
 1539434,2026-10-27,T20I,New Zealand,India,"Hnry Stadium, Wellington"
 1539435,2026-10-30,T20I,New Zealand,India,"Eden Park, Auckland"
 1539436,2026-11-01,T20I,India,New Zealand,"Seddon Park, Hamilton"
+1560718,2026-11-06,T20I,Namibia,Uganda,Entebbe Cricket Oval
+1560719,2026-11-06,T20I,Rwanda,United States of America,Entebbe Cricket Oval
+1560720,2026-11-07,T20I,Namibia,United States of America,Entebbe Cricket Oval
+1560721,2026-11-07,T20I,Uganda,Rwanda,Entebbe Cricket Oval
+1560722,2026-11-08,T20I,Namibia,Rwanda,Entebbe Cricket Oval
+1560723,2026-11-08,T20I,United States of America,Uganda,Entebbe Cricket Oval
+1560724,2026-11-10,T20I,Rwanda,United States of America,Entebbe Cricket Oval
+1560725,2026-11-10,T20I,Namibia,Uganda,Entebbe Cricket Oval
+1560726,2026-11-11,T20I,Rwanda,Uganda,Entebbe Cricket Oval
+1560727,2026-11-11,T20I,Namibia,United States of America,Entebbe Cricket Oval
+1557543,2026-11-12,T20I,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman"
+1557544,2026-11-12,T20I,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman"
+1557545,2026-11-12,T20I,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman"
+1557546,2026-11-12,T20I,Thailand,Netherlands,"Seven Districts Sports Club, Ajman"
+1560728,2026-11-12,T20I,Uganda,United States of America,Entebbe Cricket Oval
+1560729,2026-11-12,T20I,Namibia,Rwanda,Entebbe Cricket Oval
+1557547,2026-11-13,T20I,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman"
+1557548,2026-11-13,T20I,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman"
+1557549,2026-11-13,T20I,Pakistan,Thailand,"Karwan Sports Club Cricket Ground, Ajman"
+1557550,2026-11-13,T20I,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman"
+1560730,2026-11-14,T20I,United States of America,Namibia,Entebbe Cricket Oval
+1560731,2026-11-14,T20I,Uganda,Rwanda,Entebbe Cricket Oval
+1557551,2026-11-15,T20I,Zimbabwe,Thailand,"Karwan Sports Club Cricket Ground, Ajman"
+1557552,2026-11-15,T20I,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman"
+1557553,2026-11-15,T20I,United Arab Emirates,Scotland,"Karwan Sports Club Cricket Ground, Ajman"
+1557554,2026-11-15,T20I,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman"
+1562227,2026-11-15,T20I,Costa Rica,Falkland Islands,"Platinum Oval, Stanley"
+1557555,2026-11-16,T20I,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman"
+1557556,2026-11-16,T20I,Pakistan,Zimbabwe,"Seven Districts Sports Club, Ajman"
+1557557,2026-11-16,T20I,Ireland,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman"
+1557558,2026-11-16,T20I,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman"
+1562229,2026-11-16,T20I,Costa Rica,Falkland Islands,"Platinum Oval, Stanley"
+1562231,2026-11-17,T20I,Costa Rica,Falkland Islands,"Platinum Oval, Stanley"
+1557559,2026-11-18,T20I,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman"
+1557560,2026-11-18,T20I,Ireland,Scotland,"Seven Districts Sports Club, Ajman"
+1557561,2026-11-18,T20I,Zimbabwe,Netherlands,"Karwan Sports Club Cricket Ground, Ajman"
+1557562,2026-11-18,T20I,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman"
+1562233,2026-11-18,T20I,Costa Rica,Falkland Islands,"Platinum Oval, Stanley"
+1557563,2026-11-20,T20I,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman"
+1557564,2026-11-20,T20I,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman"
+1557565,2026-11-20,T20I,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman"
+1562325,2026-11-20,T20I,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur"
+1528706,2026-11-21,T20I,England,Australia,Melbourne Cricket Ground
+1562326,2026-11-21,T20I,Indonesia,China,"Bayuemas Oval, Kuala Lumpur"
+1557566,2026-11-22,T20I,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman"
+1557567,2026-11-22,T20I,Scotland,Pakistan,"Seven Districts Sports Club, Ajman"
+1557568,2026-11-22,T20I,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman"
+1562327,2026-11-22,T20I,China,Malaysia,"Bayuemas Oval, Kuala Lumpur"
+1557569,2026-11-23,T20I,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman"
+1557570,2026-11-23,T20I,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman"
+1557571,2026-11-23,T20I,Ireland,Netherlands,"Seven Districts Sports Club, Ajman"
+1562328,2026-11-23,T20I,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur"
+1528707,2026-11-24,T20I,Australia,England,Carrara Oval
+1562329,2026-11-24,T20I,Indonesia,China,"Bayuemas Oval, Kuala Lumpur"
+1557572,2026-11-25,T20I,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman"
+1562330,2026-11-25,T20I,Malaysia,China,"Bayuemas Oval, Kuala Lumpur"
 63963,2001-12-19,Test,England,India,"M Chinnaswamy Stadium, Bangalore"
 64012,2002-12-26,Test,Australia,England,Melbourne Cricket Ground
 64022,2002-12-26,Test,South Africa,Pakistan,"Kingsmead, Durban"
@@ -12537,6 +12602,12 @@ match_id,date,format,team1,team2,venue
 1525660,2026-10-18,Test,South Africa,Australia,"St George's Park, Gqeberha"
 1525661,2026-10-27,Test,South Africa,Australia,"Newlands, Cape Town"
 1553295,2026-10-28,Test,Bangladesh,West Indies,"Shere Bangla National Stadium, Mirpur"
+1553296,2026-11-05,Test,West Indies,Bangladesh,Sylhet International Cricket Stadium
+1550711,2026-11-09,Test,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium
+1525662,2026-11-15,Test,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg"
+1550712,2026-11-17,Test,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium
+1539442,2026-11-19,Test,New Zealand,India,"Basin Reserve, Wellington"
+1525663,2026-11-23,Test,Bangladesh,South Africa,"SuperSport Park, Centurion"
 1358929,2023-03-04,WPL,Mumbai Indians,Gujarat Giants,"Dr DY Patil Sports Academy, Mumbai"
 1358930,2023-03-05,WPL,Delhi Capitals,Royal Challengers Bangalore,"Brabourne Stadium, Mumbai"
 1358931,2023-03-05,WPL,Gujarat Giants,UP Warriorz,"Dr DY Patil Sports Academy, Mumbai"
