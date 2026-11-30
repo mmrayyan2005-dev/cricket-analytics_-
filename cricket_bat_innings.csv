@@ -121875,7 +121875,7 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1324673,DA Warner,Sydney Thunder,Sydney Sixers,Sydney Cricket Ground,2023-01-21,BBL,16,23,1,0,1,69.57,2023
 1324673,DR Sams,Sydney Thunder,Sydney Sixers,Sydney Cricket Ground,2023-01-21,BBL,5,6,1,0,1,83.33,2023
 1324673,GS Sandhu,Sydney Thunder,Sydney Sixers,Sydney Cricket Ground,2023-01-21,BBL,0,3,0,0,1,0.0,2023
-1324673,JA Davies,Sydney Thunder,Sydney Sixers,Sydney Cricket Ground,2023-01-21,BBL,10,10,1,0,1,100.0,2023
+1324673,JD Davies,Sydney Thunder,Sydney Sixers,Sydney Cricket Ground,2023-01-21,BBL,10,10,1,0,1,100.0,2023
 1324673,JR Philippe,Sydney Sixers,Sydney Thunder,Sydney Cricket Ground,2023-01-21,BBL,10,8,1,0,1,125.0,2023
 1324673,KR Patterson,Sydney Sixers,Sydney Thunder,Sydney Cricket Ground,2023-01-21,BBL,2,4,0,0,1,50.0,2023
 1324673,M Gilkes,Sydney Thunder,Sydney Sixers,Sydney Cricket Ground,2023-01-21,BBL,1,4,0,0,1,25.0,2023
@@ -138291,8 +138291,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1386104,J Edwards,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2023-12-22,BBL,12,9,2,0,1,133.33,2023
 1386104,J Overton,Adelaide Strikers,Sydney Sixers,Sydney Cricket Ground,2023-12-22,BBL,31,28,2,1,0,110.71,2023
 1386104,J Weatherald,Adelaide Strikers,Sydney Sixers,Sydney Cricket Ground,2023-12-22,BBL,6,6,1,0,1,100.0,2023
-1386104,JA Davies,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2023-12-22,BBL,10,4,2,0,1,250.0,2023
 1386104,JC Silk,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2023-12-22,BBL,66,45,7,1,0,146.67,2023
+1386104,JD Davies,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2023-12-22,BBL,10,4,2,0,1,250.0,2023
 1386104,JJ Bazley,Adelaide Strikers,Sydney Sixers,Sydney Cricket Ground,2023-12-22,BBL,8,4,1,0,1,200.0,2023
 1386104,JM Bird,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2023-12-22,BBL,3,5,0,0,0,60.0,2023
 1386104,JM Vince,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2023-12-22,BBL,10,12,1,0,1,83.33,2023
@@ -138337,8 +138337,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1386107,Imad Wasim,Melbourne Stars,Sydney Sixers,Sydney Cricket Ground,2023-12-26,BBL,14,10,2,0,1,140.0,2023
 1386107,J Edwards,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2023-12-26,BBL,30,23,2,1,1,130.43,2023
 1386107,J Merlo,Melbourne Stars,Sydney Sixers,Sydney Cricket Ground,2023-12-26,BBL,1,1,0,0,0,100.0,2023
-1386107,JA Davies,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2023-12-26,BBL,7,4,0,1,1,175.0,2023
 1386107,JC Silk,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2023-12-26,BBL,1,2,0,0,1,50.0,2023
+1386107,JD Davies,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2023-12-26,BBL,7,4,0,1,1,175.0,2023
 1386107,JM Vince,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2023-12-26,BBL,83,55,8,2,1,150.91,2023
 1386107,JR Philippe,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2023-12-26,BBL,19,15,1,1,1,126.67,2023
 1386107,MC Henriques,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2023-12-26,BBL,5,11,0,0,1,45.45,2023
@@ -138714,8 +138714,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1386134,H Kerr,Sydney Sixers,Brisbane Heat,Carrara Oval,2024-01-19,BBL,5,6,0,0,0,83.33,2024
 1386134,J Brown,Brisbane Heat,Sydney Sixers,Carrara Oval,2024-01-19,BBL,15,22,0,1,1,68.18,2024
 1386134,J Edwards,Sydney Sixers,Brisbane Heat,Carrara Oval,2024-01-19,BBL,16,8,3,0,1,200.0,2024
-1386134,JA Davies,Sydney Sixers,Brisbane Heat,Carrara Oval,2024-01-19,BBL,0,2,0,0,1,0.0,2024
 1386134,JC Silk,Sydney Sixers,Brisbane Heat,Carrara Oval,2024-01-19,BBL,6,5,1,0,1,120.0,2024
+1386134,JD Davies,Sydney Sixers,Brisbane Heat,Carrara Oval,2024-01-19,BBL,0,2,0,0,1,0.0,2024
 1386134,JJ Peirson,Brisbane Heat,Sydney Sixers,Carrara Oval,2024-01-19,BBL,26,25,1,1,1,104.0,2024
 1386134,JR Philippe,Sydney Sixers,Brisbane Heat,Carrara Oval,2024-01-19,BBL,5,5,1,0,1,100.0,2024
 1386134,M Bryant,Brisbane Heat,Sydney Sixers,Carrara Oval,2024-01-19,BBL,12,9,0,1,1,133.33,2024
@@ -138773,8 +138773,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1386137,H Kerr,Sydney Sixers,Brisbane Heat,Sydney Cricket Ground,2024-01-24,BBL,6,7,0,0,1,85.71,2024
 1386137,J Brown,Brisbane Heat,Sydney Sixers,Sydney Cricket Ground,2024-01-24,BBL,53,38,5,3,1,139.47,2024
 1386137,J Edwards,Sydney Sixers,Brisbane Heat,Sydney Cricket Ground,2024-01-24,BBL,16,10,3,0,1,160.0,2024
-1386137,JA Davies,Sydney Sixers,Brisbane Heat,Sydney Cricket Ground,2024-01-24,BBL,15,10,1,1,1,150.0,2024
 1386137,JC Silk,Sydney Sixers,Brisbane Heat,Sydney Cricket Ground,2024-01-24,BBL,0,4,0,0,1,0.0,2024
+1386137,JD Davies,Sydney Sixers,Brisbane Heat,Sydney Cricket Ground,2024-01-24,BBL,15,10,1,1,1,150.0,2024
 1386137,JJ Peirson,Brisbane Heat,Sydney Sixers,Sydney Cricket Ground,2024-01-24,BBL,4,4,1,0,1,100.0,2024
 1386137,JR Philippe,Sydney Sixers,Brisbane Heat,Sydney Cricket Ground,2024-01-24,BBL,23,22,2,0,1,104.55,2024
 1386137,M Bryant,Brisbane Heat,Sydney Sixers,Sydney Cricket Ground,2024-01-24,BBL,29,19,1,2,1,152.63,2024
@@ -158480,8 +158480,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1443058,J Brown,Melbourne Renegades,Sydney Sixers,Sydney Cricket Ground,2024-12-16,BBL,22,10,3,1,1,220.0,2024
 1443058,J Edwards,Sydney Sixers,Melbourne Renegades,Sydney Cricket Ground,2024-12-16,BBL,37,28,6,0,1,132.14,2024
 1443058,J Fraser-McGurk,Melbourne Renegades,Sydney Sixers,Sydney Cricket Ground,2024-12-16,BBL,21,12,2,1,1,175.0,2024
-1443058,JA Davies,Sydney Sixers,Melbourne Renegades,Sydney Cricket Ground,2024-12-16,BBL,10,5,2,0,1,200.0,2024
 1443058,JC Silk,Sydney Sixers,Melbourne Renegades,Sydney Cricket Ground,2024-12-16,BBL,2,4,0,0,1,50.0,2024
+1443058,JD Davies,Sydney Sixers,Melbourne Renegades,Sydney Cricket Ground,2024-12-16,BBL,10,5,2,0,1,200.0,2024
 1443058,JM Vince,Sydney Sixers,Melbourne Renegades,Sydney Cricket Ground,2024-12-16,BBL,40,29,5,0,1,137.93,2024
 1443058,JR Philippe,Sydney Sixers,Melbourne Renegades,Sydney Cricket Ground,2024-12-16,BBL,5,5,1,0,1,100.0,2024
 1443058,LJ Evans,Melbourne Renegades,Sydney Sixers,Sydney Cricket Ground,2024-12-16,BBL,1,8,0,0,1,12.5,2024
@@ -181040,8 +181040,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493241,J Edwards,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2025-12-17,BBL,32,21,3,1,1,152.38,2025
 1493241,J Overton,Adelaide Strikers,Sydney Sixers,Sydney Cricket Ground,2025-12-17,BBL,30,20,3,1,1,150.0,2025
 1493241,JA Chohan,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2025-12-17,BBL,5,4,1,0,0,125.0,2025
-1493241,JA Davies,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2025-12-17,BBL,5,5,1,0,1,100.0,2025
 1493241,JC Silk,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2025-12-17,BBL,0,1,0,0,1,0.0,2025
+1493241,JD Davies,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2025-12-17,BBL,5,5,1,0,1,100.0,2025
 1493241,JJS Sangha,Adelaide Strikers,Sydney Sixers,Sydney Cricket Ground,2025-12-17,BBL,12,15,1,0,1,80.0,2025
 1493241,JR Philippe,Sydney Sixers,Adelaide Strikers,Sydney Cricket Ground,2025-12-17,BBL,46,28,8,1,1,164.29,2025
 1493241,L Scott,Adelaide Strikers,Sydney Sixers,Sydney Cricket Ground,2025-12-17,BBL,51,32,3,3,1,159.38,2025
@@ -181083,7 +181083,7 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493244,DP Hughes,Sydney Sixers,Sydney Thunder,Sydney Showground Stadium,2025-12-20,BBL,25,15,5,0,1,166.67,2025
 1493244,DR Sams,Sydney Thunder,Sydney Sixers,Sydney Showground Stadium,2025-12-20,BBL,1,2,0,0,1,50.0,2025
 1493244,J Edwards,Sydney Sixers,Sydney Thunder,Sydney Showground Stadium,2025-12-20,BBL,3,2,0,0,0,150.0,2025
-1493244,JA Davies,Sydney Sixers,Sydney Thunder,Sydney Showground Stadium,2025-12-20,BBL,1,1,0,0,0,100.0,2025
+1493244,JD Davies,Sydney Sixers,Sydney Thunder,Sydney Showground Stadium,2025-12-20,BBL,1,1,0,0,0,100.0,2025
 1493244,JR Philippe,Sydney Sixers,Sydney Thunder,Sydney Showground Stadium,2025-12-20,BBL,96,57,6,4,1,168.42,2025
 1493244,M Gilkes,Sydney Thunder,Sydney Sixers,Sydney Showground Stadium,2025-12-20,BBL,12,4,3,0,1,300.0,2025
 1493244,MC Henriques,Sydney Sixers,Sydney Thunder,Sydney Showground Stadium,2025-12-20,BBL,2,3,0,0,1,66.67,2025
@@ -181146,8 +181146,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493248,DP Hughes,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2025-12-26,BBL,60,42,8,1,1,142.86,2025
 1493248,J Edwards,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2025-12-26,BBL,11,6,2,0,1,183.33,2025
 1493248,J Merlo,Melbourne Stars,Sydney Sixers,Sydney Cricket Ground,2025-12-26,BBL,14,21,0,0,1,66.67,2025
-1493248,JA Davies,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2025-12-26,BBL,8,6,0,1,1,133.33,2025
 1493248,JC Silk,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2025-12-26,BBL,12,13,2,0,1,92.31,2025
+1493248,JD Davies,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2025-12-26,BBL,8,6,0,1,1,133.33,2025
 1493248,JM Clarke,Melbourne Stars,Sydney Sixers,Sydney Cricket Ground,2025-12-26,BBL,0,2,0,0,1,0.0,2025
 1493248,JR Philippe,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2025-12-26,BBL,10,12,1,0,1,83.33,2025
 1493248,KW Richardson,Sydney Sixers,Melbourne Stars,Sydney Cricket Ground,2025-12-26,BBL,5,3,1,0,0,166.67,2025
@@ -181272,7 +181272,7 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493255,Hassan Khan,Melbourne Renegades,Sydney Sixers,"Docklands Stadium, Melbourne",2026-01-01,BBL,39,29,1,3,1,134.48,2026
 1493255,J Brown,Melbourne Renegades,Sydney Sixers,"Docklands Stadium, Melbourne",2026-01-01,BBL,43,19,3,4,1,226.32,2026
 1493255,J Fraser-McGurk,Melbourne Renegades,Sydney Sixers,"Docklands Stadium, Melbourne",2026-01-01,BBL,38,29,4,0,1,131.03,2026
-1493255,JA Davies,Sydney Sixers,Melbourne Renegades,"Docklands Stadium, Melbourne",2026-01-01,BBL,34,15,3,2,0,226.67,2026
+1493255,JD Davies,Sydney Sixers,Melbourne Renegades,"Docklands Stadium, Melbourne",2026-01-01,BBL,34,15,3,2,0,226.67,2026
 1493255,JP Behrendorff,Melbourne Renegades,Sydney Sixers,"Docklands Stadium, Melbourne",2026-01-01,BBL,2,2,0,0,0,100.0,2026
 1493255,JR Philippe,Sydney Sixers,Melbourne Renegades,"Docklands Stadium, Melbourne",2026-01-01,BBL,16,12,2,0,1,133.33,2026
 1493255,M Spoors,Melbourne Renegades,Sydney Sixers,"Docklands Stadium, Melbourne",2026-01-01,BBL,0,1,0,0,1,0.0,2026
@@ -181370,8 +181370,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493261,H Kerr,Sydney Sixers,Brisbane Heat,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,27,25,1,1,0,108.0,2026
 1493261,HD Weibgen,Brisbane Heat,Sydney Sixers,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,24,25,0,1,1,96.0,2026
 1493261,J Edwards,Sydney Sixers,Brisbane Heat,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,0,1,0,0,1,0.0,2026
-1493261,JA Davies,Sydney Sixers,Brisbane Heat,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,35,26,3,1,0,134.62,2026
 1493261,JC Silk,Sydney Sixers,Brisbane Heat,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,6,10,0,0,1,60.0,2026
+1493261,JD Davies,Sydney Sixers,Brisbane Heat,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,35,26,3,1,0,134.62,2026
 1493261,JD Wildermuth,Brisbane Heat,Sydney Sixers,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,31,17,2,2,1,182.35,2026
 1493261,JJ Peirson,Brisbane Heat,Sydney Sixers,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,10,10,1,0,1,100.0,2026
 1493261,JR Philippe,Sydney Sixers,Brisbane Heat,"International Sports Stadium, Coffs Harbour",2026-01-05,BBL,0,1,0,0,1,0.0,2026
@@ -181648,8 +181648,8 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493278,DA Payne,Perth Scorchers,Sydney Sixers,Perth Stadium,2026-01-20,BBL,1,1,0,0,1,100.0,2026
 1493278,FH Allen,Perth Scorchers,Sydney Sixers,Perth Stadium,2026-01-20,BBL,49,30,2,4,1,163.33,2026
 1493278,J Edwards,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-20,BBL,0,3,0,0,1,0.0,2026
-1493278,JA Davies,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-20,BBL,8,7,1,0,1,114.29,2026
 1493278,JA Richardson,Perth Scorchers,Sydney Sixers,Perth Stadium,2026-01-20,BBL,20,18,1,1,1,111.11,2026
+1493278,JD Davies,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-20,BBL,8,7,1,0,1,114.29,2026
 1493278,JP Inglis,Perth Scorchers,Sydney Sixers,Perth Stadium,2026-01-20,BBL,2,5,0,0,1,40.0,2026
 1493278,JR Philippe,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-20,BBL,13,14,2,0,1,92.86,2026
 1493278,L Shaw,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-20,BBL,15,13,0,1,1,115.38,2026
@@ -181680,7 +181680,7 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493280,CJ Jordan,Hobart Hurricanes,Sydney Sixers,Sydney Cricket Ground,2026-01-23,BBL,1,5,0,0,1,20.0,2026
 1493280,DP Hughes,Sydney Sixers,Hobart Hurricanes,Sydney Cricket Ground,2026-01-23,BBL,13,10,1,1,1,130.0,2026
 1493280,J Edwards,Sydney Sixers,Hobart Hurricanes,Sydney Cricket Ground,2026-01-23,BBL,15,12,2,0,1,125.0,2026
-1493280,JA Davies,Sydney Sixers,Hobart Hurricanes,Sydney Cricket Ground,2026-01-23,BBL,27,12,2,2,1,225.0,2026
+1493280,JD Davies,Sydney Sixers,Hobart Hurricanes,Sydney Cricket Ground,2026-01-23,BBL,27,12,2,2,1,225.0,2026
 1493280,JR Philippe,Sydney Sixers,Hobart Hurricanes,Sydney Cricket Ground,2026-01-23,BBL,15,15,2,0,1,100.0,2026
 1493280,L Shaw,Sydney Sixers,Hobart Hurricanes,Sydney Cricket Ground,2026-01-23,BBL,21,13,4,0,1,161.54,2026
 1493280,MC Henriques,Sydney Sixers,Hobart Hurricanes,Sydney Cricket Ground,2026-01-23,BBL,19,8,2,1,1,237.5,2026
@@ -181701,7 +181701,7 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1493281,DP Hughes,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-25,BBL,7,10,1,0,1,70.0,2026
 1493281,FH Allen,Perth Scorchers,Sydney Sixers,Perth Stadium,2026-01-25,BBL,36,22,4,1,1,163.64,2026
 1493281,J Edwards,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-25,BBL,3,4,0,0,1,75.0,2026
-1493281,JA Davies,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-25,BBL,19,14,3,0,1,135.71,2026
+1493281,JD Davies,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-25,BBL,19,14,3,0,1,135.71,2026
 1493281,JP Inglis,Perth Scorchers,Sydney Sixers,Perth Stadium,2026-01-25,BBL,29,26,2,1,0,111.54,2026
 1493281,JR Philippe,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-25,BBL,24,24,2,0,1,100.0,2026
 1493281,L Shaw,Sydney Sixers,Perth Scorchers,Perth Stadium,2026-01-25,BBL,14,12,1,0,1,116.67,2026
@@ -192610,6 +192610,48 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1525661,SR Harmer,South Africa,Australia,"Newlands, Cape Town",2026-10-27,Test,1,10,0,0,1,10.0,2026
 1525661,T Bavuma,South Africa,Australia,"Newlands, Cape Town",2026-10-27,Test,35,118,1,0,1,29.66,2026
 1525661,TM Head,Australia,South Africa,"Newlands, Cape Town",2026-10-27,Test,55,75,10,0,1,73.33,2026
+1525662,AK Markram,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,12,17,1,1,1,70.59,2026
+1525662,D Paterson,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,29,27,2,2,1,107.41,2026
+1525662,Ebadat Hossain,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,1,8,0,0,1,12.5,2026
+1525662,Hasan Mahmud,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,20,44,3,0,1,45.45,2026
+1525662,K Rabada,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,72,93,10,2,1,77.42,2026
+1525662,Liton Das,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,159,217,20,1,1,73.27,2026
+1525662,M Jansen,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,8,8,1,0,1,100.0,2026
+1525662,MJ Ackerman,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,157,166,21,1,1,94.58,2026
+1525662,MP Breetzke,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,2,17,0,0,1,11.76,2026
+1525662,Mahfijul Islam,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,32,93,4,1,1,34.41,2026
+1525662,Mehedi Hasan Miraz,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,25,47,4,0,1,53.19,2026
+1525662,Mominul Haque,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,1,10,0,0,1,10.0,2026
+1525662,Mushfiqur Rahim,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,22,63,4,0,1,34.92,2026
+1525662,Nazmul Hossain Shanto,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,23,65,4,0,1,35.38,2026
+1525662,PWA Mulder,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,0,2,0,0,1,0.0,2026
+1525662,RD Rickelton,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,102,165,13,0,1,61.82,2026
+1525662,SR Harmer,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,1,4,0,0,1,25.0,2026
+1525662,T Bavuma,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,68,138,3,0,0,49.28,2026
+1525662,Tanzid Hasan,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,71,129,13,0,1,55.04,2026
+1525662,Taskin Ahmed,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,19,22,2,1,1,86.36,2026
+1525662,Towhid Hridoy,Bangladesh,South Africa,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,160,250,17,1,1,64.0,2026
+1525662,Zubayr Hamza,South Africa,Bangladesh,"The Wanderers Stadium, Johannesburg",2026-11-15,Test,83,129,12,0,1,64.34,2026
+1525663,AK Markram,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,21,23,5,0,1,91.3,2026
+1525663,Ebadat Hossain,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,2,9,0,0,0,22.22,2026
+1525663,Jaker Ali,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,3,23,0,0,1,13.04,2026
+1525663,Khaled Ahmed,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,5,13,1,0,1,38.46,2026
+1525663,Liton Das,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,23,41,3,0,1,56.1,2026
+1525663,M Jansen,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,67,91,6,1,0,73.63,2026
+1525663,MJ Ackerman,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,150,138,23,4,1,108.7,2026
+1525663,MP Breetzke,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,20,39,4,0,1,51.28,2026
+1525663,Mahfijul Islam,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,61,102,11,0,1,59.8,2026
+1525663,Mominul Haque,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,18,56,2,0,1,32.14,2026
+1525663,Nazmul Hossain Shanto,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,38,103,6,0,1,36.89,2026
+1525663,PWA Mulder,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,100,178,12,2,1,56.18,2026
+1525663,RD Rickelton,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,20,24,3,0,1,83.33,2026
+1525663,SR Harmer,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,0,1,0,0,0,0.0,2026
+1525663,Shoriful Islam,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,2,3,0,0,1,66.67,2026
+1525663,T de Zorzi,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,66,137,7,0,1,48.18,2026
+1525663,Tanzid Hasan,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,32,57,4,0,1,56.14,2026
+1525663,Taskin Ahmed,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,12,17,2,0,1,70.59,2026
+1525663,Towhid Hridoy,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,60,75,9,2,1,80.0,2026
+1525663,Zubayr Hamza,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,27,61,3,0,1,44.26,2026
 1526564,A Gardner,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,1,2,0,0,1,50.0,2026
 1526564,A King,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,1,2,0,0,0,50.0,2026
 1526564,BL Mooney,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,79,55,7,2,1,143.64,2026
@@ -195146,6 +195188,97 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1528549,Suryansh Shedge,India,Ireland,"Civil Service Cricket Club, Stormont, Belfast",2026-06-28,T20I,1,5,0,0,1,20.0,2026
 1528549,TH Tector,Ireland,India,"Civil Service Cricket Club, Stormont, Belfast",2026-06-28,T20I,5,6,1,0,1,83.33,2026
 1528549,Tilak Varma,India,Ireland,"Civil Service Cricket Club, Stormont, Belfast",2026-06-28,T20I,55,46,3,1,1,119.57,2026
+1528703,AAP Atkinson,England,Australia,Perth Stadium,2026-11-13,ODI,29,32,3,1,0,90.62,2026
+1528703,BM Duckett,England,Australia,Perth Stadium,2026-11-13,ODI,9,14,1,0,1,64.29,2026
+1528703,C Connolly,Australia,England,Perth Stadium,2026-11-13,ODI,27,30,2,2,1,90.0,2026
+1528703,HC Brook,England,Australia,Perth Stadium,2026-11-13,ODI,1,4,0,0,1,25.0,2026
+1528703,J Overton,England,Australia,Perth Stadium,2026-11-13,ODI,4,6,0,0,1,66.67,2026
+1528703,JC Archer,England,Australia,Perth Stadium,2026-11-13,ODI,11,16,2,0,1,68.75,2026
+1528703,JE Root,England,Australia,Perth Stadium,2026-11-13,ODI,17,36,1,0,1,47.22,2026
+1528703,JM Cox,England,Australia,Perth Stadium,2026-11-13,ODI,2,7,0,0,1,28.57,2026
+1528703,JP Inglis,Australia,England,Perth Stadium,2026-11-13,ODI,23,42,2,0,0,54.76,2026
+1528703,LA Dawson,England,Australia,Perth Stadium,2026-11-13,ODI,0,6,0,0,1,0.0,2026
+1528703,MR Marsh,Australia,England,Perth Stadium,2026-11-13,ODI,50,30,4,4,1,166.67,2026
+1528703,MT Renshaw,Australia,England,Perth Stadium,2026-11-13,ODI,26,38,5,0,0,68.42,2026
+1528703,SM Curran,England,Australia,Perth Stadium,2026-11-13,ODI,0,7,0,0,1,0.0,2026
+1528703,T Banton,England,Australia,Perth Stadium,2026-11-13,ODI,25,27,5,0,1,92.59,2026
+1528703,TM Head,Australia,England,Perth Stadium,2026-11-13,ODI,0,1,0,0,1,0.0,2026
+1528703,WG Jacks,England,Australia,Perth Stadium,2026-11-13,ODI,25,47,2,0,1,53.19,2026
+1528704,A Zampa,Australia,England,Adelaide Oval,2026-11-15,ODI,18,15,1,1,1,120.0,2026
+1528704,AAP Atkinson,England,Australia,Adelaide Oval,2026-11-15,ODI,13,4,0,2,0,325.0,2026
+1528704,BM Duckett,England,Australia,Adelaide Oval,2026-11-15,ODI,9,20,1,0,1,45.0,2026
+1528704,C Connolly,Australia,England,Adelaide Oval,2026-11-15,ODI,0,2,0,0,1,0.0,2026
+1528704,C Green,Australia,England,Adelaide Oval,2026-11-15,ODI,64,82,0,2,1,78.05,2026
+1528704,HC Brook,England,Australia,Adelaide Oval,2026-11-15,ODI,5,11,0,0,1,45.45,2026
+1528704,J Edwards,Australia,England,Adelaide Oval,2026-11-15,ODI,17,23,1,0,1,73.91,2026
+1528704,JE Root,England,Australia,Adelaide Oval,2026-11-15,ODI,62,68,5,0,1,91.18,2026
+1528704,JM Cox,England,Australia,Adelaide Oval,2026-11-15,ODI,67,49,7,1,1,136.73,2026
+1528704,JP Inglis,Australia,England,Adelaide Oval,2026-11-15,ODI,3,6,0,0,1,50.0,2026
+1528704,MR Marsh,Australia,England,Adelaide Oval,2026-11-15,ODI,2,11,0,0,1,18.18,2026
+1528704,MT Renshaw,Australia,England,Adelaide Oval,2026-11-15,ODI,63,74,6,0,1,85.14,2026
+1528704,RP Meredith,Australia,England,Adelaide Oval,2026-11-15,ODI,17,28,0,1,0,60.71,2026
+1528704,SH Johnson,Australia,England,Adelaide Oval,2026-11-15,ODI,14,19,1,0,1,73.68,2026
+1528704,SM Curran,England,Australia,Adelaide Oval,2026-11-15,ODI,14,9,0,1,1,155.56,2026
+1528704,T Banton,England,Australia,Adelaide Oval,2026-11-15,ODI,121,99,12,4,1,122.22,2026
+1528704,TM Head,Australia,England,Adelaide Oval,2026-11-15,ODI,7,8,0,1,1,87.5,2026
+1528704,WG Jacks,England,Australia,Adelaide Oval,2026-11-15,ODI,54,40,4,1,0,135.0,2026
+1528704,XC Bartlett,Australia,England,Adelaide Oval,2026-11-15,ODI,0,1,0,0,1,0.0,2026
+1528705,AAP Atkinson,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,10,6,0,1,1,166.67,2026
+1528705,AT Carey,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,37,53,2,0,1,69.81,2026
+1528705,BM Duckett,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,133,115,15,3,1,115.65,2026
+1528705,C Connolly,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,29,25,2,1,1,116.0,2026
+1528705,C Green,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,3,11,0,0,0,27.27,2026
+1528705,HC Brook,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,17,23,2,0,1,73.91,2026
+1528705,J Edwards,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,31,36,2,0,1,86.11,2026
+1528705,JC Archer,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,7,7,1,0,1,100.0,2026
+1528705,JE Root,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,12,15,1,0,1,80.0,2026
+1528705,JM Cox,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,12,23,0,0,1,52.17,2026
+1528705,JP Inglis,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,14,18,1,0,1,77.78,2026
+1528705,LA Dawson,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,3,3,0,0,1,100.0,2026
+1528705,M Beardman,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,13,29,1,0,0,44.83,2026
+1528705,MR Marsh,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,1,5,0,0,1,20.0,2026
+1528705,MT Renshaw,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,55,70,6,0,1,78.57,2026
+1528705,OJ Peake,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,5,6,0,0,1,83.33,2026
+1528705,S Baker,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,0,1,0,0,0,0.0,2026
+1528705,SH Johnson,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,15,17,2,0,1,88.24,2026
+1528705,SM Curran,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,19,16,2,0,1,118.75,2026
+1528705,T Banton,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,44,35,9,0,1,125.71,2026
+1528705,TM Head,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,4,3,1,0,1,133.33,2026
+1528705,WG Jacks,England,Australia,"Bellerive Oval, Hobart",2026-11-18,ODI,59,48,4,1,1,122.92,2026
+1528705,XC Bartlett,Australia,England,"Bellerive Oval, Hobart",2026-11-18,ODI,16,8,2,1,1,200.0,2026
+1528706,AHT Donald,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,10,7,2,0,1,142.86,2026
+1528706,AU Rashid,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,0,1,0,0,0,0.0,2026
+1528706,BJ Dwarshuis,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,1,2,0,0,0,50.0,2026
+1528706,HC Brook,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,65,28,4,6,1,232.14,2026
+1528706,J Edwards,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,25,11,1,2,0,227.27,2026
+1528706,J Fraser-McGurk,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,1,3,0,0,1,33.33,2026
+1528706,J Overton,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,2,4,0,0,1,50.0,2026
+1528706,JD Davies,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,1,2,0,0,1,50.0,2026
+1528706,JM Cox,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,27,20,4,0,1,135.0,2026
+1528706,L Shaw,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,5,3,1,0,1,166.67,2026
+1528706,LA Dawson,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,17,14,1,0,1,121.43,2026
+1528706,MR Marsh,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,37,32,3,1,1,115.62,2026
+1528706,Nikhil Chaudhary,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,66,38,6,2,1,173.68,2026
+1528706,PD Salt,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,0,1,0,0,1,0.0,2026
+1528706,SB Harper,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,32,15,3,2,1,213.33,2026
+1528706,SM Curran,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,21,20,1,0,1,105.0,2026
+1528706,T Banton,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,39,22,5,1,1,177.27,2026
+1528706,TH David,Australia,England,Melbourne Cricket Ground,2026-11-21,T20I,20,13,1,1,1,153.85,2026
+1528706,WG Jacks,England,Australia,Melbourne Cricket Ground,2026-11-21,T20I,3,3,0,0,1,100.0,2026
+1528707,A Zampa,Australia,England,Carrara Oval,2026-11-24,T20I,1,1,0,0,0,100.0,2026
+1528707,AHT Donald,England,Australia,Carrara Oval,2026-11-24,T20I,85,32,4,9,1,265.62,2026
+1528707,BJ Dwarshuis,Australia,England,Carrara Oval,2026-11-24,T20I,18,4,0,3,0,450.0,2026
+1528707,HC Brook,England,Australia,Carrara Oval,2026-11-24,T20I,10,9,1,0,0,111.11,2026
+1528707,J Edwards,Australia,England,Carrara Oval,2026-11-24,T20I,18,8,2,1,1,225.0,2026
+1528707,J Fraser-McGurk,Australia,England,Carrara Oval,2026-11-24,T20I,27,13,1,3,1,207.69,2026
+1528707,JD Davies,Australia,England,Carrara Oval,2026-11-24,T20I,39,25,4,1,1,156.0,2026
+1528707,L Shaw,Australia,England,Carrara Oval,2026-11-24,T20I,10,17,1,0,1,58.82,2026
+1528707,MR Marsh,Australia,England,Carrara Oval,2026-11-24,T20I,15,9,0,2,1,166.67,2026
+1528707,Nikhil Chaudhary,Australia,England,Carrara Oval,2026-11-24,T20I,45,35,4,1,1,128.57,2026
+1528707,PD Salt,England,Australia,Carrara Oval,2026-11-24,T20I,58,30,5,4,1,193.33,2026
+1528707,SB Harper,Australia,England,Carrara Oval,2026-11-24,T20I,3,3,0,0,0,100.0,2026
+1528707,T Banton,England,Australia,Carrara Oval,2026-11-24,T20I,26,8,1,3,0,325.0,2026
+1528707,TH David,Australia,England,Carrara Oval,2026-11-24,T20I,6,5,1,0,1,120.0,2026
 1528716,A Sutherland,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,25,23,2,0,0,108.7,2026
 1528716,BL Mooney,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,13,12,2,0,1,108.33,2026
 1528716,EA Perry,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,26,45,2,0,0,57.78,2026
@@ -197250,7 +197383,7 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1532482,XC Bartlett,Australia,Bangladesh,"Shere Bangla National Stadium, Mirpur",2026-06-14,ODI,0,1,0,0,1,0.0,2026
 1532484,Abdul Gaffar Saqlain,Bangladesh,Australia,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",2026-06-19,T20I,13,11,2,0,0,118.18,2026
 1532484,C Connolly,Australia,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",2026-06-19,T20I,1,4,0,0,1,25.0,2026
-1532484,JA Davies,Australia,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",2026-06-19,T20I,13,8,0,1,0,162.5,2026
+1532484,JD Davies,Australia,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",2026-06-19,T20I,13,8,0,1,0,162.5,2026
 1532484,JP Inglis,Australia,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",2026-06-19,T20I,11,6,1,1,1,183.33,2026
 1532484,MR Marsh,Australia,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",2026-06-19,T20I,20,19,3,0,1,105.26,2026
 1532484,MT Renshaw,Australia,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",2026-06-19,T20I,89,52,4,5,0,171.15,2026
@@ -201530,6 +201663,109 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1539436,SV Samson,India,New Zealand,"Seddon Park, Hamilton",2026-11-01,T20I,4,10,0,0,1,40.0,2026
 1539436,TL Seifert,New Zealand,India,"Seddon Park, Hamilton",2026-11-01,T20I,93,50,11,5,1,186.0,2026
 1539436,Tilak Varma,India,New Zealand,"Seddon Park, Hamilton",2026-11-01,T20I,6,8,0,0,1,75.0,2026
+1539437,AR Patel,India,New Zealand,"Eden Park, Auckland",2026-11-04,ODI,0,2,0,0,1,0.0,2026
+1539437,BM Tickner,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,34,23,1,4,1,147.83,2026
+1539437,DJ Mitchell,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,28,41,3,1,0,68.29,2026
+1539437,GD Phillips,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,30,51,2,1,1,58.82,2026
+1539437,HM Nicholls,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,9,11,2,0,1,81.82,2026
+1539437,JA Duffy,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,15,21,3,0,0,71.43,2026
+1539437,KA Jamieson,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,1,6,0,0,1,16.67,2026
+1539437,KL Rahul,India,New Zealand,"Eden Park, Auckland",2026-11-04,ODI,3,5,0,0,0,60.0,2026
+1539437,MJ Santner,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,4,16,0,0,1,25.0,2026
+1539437,NG Smith,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,1,9,0,0,1,11.11,2026
+1539437,Naman Dhir,India,New Zealand,"Eden Park, Auckland",2026-11-04,ODI,5,3,1,0,0,166.67,2026
+1539437,RG Sharma,India,New Zealand,"Eden Park, Auckland",2026-11-04,ODI,0,6,0,0,1,0.0,2026
+1539437,SS Iyer,India,New Zealand,"Eden Park, Auckland",2026-11-04,ODI,15,13,1,1,1,115.38,2026
+1539437,Shubman Gill,India,New Zealand,"Eden Park, Auckland",2026-11-04,ODI,37,56,5,0,1,66.07,2026
+1539437,TL Seifert,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,38,43,3,2,1,88.37,2026
+1539437,TWM Latham,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,3,11,0,0,1,27.27,2026
+1539437,V Kohli,India,New Zealand,"Eden Park, Auckland",2026-11-04,ODI,74,51,13,1,1,145.1,2026
+1539437,WA Young,New Zealand,India,"Eden Park, Auckland",2026-11-04,ODI,9,11,2,0,1,81.82,2026
+1539438,A Kamboj,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,1,3,0,0,1,33.33,2026
+1539438,AR Patel,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,7,17,1,0,1,41.18,2026
+1539438,Auqib Nabi,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,1,1,0,0,0,100.0,2026
+1539438,BM Tickner,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,2,5,0,0,1,40.0,2026
+1539438,DJ Mitchell,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,55,104,5,2,1,52.88,2026
+1539438,GD Phillips,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,0,4,0,0,1,0.0,2026
+1539438,HM Nicholls,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,11,26,1,0,1,42.31,2026
+1539438,JA Duffy,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,1,3,0,0,0,33.33,2026
+1539438,KA Jamieson,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,7,14,1,0,1,50.0,2026
+1539438,KL Rahul,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,26,38,2,2,0,68.42,2026
+1539438,MJ Santner,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,31,38,1,2,1,81.58,2026
+1539438,NG Smith,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,3,9,0,0,1,33.33,2026
+1539438,Naman Dhir,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,12,16,2,0,1,75.0,2026
+1539438,RG Sharma,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,23,28,2,2,1,82.14,2026
+1539438,SS Iyer,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,30,46,4,1,1,65.22,2026
+1539438,Shubman Gill,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,0,1,0,0,1,0.0,2026
+1539438,TL Seifert,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,0,5,0,0,1,0.0,2026
+1539438,TWM Latham,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,7,22,0,0,1,31.82,2026
+1539438,V Kohli,India,New Zealand,"Hnry Stadium, Wellington",2026-11-07,ODI,7,7,1,0,1,100.0,2026
+1539438,WA Young,New Zealand,India,"Hnry Stadium, Wellington",2026-11-07,ODI,6,17,1,0,1,35.29,2026
+1539440,AR Patel,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,21,36,3,0,1,58.33,2026
+1539440,Arshdeep Singh,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,0,3,0,0,0,0.0,2026
+1539440,Auqib Nabi,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,5,8,1,0,1,62.5,2026
+1539440,D Foxcroft,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,8,13,0,0,1,61.54,2026
+1539440,FH Allen,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,41,30,5,2,1,136.67,2026
+1539440,Gurnoor Brar,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,2,13,0,0,1,15.38,2026
+1539440,Ishan Kishan,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,27,53,4,0,1,50.94,2026
+1539440,KA Jamieson,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,19,21,1,0,0,90.48,2026
+1539440,KDC Clarke,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,22,22,1,1,1,100.0,2026
+1539440,Kuldeep Yadav,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,1,4,0,0,1,25.0,2026
+1539440,MG Bracewell,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,15,20,1,0,1,75.0,2026
+1539440,MJ Fisher,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,1,1,0,0,1,100.0,2026
+1539440,MJ Henry,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,2,2,0,0,0,100.0,2026
+1539440,MJ Santner,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,24,29,1,2,1,82.76,2026
+1539440,NF Kelly,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,4,8,0,0,1,50.0,2026
+1539440,Naman Dhir,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,21,24,0,2,1,87.5,2026
+1539440,RD Gaikwad,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,5,13,0,0,1,38.46,2026
+1539440,RG Sharma,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,0,1,0,0,1,0.0,2026
+1539440,SS Iyer,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,0,1,0,0,1,0.0,2026
+1539440,TL Seifert,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,58,48,6,3,1,120.83,2026
+1539440,V Kohli,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-13,ODI,0,4,0,0,1,0.0,2026
+1539440,WA Young,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-13,ODI,125,108,14,4,1,115.74,2026
+1539441,AR Patel,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,46,55,5,1,1,83.64,2026
+1539441,Arshdeep Singh,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,14,4,0,2,1,350.0,2026
+1539441,Auqib Nabi,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,5,9,1,0,1,55.56,2026
+1539441,BM Tickner,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,14,20,1,0,1,70.0,2026
+1539441,D Foxcroft,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,31,42,5,0,1,73.81,2026
+1539441,FH Allen,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,1,5,0,0,1,20.0,2026
+1539441,Ishan Kishan,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,46,58,3,2,1,79.31,2026
+1539441,JA Duffy,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,9,12,1,0,1,75.0,2026
+1539441,KDC Clarke,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,16,35,1,0,1,45.71,2026
+1539441,MG Bracewell,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,19,33,2,0,1,57.58,2026
+1539441,MJ Fisher,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,3,6,0,0,0,50.0,2026
+1539441,MJ Santner,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,24,31,1,2,1,77.42,2026
+1539441,Mohammed Siraj,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,14,20,1,1,0,70.0,2026
+1539441,NF Kelly,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,24,45,2,0,1,53.33,2026
+1539441,Naman Dhir,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,22,31,2,0,1,70.97,2026
+1539441,RD Gaikwad,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,18,27,3,0,1,66.67,2026
+1539441,RG Sharma,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,7,13,1,0,1,53.85,2026
+1539441,SS Iyer,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,22,26,3,0,1,84.62,2026
+1539441,TL Seifert,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,14,21,2,0,1,66.67,2026
+1539441,V Kohli,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,5,7,0,0,1,71.43,2026
+1539441,WA Young,New Zealand,India,"Bay Oval, Mount Maunganui",2026-11-15,ODI,22,42,3,0,1,52.38,2026
+1539441,Yash Thakur,India,New Zealand,"Bay Oval, Mount Maunganui",2026-11-15,ODI,0,4,0,0,1,0.0,2026
+1539442,A Kamboj,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,38,42,6,1,1,90.48,2026
+1539442,Akash Deep,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,13,5,0,2,1,260.0,2026
+1539442,D Padikkal,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,80,175,10,0,1,45.71,2026
+1539442,DJ Mitchell,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,50,194,4,1,1,25.77,2026
+1539442,DP Conway,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,69,178,7,0,1,38.76,2026
+1539442,Dhruv Jurel,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,78,79,7,1,1,98.73,2026
+1539442,GD Phillips,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,144,342,16,0,1,42.11,2026
+1539442,HM Nicholls,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,206,394,24,0,1,52.28,2026
+1539442,JA Duffy,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,4,12,0,0,1,33.33,2026
+1539442,JJ Bumrah,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,7,5,1,0,0,140.0,2026
+1539442,KA Jamieson,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,11,21,1,0,1,52.38,2026
+1539442,KL Rahul,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,136,290,9,2,1,46.9,2026
+1539442,MJ Henry,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,1,9,0,0,1,11.11,2026
+1539442,NG Smith,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,14,44,2,0,1,31.82,2026
+1539442,R Ravindra,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,52,179,6,0,1,29.05,2026
+1539442,RR Pant,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,128,153,10,6,1,83.66,2026
+1539442,Shubman Gill,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,98,146,9,2,1,67.12,2026
+1539442,TA Blundell,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,20,76,1,0,1,26.32,2026
+1539442,TWM Latham,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,0,4,0,0,1,0.0,2026
+1539442,Washington Sundar,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,24,26,2,0,1,92.31,2026
+1539442,YBK Jaiswal,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,85,89,16,0,1,95.51,2026
 1539464,A Mundra,Sweden,Norway,"Botkyrka Cricket Center, Stockholm",2026-06-11,T20I,8,5,2,0,1,160.0,2026
 1539464,Ahmadullah Shinwari,Norway,Sweden,"Botkyrka Cricket Center, Stockholm",2026-06-11,T20I,1,1,0,0,0,100.0,2026
 1539464,Chaudhary Akram,Norway,Sweden,"Botkyrka Cricket Center, Stockholm",2026-06-11,T20I,9,11,0,0,1,81.82,2026
@@ -205756,6 +205992,49 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1550710,Razaullah,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-10-13,T20I,0,1,0,0,1,0.0,2026
 1550710,Sahibzada Farhan,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-10-13,T20I,76,47,7,3,1,161.7,2026
 1550710,Sineth Jayawardena,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-10-13,T20I,38,26,5,2,1,146.15,2026
+1550711,AM Fernando,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,4,7,1,0,1,57.14,2026
+1550711,Agha Salman,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,29,41,4,0,1,70.73,2026
+1550711,Arafat Minhas,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,68,101,12,1,1,67.33,2026
+1550711,Azan Awais,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,52,116,10,0,1,44.83,2026
+1550711,BKG Mendis,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,119,202,10,4,1,58.91,2026
+1550711,Babar Azam,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,84,106,14,0,1,79.25,2026
+1550711,CBRLS Kumara,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,0,1,0,0,1,0.0,2026
+1550711,D Madushanka,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,0,4,0,0,0,0.0,2026
+1550711,DM de Silva,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,167,246,20,0,1,67.89,2026
+1550711,DPS Sooriyabandara,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,0,7,0,0,1,0.0,2026
+1550711,GS Dinusha,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,20,35,3,0,1,57.14,2026
+1550711,Ghazi Ghori,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,83,141,6,0,1,58.87,2026
+1550711,LD Chandimal,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,1,3,0,0,1,33.33,2026
+1550711,LU Igalagamage,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,42,52,7,0,1,80.77,2026
+1550711,Mohammad Taha,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,75,162,9,0,1,46.3,2026
+1550711,PHKD Mendis,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,58,131,8,0,1,44.27,2026
+1550711,RMMP Rathnayake,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-09,Test,12,28,2,0,1,42.86,2026
+1550711,Razaullah,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,16,19,2,1,1,84.21,2026
+1550711,Saqib Khan,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,0,5,0,0,0,0.0,2026
+1550711,Saud Shakeel,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,190,409,16,0,1,46.45,2026
+1550711,Tayyab Arif,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-09,Test,68,59,11,1,1,115.25,2026
+1550712,AM Fernando,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,3,11,0,0,1,27.27,2026
+1550712,Aamer Jamal,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,46,47,7,1,1,97.87,2026
+1550712,Agha Salman,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,21,26,2,0,1,80.77,2026
+1550712,Azan Awais,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,79,140,11,0,1,56.43,2026
+1550712,BKG Mendis,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,85,176,13,0,1,48.3,2026
+1550712,Babar Azam,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,8,9,2,0,1,88.89,2026
+1550712,CBRLS Kumara,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,5,20,1,0,1,25.0,2026
+1550712,DM de Silva,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,38,63,6,0,1,60.32,2026
+1550712,DPS Sooriyabandara,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,40,133,3,0,1,30.08,2026
+1550712,GS Dinusha,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,75,159,11,0,1,47.17,2026
+1550712,Ghazi Ghori,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,54,90,4,0,1,60.0,2026
+1550712,LD Chandimal,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,7,21,1,0,1,33.33,2026
+1550712,LU Igalagamage,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,11,47,1,0,1,23.4,2026
+1550712,Mohammad Abbas,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,2,3,0,0,0,66.67,2026
+1550712,Mohammad Taha,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,12,32,1,0,1,37.5,2026
+1550712,NGRP Jayasuriya,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,4,35,0,0,1,11.43,2026
+1550712,PHKD Mendis,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,24,41,4,0,1,58.54,2026
+1550712,RMMP Rathnayake,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-11-17,Test,66,93,12,0,1,70.97,2026
+1550712,Razaullah,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,42,32,4,3,1,131.25,2026
+1550712,Saqib Khan,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,37,78,5,0,1,47.44,2026
+1550712,Saud Shakeel,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,24,50,1,0,1,48.0,2026
+1550712,Tayyab Arif,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-11-17,Test,59,99,9,0,1,59.6,2026
 1550713,AM Fernando,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,2026-10-18,ODI,7,10,1,0,1,70.0,2026
 1550713,Agha Salman,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-10-18,ODI,107,90,10,1,1,118.89,2026
 1550713,Arafat Minhas,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,2026-10-18,ODI,18,15,2,0,1,120.0,2026
@@ -206716,6 +206995,27 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1553295,Taijul Islam,Bangladesh,West Indies,"Shere Bangla National Stadium, Mirpur",2026-10-28,Test,9,20,1,0,1,45.0,2026
 1553295,Tanzid Hasan,Bangladesh,West Indies,"Shere Bangla National Stadium, Mirpur",2026-10-28,Test,7,25,0,0,1,28.0,2026
 1553295,Towhid Hridoy,Bangladesh,West Indies,"Shere Bangla National Stadium, Mirpur",2026-10-28,Test,42,88,3,0,1,47.73,2026
+1553296,AA Jangoo,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,172,286,13,2,1,60.14,2026
+1553296,BA King,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,70,102,12,1,1,68.63,2026
+1553296,Hasan Mahmud,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,1,12,0,0,1,8.33,2026
+1553296,J Bishop,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,43,36,6,2,1,119.44,2026
+1553296,J Da Silva,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,48,87,4,0,1,55.17,2026
+1553296,JA Warrican,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,27,48,4,0,0,56.25,2026
+1553296,JNT Seales,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,15,38,2,0,1,39.47,2026
+1553296,JP Greaves,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,60,128,4,0,1,46.88,2026
+1553296,KAR Hodge,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,143,204,17,1,1,70.1,2026
+1553296,KO Wickham,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,139,252,12,2,1,55.16,2026
+1553296,Liton Das,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,15,36,3,0,1,41.67,2026
+1553296,Mehedi Hasan Miraz,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,17,33,3,0,1,51.52,2026
+1553296,Mushfiqur Rahim,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,83,199,10,0,1,41.71,2026
+1553296,Nayeem Hasan,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,5,6,1,0,1,83.33,2026
+1553296,Nazmul Hossain Shanto,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,32,92,2,1,1,34.78,2026
+1553296,RL Chase,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,0,1,0,0,1,0.0,2026
+1553296,S Joseph,West Indies,Bangladesh,Sylhet International Cricket Stadium,2026-11-05,Test,17,21,2,1,1,80.95,2026
+1553296,Taijul Islam,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,22,56,3,0,1,39.29,2026
+1553296,Tanzid Hasan,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,37,65,6,0,1,56.92,2026
+1553296,Taskin Ahmed,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,12,29,2,0,1,41.38,2026
+1553296,Towhid Hridoy,Bangladesh,West Indies,Sylhet International Cricket Stadium,2026-11-05,Test,324,499,30,11,1,64.93,2026
 1554409,JN Frylinck,Namibia,United Arab Emirates,"Grand Prairie Stadium, Dallas",2026-10-03,ODI,2,9,0,0,0,22.22,2026
 1554409,L Steenkamp,Namibia,United Arab Emirates,"Grand Prairie Stadium, Dallas",2026-10-03,ODI,1,3,0,0,0,33.33,2026
 1554410,Aayan Afzal Khan,United Arab Emirates,United States of America,"Grand Prairie Stadium, Dallas",2026-10-05,ODI,6,5,0,0,0,120.0,2026
@@ -208002,6 +208302,457 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1557534,SL Verma,Uganda,Nigeria,"Nigeria Cricket Federation Oval 1, Abuja",2026-10-25,T20I,12,13,0,0,1,92.31,2026
 1557534,Selim Salau,Nigeria,Uganda,"Nigeria Cricket Federation Oval 1, Abuja",2026-10-25,T20I,30,24,4,1,1,125.0,2026
 1557534,VD Adewoye,Nigeria,Uganda,"Nigeria Cricket Federation Oval 1, Abuja",2026-10-25,T20I,5,5,0,0,0,100.0,2026
+1557543,A Dalzell,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,1,4,0,0,1,25.0,2026
+1557543,A Hunter,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,21,16,3,0,1,131.25,2026
+1557543,AA Harrison,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,13,11,0,0,0,118.18,2026
+1557543,AK Maguire,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,1,1,0,0,0,100.0,2026
+1557543,C Murray,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,0,1,0,0,1,0.0,2026
+1557543,GH Lewis,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,4,5,0,0,1,80.0,2026
+1557543,GWHM Perera,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,53,41,8,1,0,129.27,2026
+1557543,J Maguire,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,1,4,0,0,1,25.0,2026
+1557543,KJ McCartney,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,2,5,0,0,1,40.0,2026
+1557543,L Delany,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,15,18,1,0,1,83.33,2026
+1557543,L Little,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,28,36,1,0,1,77.78,2026
+1557543,L Maritz,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,13,19,1,0,1,68.42,2026
+1557543,RMVD Gunaratne,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,53,37,6,1,0,143.24,2026
+1557544,B Tau,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,2,7,0,0,1,28.57,2026
+1557544,D Lohia,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,5,4,0,0,1,125.0,2026
+1557544,DEM Carter,Scotland,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,8,10,1,0,1,80.0,2026
+1557544,GP Tom,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,4,4,0,0,1,100.0,2026
+1557544,H Doriga,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,9,18,1,0,1,50.0,2026
+1557544,HJ Thomas,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,9,9,1,0,1,100.0,2026
+1557544,HL Tau,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,0,1,0,0,1,0.0,2026
+1557544,K Fraser,Scotland,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,45,29,7,1,1,155.17,2026
+1557544,KE Bryce,Scotland,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,14,14,2,0,1,100.0,2026
+1557544,N Vare,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,4,6,1,0,0,66.67,2026
+1557544,P Siaka,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,24,28,2,0,1,85.71,2026
+1557544,PN Sproul,Scotland,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,11,11,1,0,0,100.0,2026
+1557544,S Jimmy,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,8,11,1,0,1,72.73,2026
+1557544,SJ Bryce,Scotland,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,12,15,1,0,0,80.0,2026
+1557544,T Ruma,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,22,31,4,0,1,70.97,2026
+1557544,V Buruka,Papua New Guinea,Scotland,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,1,1,0,0,0,100.0,2026
+1557545,Ayesha Zafar,Pakistan,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,27,18,4,0,0,150.0,2026
+1557545,Dilara Akter,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,9,10,1,0,1,90.0,2026
+1557545,Disha Biswas,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,4,2,0,0,0,200.0,2026
+1557545,Fahima Khatun,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,1,3,0,0,1,33.33,2026
+1557545,Muneeba Ali,Pakistan,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,31,34,2,0,0,91.18,2026
+1557545,Nahida Akter,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,0,1,0,0,1,0.0,2026
+1557545,Nigar Sultana,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,27,20,2,1,1,135.0,2026
+1557545,Rabeya Khan,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,11,18,0,0,1,61.11,2026
+1557545,Ritu Moni,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,2,3,0,0,1,66.67,2026
+1557545,S Mostary,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,6,7,1,0,1,85.71,2026
+1557545,S Rani,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,11,16,2,0,1,68.75,2026
+1557545,Sadaf Shamas,Pakistan,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,37,37,4,1,1,100.0,2026
+1557545,Sharmin Akhter,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,9,20,1,0,1,45.0,2026
+1557545,Shawaal Zulfiqar,Pakistan,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,16,6,4,0,1,266.67,2026
+1557545,Shorna Akter,Bangladesh,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-12,T20I,21,20,1,0,0,105.0,2026
+1557546,B de Leede,Netherlands,Thailand,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,37,39,3,0,1,94.87,2026
+1557546,F Overdijk,Netherlands,Thailand,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,7,5,1,0,1,140.0,2026
+1557546,HDJ Siegers,Netherlands,Thailand,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,42,28,5,1,0,150.0,2026
+1557546,IJR Zwilling,Netherlands,Thailand,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,3,4,0,0,0,75.0,2026
+1557546,N Chaiwai,Thailand,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,22,20,1,0,0,110.0,2026
+1557546,N Chantam,Thailand,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,55,47,5,1,1,117.02,2026
+1557546,N Koncharoenkai,Thailand,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,54,49,4,0,0,110.2,2026
+1557546,P Maya,Thailand,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,2,4,0,0,1,50.0,2026
+1557546,P Molkenboer,Netherlands,Thailand,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,12,13,0,0,1,92.31,2026
+1557546,R Rijke,Netherlands,Thailand,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,0,2,0,0,1,0.0,2026
+1557546,SL Kalis,Netherlands,Thailand,"Seven Districts Sports Club, Ajman",2026-11-12,T20I,33,26,2,1,0,126.92,2026
+1557547,C Abel,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,7,5,0,0,0,140.0,2026
+1557547,DEM Carter,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,62,55,3,0,1,112.73,2026
+1557547,EMKNH Senavirathna,Sri Lanka,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,16,11,0,1,0,145.45,2026
+1557547,GWHM Perera,Sri Lanka,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,0,1,0,0,1,0.0,2026
+1557547,H Madavi,Sri Lanka,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,24,26,2,0,1,92.31,2026
+1557547,HRA Rainey,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,1,2,0,0,0,50.0,2026
+1557547,I Dulani,Sri Lanka,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,16,23,1,0,1,69.57,2026
+1557547,K Fraser,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,0,3,0,0,1,0.0,2026
+1557547,KE Bryce,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,4,8,1,0,1,50.0,2026
+1557547,KL Gordon,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,5,5,0,0,1,100.0,2026
+1557547,M McColl,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,16,14,1,0,1,114.29,2026
+1557547,NND de Silva,Sri Lanka,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,0,2,0,0,1,0.0,2026
+1557547,PA Chatterji,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,9,12,0,0,1,75.0,2026
+1557547,PN Sproul,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,1,10,0,0,1,10.0,2026
+1557547,RMVD Gunaratne,Sri Lanka,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,49,41,3,1,1,119.51,2026
+1557547,SJ Bryce,Scotland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,2,6,0,0,0,33.33,2026
+1557547,WK Dilhari,Sri Lanka,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,2,5,0,0,1,40.0,2026
+1557548,A Dalzell,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,11,7,0,1,0,157.14,2026
+1557548,A Hunter,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,29,27,3,0,1,107.41,2026
+1557548,AA Harrison,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,2,1,0,0,0,200.0,2026
+1557548,ATS Silva,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,6,7,0,0,0,85.71,2026
+1557548,ER Oza,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,51,45,5,1,1,113.33,2026
+1557548,GH Lewis,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,71,40,12,1,1,177.5,2026
+1557548,H Hotchandani,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,5,5,1,0,1,100.0,2026
+1557548,I Nandakumar,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,2,6,0,0,1,33.33,2026
+1557548,J Thirukkumaran,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,13,21,0,0,1,61.9,2026
+1557548,L Delany,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,18,16,0,0,0,112.5,2026
+1557548,L Little,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,7,6,1,0,1,116.67,2026
+1557548,L Maritz,Ireland,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,29,23,3,0,1,126.09,2026
+1557548,MP Kulkarni,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,6,12,0,0,1,50.0,2026
+1557548,Rinitha Rajith,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,0,1,0,0,1,0.0,2026
+1557548,S Dharnidharka,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,18,19,3,0,1,94.74,2026
+1557548,S Kotte,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,1,2,0,0,0,50.0,2026
+1557548,Theertha Satish,United Arab Emirates,Ireland,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,2,2,0,0,1,100.0,2026
+1557549,A Suwanchonrathi,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,5,6,0,0,1,83.33,2026
+1557549,Ayesha Zafar,Pakistan,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,59,26,10,1,0,226.92,2026
+1557549,C Sutthiruang,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,8,8,0,0,0,100.0,2026
+1557549,Muneeba Ali,Pakistan,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,37,27,3,1,0,137.04,2026
+1557549,N Chaiwai,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,23,27,1,0,1,85.19,2026
+1557549,N Chantam,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,43,24,7,1,1,179.17,2026
+1557549,N Koncharoenkai,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,10,6,2,0,0,166.67,2026
+1557549,O Kamchomphu,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,2,2,0,0,1,100.0,2026
+1557549,P Maya,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,33,22,2,2,1,150.0,2026
+1557549,S Laomi,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,0,2,0,0,1,0.0,2026
+1557549,SR Plant,Thailand,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,20,23,0,0,1,86.96,2026
+1557549,Sadaf Shamas,Pakistan,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,37,32,2,2,1,115.62,2026
+1557549,Shawaal Zulfiqar,Pakistan,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-13,T20I,42,35,2,3,1,120.0,2026
+1557550,B Biza,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,12,17,1,0,1,70.59,2026
+1557550,C Mutasa,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,3,4,0,0,0,75.0,2026
+1557550,CS Mugeri-Tiripano,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,40,30,2,1,1,133.33,2026
+1557550,Dilara Akter,Bangladesh,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,68,49,8,0,0,138.78,2026
+1557550,J Nkomo,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,35,29,2,2,1,120.69,2026
+1557550,K Ndlovu,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,22,26,3,0,1,84.62,2026
+1557550,M Mavunga,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,8,5,1,0,1,160.0,2026
+1557550,N Gwanzura,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,11,5,1,0,0,220.0,2026
+1557550,S Rani,Bangladesh,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,45,43,6,0,1,104.65,2026
+1557550,SM Mayers,Zimbabwe,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,0,4,0,0,1,0.0,2026
+1557550,Sharmin Akhter,Bangladesh,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-13,T20I,6,13,0,0,0,46.15,2026
+1557551,A Suwanchonrathi,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,5,4,1,0,1,125.0,2026
+1557551,B Biza,Zimbabwe,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,9,8,2,0,1,112.5,2026
+1557551,C Mutasa,Zimbabwe,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,11,12,2,0,1,91.67,2026
+1557551,C Sutthiruang,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,0,1,0,0,1,0.0,2026
+1557551,CS Mugeri-Tiripano,Zimbabwe,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,9,17,1,0,1,52.94,2026
+1557551,Chayanisa Phengpaen,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,1,6,0,0,1,16.67,2026
+1557551,J Nkomo,Zimbabwe,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,16,27,0,0,0,59.26,2026
+1557551,K Ndlovu,Zimbabwe,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,56,49,7,0,1,114.29,2026
+1557551,N Chaiwai,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,6,6,0,0,1,100.0,2026
+1557551,N Chantam,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,2,3,0,0,1,66.67,2026
+1557551,N Koncharoenkai,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,1,6,0,0,1,16.67,2026
+1557551,O Kamchomphu,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,15,28,0,0,1,53.57,2026
+1557551,P Maya,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,19,15,2,0,1,126.67,2026
+1557551,S Laomi,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,10,14,1,0,1,71.43,2026
+1557551,SM Mayers,Zimbabwe,Thailand,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,2,7,0,0,1,28.57,2026
+1557551,SR Plant,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,0,3,0,0,1,0.0,2026
+1557551,T Putthawong,Thailand,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,14,15,0,0,0,93.33,2026
+1557552,Ayesha Zafar,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,2,4,0,0,1,50.0,2026
+1557552,B de Leede,Netherlands,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,39,23,8,0,1,169.57,2026
+1557552,Eyman Fatima,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,14,11,1,0,1,127.27,2026
+1557552,Gull Feroza,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,23,21,1,0,0,109.52,2026
+1557552,HDJ Siegers,Netherlands,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,39,27,3,2,1,144.44,2026
+1557552,Muneeba Ali,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,22,26,1,0,1,84.62,2026
+1557552,P Molkenboer,Netherlands,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,8,13,1,0,0,61.54,2026
+1557552,SL Kalis,Netherlands,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,33,26,4,0,0,126.92,2026
+1557552,Sadaf Shamas,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,17,20,3,0,1,85.0,2026
+1557552,Shawaal Zulfiqar,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,10,8,2,0,1,125.0,2026
+1557552,Tuba Hassan,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,14,13,2,0,1,107.69,2026
+1557552,Umm-e-Hani,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,8,12,0,0,1,66.67,2026
+1557552,Waheeda Akhtar,Pakistan,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,10,5,1,0,0,200.0,2026
+1557553,ATS Silva,United Arab Emirates,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,1,3,0,0,0,33.33,2026
+1557553,DEM Carter,Scotland,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,0,3,0,0,1,0.0,2026
+1557553,ER Oza,United Arab Emirates,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,64,52,7,0,0,123.08,2026
+1557553,H Hotchandani,United Arab Emirates,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,43,42,4,0,1,102.38,2026
+1557553,K Fraser,Scotland,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,15,13,2,0,1,115.38,2026
+1557553,KE Bryce,Scotland,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,51,36,7,0,0,141.67,2026
+1557553,PN Sproul,Scotland,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,16,16,2,0,0,100.0,2026
+1557553,Rinitha Rajith,United Arab Emirates,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,16,10,3,0,1,160.0,2026
+1557553,S Dharnidharka,United Arab Emirates,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,0,3,0,0,1,0.0,2026
+1557553,SJ Bryce,Scotland,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,43,42,5,0,1,102.38,2026
+1557553,Theertha Satish,United Arab Emirates,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-15,T20I,9,10,1,0,1,90.0,2026
+1557554,B Tau,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,15,27,0,0,1,55.56,2026
+1557554,D Lohia,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,0,1,0,0,0,0.0,2026
+1557554,EMKNH Senavirathna,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,10,5,1,0,0,200.0,2026
+1557554,GP Tom,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,9,7,1,0,0,128.57,2026
+1557554,GWHM Perera,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,20,21,2,0,1,95.24,2026
+1557554,H Doriga,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,0,2,0,0,1,0.0,2026
+1557554,H Madavi,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,8,6,0,0,1,133.33,2026
+1557554,HJ Thomas,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,0,3,0,0,1,0.0,2026
+1557554,HL Tau,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,5,9,0,0,1,55.56,2026
+1557554,I Dulani,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,32,21,2,2,1,152.38,2026
+1557554,L Rajadurai,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,0,9,0,0,1,0.0,2026
+1557554,N Vare,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,15,20,3,0,1,75.0,2026
+1557554,NND de Silva,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,13,9,1,0,0,144.44,2026
+1557554,P Siaka,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,25,25,1,0,1,100.0,2026
+1557554,RMVD Gunaratne,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,51,48,5,1,1,106.25,2026
+1557554,S Jimmy,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,2,7,0,0,1,28.57,2026
+1557554,T Ruma,Papua New Guinea,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,7,10,1,0,1,70.0,2026
+1557554,WK Dilhari,Sri Lanka,Papua New Guinea,"Seven Districts Sports Club, Ajman",2026-11-15,T20I,14,10,1,0,1,140.0,2026
+1557555,B de Leede,Netherlands,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,17,20,1,0,1,85.0,2026
+1557555,Dilara Akter,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,51,46,4,2,1,110.87,2026
+1557555,Disha Biswas,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,2,1,0,0,0,200.0,2026
+1557555,F Overdijk,Netherlands,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,12,11,0,0,0,109.09,2026
+1557555,HDJ Siegers,Netherlands,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,8,7,1,0,1,114.29,2026
+1557555,IJR Zwilling,Netherlands,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,3,4,0,0,1,75.0,2026
+1557555,Jannatul Ferdus,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,1,1,0,0,0,100.0,2026
+1557555,Nigar Sultana,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,20,22,0,0,1,90.91,2026
+1557555,P Molkenboer,Netherlands,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,20,24,1,0,1,83.33,2026
+1557555,R Rijke,Netherlands,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,1,2,0,0,0,50.0,2026
+1557555,Rabeya Khan,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,0,1,0,0,1,0.0,2026
+1557555,Ritu Moni,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,0,1,0,0,1,0.0,2026
+1557555,S Mostary,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,6,9,0,0,1,66.67,2026
+1557555,S Rani,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,2,4,0,0,1,50.0,2026
+1557555,SL Kalis,Netherlands,Bangladesh,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,68,50,8,0,0,136.0,2026
+1557555,Sharmin Akhter,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,19,22,1,0,1,86.36,2026
+1557555,Shorna Akter,Bangladesh,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,19,13,2,0,1,146.15,2026
+1557556,Ayesha Zafar,Pakistan,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,42,27,6,1,1,155.56,2026
+1557556,B Biza,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,0,2,0,0,1,0.0,2026
+1557556,C Mutasa,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,4,7,0,0,1,57.14,2026
+1557556,CS Mugeri-Tiripano,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,31,34,3,0,1,91.18,2026
+1557556,CT Dhururu,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,17,14,2,0,0,121.43,2026
+1557556,Eyman Fatima,Pakistan,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,16,14,1,0,0,114.29,2026
+1557556,J Nkomo,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,13,14,1,0,1,92.86,2026
+1557556,K Ndlovu,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,14,24,2,0,1,58.33,2026
+1557556,M Mavunga,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,0,1,0,0,1,0.0,2026
+1557556,Muneeba Ali,Pakistan,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,51,49,5,0,0,104.08,2026
+1557556,N Gwanzura,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,15,18,2,0,1,83.33,2026
+1557556,N Sibanda,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,2,3,0,0,0,66.67,2026
+1557556,SM Mayers,Zimbabwe,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,0,3,0,0,1,0.0,2026
+1557556,Sadaf Shamas,Pakistan,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,7,9,1,0,1,77.78,2026
+1557556,Shawaal Zulfiqar,Pakistan,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,16,15,1,1,1,106.67,2026
+1557556,Tuba Hassan,Pakistan,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,6,6,0,0,1,100.0,2026
+1557557,A Hunter,Ireland,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,11,16,2,0,1,68.75,2026
+1557557,AA Harrison,Ireland,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,16,6,1,1,0,266.67,2026
+1557557,B Tau,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,0,2,0,0,1,0.0,2026
+1557557,GH Lewis,Ireland,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,60,40,7,1,1,150.0,2026
+1557557,GP Tom,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,1,1,0,0,0,100.0,2026
+1557557,H Doriga,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,10,7,1,0,1,142.86,2026
+1557557,HJ Thomas,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,0,2,0,0,1,0.0,2026
+1557557,HL Tau,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,10,5,2,0,0,200.0,2026
+1557557,L Delany,Ireland,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,17,16,0,0,0,106.25,2026
+1557557,L Little,Ireland,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,33,26,5,0,1,126.92,2026
+1557557,L Maritz,Ireland,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,16,16,0,0,1,100.0,2026
+1557557,L Rajadurai,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,1,5,0,0,1,20.0,2026
+1557557,N Vare,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,39,56,5,0,1,69.64,2026
+1557557,P Siaka,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,20,20,3,0,1,100.0,2026
+1557557,S Jimmy,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,4,3,1,0,1,133.33,2026
+1557557,T Ruma,Papua New Guinea,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-16,T20I,18,19,2,0,1,94.74,2026
+1557558,ATS Silva,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,1,1,0,0,1,100.0,2026
+1557558,EMKNH Senavirathna,Sri Lanka,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,25,25,2,0,1,100.0,2026
+1557558,ER Oza,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,42,41,2,0,1,102.44,2026
+1557558,H Hotchandani,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,2,2,0,0,1,100.0,2026
+1557558,H Madavi,Sri Lanka,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,4,6,0,0,0,66.67,2026
+1557558,I Dulani,Sri Lanka,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,0,1,0,0,1,0.0,2026
+1557558,I Nandakumar,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,1,1,0,0,0,100.0,2026
+1557558,J Thirukkumaran,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,4,9,0,0,1,44.44,2026
+1557558,MP Kulkarni,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,0,1,0,0,0,0.0,2026
+1557558,RMVD Gunaratne,Sri Lanka,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,63,45,4,2,0,140.0,2026
+1557558,Rinitha Rajith,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,0,1,0,0,1,0.0,2026
+1557558,S Dharnidharka,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,12,16,0,0,1,75.0,2026
+1557558,S Kavindi,Sri Lanka,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,13,10,2,0,0,130.0,2026
+1557558,S Kotte,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,2,1,0,0,0,200.0,2026
+1557558,S Sandeepani,Sri Lanka,United Arab Emirates,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,1,3,0,0,1,33.33,2026
+1557558,Theertha Satish,United Arab Emirates,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-16,T20I,40,47,2,0,1,85.11,2026
+1557559,Al Maseera Jahangir,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,29,28,2,0,1,103.57,2026
+1557559,B Tau,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,8,17,0,0,1,47.06,2026
+1557559,E Pokana,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,5,15,0,0,1,33.33,2026
+1557559,ER Oza,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,77,64,11,1,1,120.31,2026
+1557559,H Hotchandani,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,6,11,0,0,1,54.55,2026
+1557559,HJ Thomas,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,0,1,0,0,1,0.0,2026
+1557559,HL Tau,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,6,5,1,0,1,120.0,2026
+1557559,I Nandakumar,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,3,1,0,0,0,300.0,2026
+1557559,J Thirukkumaran,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,2,3,0,0,0,66.67,2026
+1557559,L Rajadurai,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,13,16,2,0,1,81.25,2026
+1557559,N Vare,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,1,17,0,0,1,5.88,2026
+1557559,P Siaka,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,15,20,1,0,1,75.0,2026
+1557559,Rinitha Rajith,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,8,11,1,0,1,72.73,2026
+1557559,S Dharnidharka,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,0,1,0,0,1,0.0,2026
+1557559,T Ruma,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,8,12,1,0,1,66.67,2026
+1557559,Theertha Satish,United Arab Emirates,Papua New Guinea,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,4,3,1,0,1,133.33,2026
+1557559,V Buruka,Papua New Guinea,United Arab Emirates,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,2,6,0,0,1,33.33,2026
+1557560,A Hunter,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,1,2,0,0,1,50.0,2026
+1557560,AA Harrison,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,11,21,0,0,1,52.38,2026
+1557560,AK Maguire,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,3,3,0,0,1,100.0,2026
+1557560,C Murray,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,1,8,0,0,1,12.5,2026
+1557560,DEM Carter,Scotland,Ireland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,30,31,4,0,1,96.77,2026
+1557560,G Dempsey,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,12,22,0,0,1,54.55,2026
+1557560,GH Lewis,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,20,22,3,0,1,90.91,2026
+1557560,J Maguire,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,11,17,0,0,0,64.71,2026
+1557560,K Fraser,Scotland,Ireland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,21,13,2,0,1,161.54,2026
+1557560,KE Bryce,Scotland,Ireland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,7,5,1,0,0,140.0,2026
+1557560,L Delany,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,0,2,0,0,1,0.0,2026
+1557560,L Little,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,3,8,0,0,1,37.5,2026
+1557560,L Maritz,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,2,4,0,0,1,50.0,2026
+1557560,LA McBride,Ireland,Scotland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,5,8,0,0,1,62.5,2026
+1557560,SJ Bryce,Scotland,Ireland,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,4,3,0,0,0,133.33,2026
+1557561,B Biza,Zimbabwe,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,28,23,3,0,0,121.74,2026
+1557561,B de Leede,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,2,4,0,0,1,50.0,2026
+1557561,F Overdijk,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,8,8,0,0,0,100.0,2026
+1557561,HDJ Siegers,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,10,9,1,0,1,111.11,2026
+1557561,IJR Zwilling,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,10,8,1,0,1,125.0,2026
+1557561,K Ndlovu,Zimbabwe,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,74,45,6,6,1,164.44,2026
+1557561,M Mupachikwa,Zimbabwe,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,33,36,4,0,1,91.67,2026
+1557561,MIW van den Raad,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,6,3,0,0,0,200.0,2026
+1557561,N Gwanzura,Zimbabwe,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,23,16,1,1,0,143.75,2026
+1557561,P Molkenboer,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,1,4,0,0,1,25.0,2026
+1557561,R Rijke,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,52,51,5,0,1,101.96,2026
+1557561,S Khurana,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,23,29,1,0,1,79.31,2026
+1557561,SL Kalis,Netherlands,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-18,T20I,5,4,1,0,1,125.0,2026
+1557562,A Suwanchonrathi,Thailand,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,4,1,1,0,0,400.0,2026
+1557562,C Sutthiruang,Thailand,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,3,3,0,0,0,100.0,2026
+1557562,Dilara Akter,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,2,8,0,0,1,25.0,2026
+1557562,N Chaiwai,Thailand,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,33,36,3,0,1,91.67,2026
+1557562,N Chantam,Thailand,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,0,3,0,0,1,0.0,2026
+1557562,N Koncharoenkai,Thailand,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,57,51,6,1,1,111.76,2026
+1557562,Nigar Sultana,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,45,36,5,0,1,125.0,2026
+1557562,P Maya,Thailand,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,17,15,1,1,1,113.33,2026
+1557562,Ritu Moni,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,12,8,1,0,0,150.0,2026
+1557562,S Mostary,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,28,26,5,0,1,107.69,2026
+1557562,S Rani,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,12,8,1,0,1,150.0,2026
+1557562,SR Plant,Thailand,Bangladesh,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,13,11,0,0,0,118.18,2026
+1557562,Sharmin Akhter,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,16,23,2,0,1,69.57,2026
+1557562,Shorna Akter,Bangladesh,Thailand,"Seven Districts Sports Club, Ajman",2026-11-18,T20I,14,11,1,0,0,127.27,2026
+1557563,DEM Carter,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,19,23,2,0,1,82.61,2026
+1557563,F Overdijk,Netherlands,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,8,7,0,0,1,114.29,2026
+1557563,IF Watson,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,5,5,0,0,1,100.0,2026
+1557563,K Fraser,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,25,25,3,0,1,100.0,2026
+1557563,KE Bryce,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,34,31,2,0,1,109.68,2026
+1557563,KL Gordon,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,1,1,0,0,1,100.0,2026
+1557563,P Molkenboer,Netherlands,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,43,44,5,0,1,97.73,2026
+1557563,PA Chatterji,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,4,5,0,0,1,80.0,2026
+1557563,PN Sproul,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,23,15,3,0,0,153.33,2026
+1557563,R Rijke,Netherlands,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,4,5,0,0,0,80.0,2026
+1557563,S Khurana,Netherlands,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,41,36,6,0,0,113.89,2026
+1557563,SJ Bryce,Scotland,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,19,19,0,0,1,100.0,2026
+1557563,SL Kalis,Netherlands,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,52,27,6,2,0,192.59,2026
+1557564,B Biza,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,3,10,0,0,1,30.0,2026
+1557564,C Mutasa,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,4,5,0,0,1,80.0,2026
+1557564,CS Mugeri-Tiripano,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,0,2,0,0,1,0.0,2026
+1557564,CT Dhururu,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,0,9,0,0,1,0.0,2026
+1557564,GWHM Perera,Sri Lanka,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,22,30,2,0,1,73.33,2026
+1557564,H Madavi,Sri Lanka,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,2,5,0,0,0,40.0,2026
+1557564,J Nkomo,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,1,3,0,0,1,33.33,2026
+1557564,K Ndlovu,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,19,24,2,0,1,79.17,2026
+1557564,M Mupachikwa,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,15,19,1,0,1,78.95,2026
+1557564,N Gwanzura,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,4,11,0,0,1,36.36,2026
+1557564,N Sibanda,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,6,13,0,0,0,46.15,2026
+1557564,O Chare,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,8,14,0,0,0,57.14,2026
+1557564,RMVD Gunaratne,Sri Lanka,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,39,35,6,0,0,111.43,2026
+1557564,T Makusha,Zimbabwe,Sri Lanka,"Seven Districts Sports Club, Ajman",2026-11-20,T20I,4,6,0,0,1,66.67,2026
+1557565,A Hunter,Ireland,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,37,32,4,0,0,115.62,2026
+1557565,Ayesha Zafar,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,8,12,1,0,1,66.67,2026
+1557565,Eyman Fatima,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,12,14,1,0,1,85.71,2026
+1557565,GH Lewis,Ireland,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,71,46,9,1,1,154.35,2026
+1557565,L Maritz,Ireland,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,1,3,0,0,0,33.33,2026
+1557565,Momina Riasat,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,2,5,0,0,1,40.0,2026
+1557565,Muneeba Ali,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,14,14,2,0,1,100.0,2026
+1557565,Nashra Sandhu,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,2,2,0,0,0,100.0,2026
+1557565,Sadaf Shamas,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,7,7,1,0,1,100.0,2026
+1557565,Shawaal Zulfiqar,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,1,3,0,0,1,33.33,2026
+1557565,Tasmia Rubab,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,1,2,0,0,1,50.0,2026
+1557565,Tuba Hassan,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,20,21,2,0,1,95.24,2026
+1557565,Umaima Sohail,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,35,30,3,0,0,116.67,2026
+1557565,Umm-e-Hani,Pakistan,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-20,T20I,1,2,0,0,1,50.0,2026
+1557566,C de Lange,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,0,4,0,0,0,0.0,2026
+1557566,CH van Koolwijk,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,0,3,0,0,1,0.0,2026
+1557566,F Overdijk,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,0,1,0,0,1,0.0,2026
+1557566,H Madavi,Sri Lanka,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,21,14,3,0,0,150.0,2026
+1557566,I Dulani,Sri Lanka,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,6,7,1,0,1,85.71,2026
+1557566,IJR Zwilling,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,14,22,0,0,1,63.64,2026
+1557566,MIW van den Raad,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,3,4,0,0,0,75.0,2026
+1557566,P Molkenboer,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,7,18,0,0,1,38.89,2026
+1557566,R Rijke,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,0,3,0,0,1,0.0,2026
+1557566,RA Lawrence,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,0,1,0,0,1,0.0,2026
+1557566,RMVD Gunaratne,Sri Lanka,Netherlands,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,29,23,5,0,0,126.09,2026
+1557566,S Khurana,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,0,1,0,0,1,0.0,2026
+1557566,S Siegers,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,1,9,0,0,0,11.11,2026
+1557566,SL Kalis,Netherlands,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-22,T20I,26,40,2,0,1,65.0,2026
+1557567,DEM Carter,Scotland,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,18,21,2,0,1,85.71,2026
+1557567,EL Watson,Scotland,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,6,8,0,0,0,75.0,2026
+1557567,Gull Feroza,Pakistan,Scotland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,54,43,7,0,0,125.58,2026
+1557567,K Fraser,Scotland,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,21,25,2,0,1,84.0,2026
+1557567,KE Bryce,Scotland,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,53,36,7,1,1,147.22,2026
+1557567,Muneeba Ali,Pakistan,Scotland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,59,48,9,0,0,122.92,2026
+1557567,PA Chatterji,Scotland,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,7,9,1,0,0,77.78,2026
+1557567,PN Sproul,Scotland,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,0,2,0,0,1,0.0,2026
+1557567,SJ Bryce,Scotland,Pakistan,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,17,19,0,0,1,89.47,2026
+1557567,Shawaal Zulfiqar,Pakistan,Scotland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,13,12,1,0,1,108.33,2026
+1557568,A Dalzell,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,11,8,1,0,0,137.5,2026
+1557568,A Hunter,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,52,47,6,0,1,110.64,2026
+1557568,AA Harrison,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,4,5,0,0,1,80.0,2026
+1557568,B Biza,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,2,6,0,0,1,33.33,2026
+1557568,C Murray,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,5,5,0,0,0,100.0,2026
+1557568,C Mutasa,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,2,2,0,0,1,100.0,2026
+1557568,CS Mugeri-Tiripano,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,13,20,0,0,1,65.0,2026
+1557568,CT Dhururu,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,1,4,0,0,1,25.0,2026
+1557568,G Dempsey,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,4,4,0,0,1,100.0,2026
+1557568,GH Lewis,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,1,7,0,0,1,14.29,2026
+1557568,J Nkomo,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,6,8,1,0,1,75.0,2026
+1557568,L Delany,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,0,2,0,0,1,0.0,2026
+1557568,L Little,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,33,30,4,0,1,110.0,2026
+1557568,L Maritz,Ireland,Zimbabwe,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,5,10,1,0,1,50.0,2026
+1557568,M Mavunga,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,22,15,3,0,1,146.67,2026
+1557568,M Mupachikwa,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,17,23,1,0,1,73.91,2026
+1557568,N Gwanzura,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,38,30,4,1,1,126.67,2026
+1557568,N Sibanda,Zimbabwe,Ireland,"Seven Districts Sports Club, Ajman",2026-11-22,T20I,11,12,0,0,1,91.67,2026
+1557569,Ayesha Zafar,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,9,5,2,0,1,180.0,2026
+1557569,Eyman Fatima,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,10,17,0,0,1,58.82,2026
+1557569,GWHM Perera,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,9,15,1,0,1,60.0,2026
+1557569,Gull Feroza,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,2,0,0,1,0.0,2026
+1557569,H Madavi,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,6,8,1,0,1,75.0,2026
+1557569,I Dulani,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,56,38,5,2,1,147.37,2026
+1557569,Momina Riasat,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,2,3,0,0,0,66.67,2026
+1557569,Muneeba Ali,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,7,11,0,0,1,63.64,2026
+1557569,NND de Silva,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,13,15,0,0,1,86.67,2026
+1557569,Nashra Sandhu,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,5,7,0,0,1,71.43,2026
+1557569,R Sewwandi,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,1,3,0,0,0,33.33,2026
+1557569,RMVD Gunaratne,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,30,23,2,1,1,130.43,2026
+1557569,S Kavindi,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,16,14,3,0,1,114.29,2026
+1557569,Shawaal Zulfiqar,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,4,6,0,0,1,66.67,2026
+1557569,Tasmia Rubab,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,23,11,0,3,0,209.09,2026
+1557569,Tuba Hassan,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,24,18,2,1,1,133.33,2026
+1557569,Umaima Sohail,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,36,37,3,0,1,97.3,2026
+1557569,Umm-e-Hani,Pakistan,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,5,3,1,0,1,166.67,2026
+1557569,WK Dilhari,Sri Lanka,Pakistan,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,4,5,0,0,0,80.0,2026
+1557570,A Mazvishaya,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,5,7,0,0,1,71.43,2026
+1557570,B Biza,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,9,16,0,0,1,56.25,2026
+1557570,C Abel,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,3,3,0,0,0,100.0,2026
+1557570,C Mutasa,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,4,5,1,0,1,80.0,2026
+1557570,CS Mugeri-Tiripano,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,22,23,4,0,1,95.65,2026
+1557570,DEM Carter,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,3,0,0,1,0.0,2026
+1557570,IF Watson,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,9,9,1,0,0,100.0,2026
+1557570,J Nkomo,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,2,0,0,1,0.0,2026
+1557570,K Fraser,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,5,0,0,1,0.0,2026
+1557570,K Ndlovu,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,1,0,0,1,0.0,2026
+1557570,KE Bryce,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,69,48,6,2,1,143.75,2026
+1557570,KL Gordon,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,1,0,0,1,0.0,2026
+1557570,M Mupachikwa,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,11,17,1,0,1,64.71,2026
+1557570,N Gwanzura,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,7,11,1,0,1,63.64,2026
+1557570,N Sibanda,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,3,10,0,0,1,30.0,2026
+1557570,O Chare,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,4,0,0,0,0.0,2026
+1557570,PA Chatterji,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,9,14,0,0,1,64.29,2026
+1557570,PN Sproul,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,12,15,0,0,1,80.0,2026
+1557570,SJ Bryce,Scotland,Zimbabwe,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,25,22,2,0,1,113.64,2026
+1557570,T Makusha,Zimbabwe,Scotland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-23,T20I,0,2,0,0,1,0.0,2026
+1557571,A Hunter,Ireland,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,46,35,5,0,1,131.43,2026
+1557571,AA Harrison,Ireland,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,16,15,0,1,0,106.67,2026
+1557571,C de Lange,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,4,7,0,0,0,57.14,2026
+1557571,CH van Koolwijk,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,6,8,0,0,0,75.0,2026
+1557571,F Overdijk,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,35,28,2,0,1,125.0,2026
+1557571,GH Lewis,Ireland,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,37,24,7,0,1,154.17,2026
+1557571,IJR Zwilling,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,0,2,0,0,1,0.0,2026
+1557571,L Little,Ireland,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,0,1,0,0,1,0.0,2026
+1557571,L Maritz,Ireland,Netherlands,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,57,45,4,1,0,126.67,2026
+1557571,MIW van den Raad,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,9,11,0,0,1,81.82,2026
+1557571,P Molkenboer,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,46,38,6,0,1,121.05,2026
+1557571,R Rijke,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,3,4,0,0,1,75.0,2026
+1557571,RA Lawrence,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,1,3,0,0,1,33.33,2026
+1557571,S Khurana,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,1,4,0,0,1,25.0,2026
+1557571,S Siegers,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,2,3,0,0,1,66.67,2026
+1557571,SL Kalis,Netherlands,Ireland,"Seven Districts Sports Club, Ajman",2026-11-23,T20I,8,10,1,0,1,80.0,2026
+1557572,A Dalzell,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,24,25,1,0,1,96.0,2026
+1557572,A Hunter,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,10,15,0,0,1,66.67,2026
+1557572,AA Harrison,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,5,7,0,0,1,71.43,2026
+1557572,AK Maguire,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,4,8,0,0,0,50.0,2026
+1557572,C Murray,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,3,6,0,0,1,50.0,2026
+1557572,EMKNH Senavirathna,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,3,6,0,0,1,50.0,2026
+1557572,G Dempsey,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,13,13,2,0,1,100.0,2026
+1557572,GH Lewis,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,4,3,1,0,1,133.33,2026
+1557572,H Madavi,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,0,1,0,0,1,0.0,2026
+1557572,I Dulani,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,44,25,4,2,0,176.0,2026
+1557572,KJ McCartney,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,1,4,0,0,1,25.0,2026
+1557572,L Delany,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,7,13,0,0,1,53.85,2026
+1557572,L Little,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,15,17,2,0,1,88.24,2026
+1557572,L Maritz,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,3,6,0,0,1,50.0,2026
+1557572,RMVD Gunaratne,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,10,13,0,0,1,76.92,2026
+1557572,S Kavindi,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,25,22,4,0,1,113.64,2026
+1557572,WK Dilhari,Sri Lanka,Ireland,"Karwan Sports Club Cricket Ground, Ajman",2026-11-25,T20I,16,10,2,0,0,160.0,2026
 1558231,A Balbirnie,Ireland,Namibia,"High Performance Oval, Windhoek",2026-10-22,ODI,20,25,3,0,1,80.0,2026
 1558231,AR McBrine,Ireland,Namibia,"High Performance Oval, Windhoek",2026-10-22,ODI,8,10,0,0,0,80.0,2026
 1558231,BM Scholtz,Namibia,Ireland,"High Performance Oval, Windhoek",2026-10-22,ODI,1,5,0,0,1,20.0,2026
@@ -208338,3 +209089,434 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1559567,Shakeel Ahmed,Oman,Netherlands,"ICC Academy, Dubai",2026-11-02,ODI,0,1,0,0,1,0.0,2026
 1559567,V Shukla,Oman,Netherlands,"ICC Academy, Dubai",2026-11-02,ODI,38,50,4,1,1,76.0,2026
 1559567,ZB Lion-Cachet,Netherlands,Oman,"ICC Academy, Dubai",2026-11-02,ODI,68,75,6,0,0,90.67,2026
+1559568,AD Nath,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,16,34,1,0,1,47.06,2026
+1559568,Aamir Kaleem,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,12,18,2,0,1,66.67,2026
+1559568,Aayan Afzal Khan,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,18,21,0,1,1,85.71,2026
+1559568,Adeeb Usmani,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,47,53,1,3,1,88.68,2026
+1559568,Awais Ali Shah,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,12,31,0,0,1,38.71,2026
+1559568,Basil Hameed,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,43,45,3,2,1,95.56,2026
+1559568,Hammad Mirza,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,29,59,4,0,1,49.15,2026
+1559568,Hassnain Shah,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,3,7,0,0,1,42.86,2026
+1559568,Jatinder Singh,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,3,20,0,0,1,15.0,2026
+1559568,Jay Odedra,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,5,5,0,0,0,100.0,2026
+1559568,Junaid Siddique,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,3,2,0,0,0,150.0,2026
+1559568,K Sonavale,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,5,8,1,0,1,62.5,2026
+1559568,Khuzaima Tanveer,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,3,4,0,0,0,75.0,2026
+1559568,LN Saishiv,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,20,42,1,0,1,47.62,2026
+1559568,Muhammad Shahdad,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,0,3,0,0,1,0.0,2026
+1559568,Mujibur Ali,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,65,84,5,1,1,77.38,2026
+1559568,R Chopra,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,47,79,2,0,1,59.49,2026
+1559568,S Shrivastava,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,10,19,0,1,0,52.63,2026
+1559568,Shakeel Ahmed,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,10,19,0,0,1,52.63,2026
+1559568,V Shukla,Oman,United Arab Emirates,"ICC Academy, Dubai",2026-11-04,ODI,10,21,1,0,1,47.62,2026
+1559568,Waseem Muhammad,United Arab Emirates,Oman,"ICC Academy, Dubai",2026-11-04,ODI,29,28,4,0,1,103.57,2026
+1560718,E Iloku,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,1,12,0,0,1,8.33,2026
+1560718,E Van Zyl,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,5,21,0,0,1,23.81,2026
+1560718,EU Kejarukua,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,3,17,0,0,0,17.65,2026
+1560718,I Nakisuuyi,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,3,12,0,0,1,25.0,2026
+1560718,J Mbabazi,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,0,2,0,0,1,0.0,2026
+1560718,JA Diergaardt,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,5,7,0,0,1,71.43,2026
+1560718,K Awino,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,7,19,0,0,1,36.84,2026
+1560718,KA Green,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,4,9,0,0,1,44.44,2026
+1560718,M Ariokot,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,6,7,1,0,0,85.71,2026
+1560718,M Gorases,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,11,4,2,0,1,275.0,2026
+1560718,M Mwatile,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,2,4,0,0,1,50.0,2026
+1560718,N Benjamin,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,20,33,0,0,0,60.61,2026
+1560718,P Alako,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,2,4,0,0,1,50.0,2026
+1560718,R Musamali,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,42,55,4,0,0,76.36,2026
+1560718,S Nampiina,Uganda,Namibia,Entebbe Cricket Oval,2026-11-06,T20I,6,8,1,0,1,75.0,2026
+1560718,S Tuhadeleni,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,0,4,0,0,0,0.0,2026
+1560718,SA Wittmann,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,11,8,1,1,1,137.5,2026
+1560718,V Hamunyela,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,1,3,0,0,1,33.33,2026
+1560718,W Mwatile,Namibia,Uganda,Entebbe Cricket Oval,2026-11-06,T20I,6,11,0,0,1,54.55,2026
+1560719,A Ikuzwe,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,16,11,0,0,0,145.45,2026
+1560719,AI Chudasama,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,11,14,0,0,0,78.57,2026
+1560719,B Murekatete,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,1,4,0,0,1,25.0,2026
+1560719,C Uwase,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,17,27,1,0,1,62.96,2026
+1560719,CR Pagydyala,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,1,4,0,0,1,25.0,2026
+1560719,E Claridge,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,1,3,0,0,1,33.33,2026
+1560719,F Utagushimaninde,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,15,22,2,0,1,68.18,2026
+1560719,G Ishimwe,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,16,14,3,0,1,114.29,2026
+1560719,GC Bhogle,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,7,19,0,0,1,36.84,2026
+1560719,H Ishimwe,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,0,1,0,0,1,0.0,2026
+1560719,IM Vaghela,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,18,26,1,0,1,69.23,2026
+1560719,L Shetty,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,4,9,0,0,0,44.44,2026
+1560719,M Uwase,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,8,17,0,0,1,47.06,2026
+1560719,MD Bimenyimana,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,0,3,0,0,1,0.0,2026
+1560719,Maahi Madhavan,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,15,8,1,0,1,187.5,2026
+1560719,Pooja Ganesh,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,0,3,0,0,1,0.0,2026
+1560719,RP Singh,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,1,4,0,0,1,25.0,2026
+1560719,Rosine Irera,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,0,2,0,0,0,0.0,2026
+1560719,S Kambalapalli,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,3,13,0,0,1,23.08,2026
+1560719,S Niyomuhoza,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-06,T20I,11,20,0,0,1,55.0,2026
+1560719,T Chopra,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-06,T20I,16,15,0,0,1,106.67,2026
+1560720,AI Chudasama,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,7,7,0,0,1,100.0,2026
+1560720,CR Pagydyala,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,16,21,1,0,1,76.19,2026
+1560720,E Claridge,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,0,1,0,0,1,0.0,2026
+1560720,E Van Zyl,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,0,2,0,0,1,0.0,2026
+1560720,GC Bhogle,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,1,4,0,0,1,25.0,2026
+1560720,IM Vaghela,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,7,7,1,0,1,100.0,2026
+1560720,JA Diergaardt,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,0,1,0,0,1,0.0,2026
+1560720,JL Aras,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,5,2,0,0,0,250.0,2026
+1560720,KA Green,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,5,10,0,0,1,50.0,2026
+1560720,M Gorases,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,12,10,1,0,1,120.0,2026
+1560720,M Mwatile,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,22,27,1,0,1,81.48,2026
+1560720,N Benjamin,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,2,3,0,0,0,66.67,2026
+1560720,NP Doshi,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,19,18,2,0,1,105.56,2026
+1560720,RP Singh,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,12,13,1,0,1,92.31,2026
+1560720,S Kambalapalli,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,33,45,1,0,1,73.33,2026
+1560720,SA Wittmann,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,44,44,3,0,1,100.0,2026
+1560720,SN Shihepo,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,7,6,0,0,1,116.67,2026
+1560720,T Chopra,United States of America,Namibia,Entebbe Cricket Oval,2026-11-07,T20I,0,2,0,0,1,0.0,2026
+1560720,W Mwatile,Namibia,United States of America,Entebbe Cricket Oval,2026-11-07,T20I,20,18,0,1,1,111.11,2026
+1560721,A Ikuzwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,6,11,0,0,1,54.55,2026
+1560721,B Murekatete,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,0,3,0,0,1,0.0,2026
+1560721,C Uwase,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,6,13,0,0,1,46.15,2026
+1560721,E Iloku,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-07,T20I,27,35,1,0,1,77.14,2026
+1560721,F Utagushimaninde,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,17,29,2,0,1,58.62,2026
+1560721,G Ishimwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,10,15,1,0,1,66.67,2026
+1560721,H Ishimwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,6,9,0,0,1,66.67,2026
+1560721,I Nakisuuyi,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-07,T20I,11,11,1,0,1,100.0,2026
+1560721,J Mbabazi,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-07,T20I,3,7,0,0,1,42.86,2026
+1560721,M Ariokot,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-07,T20I,3,4,0,0,0,75.0,2026
+1560721,M Uwase,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,5,11,0,0,1,45.45,2026
+1560721,MD Bimenyimana,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,8,7,0,0,0,114.29,2026
+1560721,P Alako,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-07,T20I,8,8,1,0,1,100.0,2026
+1560721,R Musamali,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-07,T20I,23,31,2,0,1,74.19,2026
+1560721,Rosine Irera,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,2,3,0,0,0,66.67,2026
+1560721,S Nampiina,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-07,T20I,14,24,2,0,1,58.33,2026
+1560721,S Niyomuhoza,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-07,T20I,21,20,2,0,1,105.0,2026
+1560722,A Ikuzwe,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,7,13,0,0,1,53.85,2026
+1560722,B Murekatete,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,0,1,0,0,1,0.0,2026
+1560722,E Van Zyl,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,5,6,0,0,0,83.33,2026
+1560722,F Irakoze,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,0,2,0,0,1,0.0,2026
+1560722,F Utagushimaninde,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,0,2,0,0,1,0.0,2026
+1560722,G Ingabire,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,4,7,0,0,1,57.14,2026
+1560722,G Ishimwe,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,10,23,1,0,1,43.48,2026
+1560722,H Ishimwe,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,8,21,0,0,1,38.1,2026
+1560722,JA Diergaardt,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,4,2,1,0,0,200.0,2026
+1560722,KA Green,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,39,49,2,0,1,79.59,2026
+1560722,M Gorases,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,4,8,0,0,1,50.0,2026
+1560722,M Mwatile,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,2,9,0,0,1,22.22,2026
+1560722,MD Bimenyimana,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,7,17,0,0,1,41.18,2026
+1560722,N Benjamin,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,14,13,0,0,1,107.69,2026
+1560722,R Uwimana,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,0,2,0,0,1,0.0,2026
+1560722,Rosine Irera,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,3,4,0,0,0,75.0,2026
+1560722,S Niyomuhoza,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-08,T20I,9,15,2,0,1,60.0,2026
+1560722,SA Wittmann,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,3,8,0,0,1,37.5,2026
+1560722,SN Shihepo,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,5,10,0,0,1,50.0,2026
+1560722,W Mwatile,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-08,T20I,17,15,0,1,0,113.33,2026
+1560723,AI Chudasama,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,16,19,0,0,1,84.21,2026
+1560723,CR Pagydyala,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,2,6,0,0,1,33.33,2026
+1560723,E Claridge,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,7,7,1,0,1,100.0,2026
+1560723,E Iloku,Uganda,United States of America,Entebbe Cricket Oval,2026-11-08,T20I,2,1,0,0,0,200.0,2026
+1560723,GC Bhogle,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,4,14,0,0,1,28.57,2026
+1560723,IM Vaghela,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,21,28,1,0,1,75.0,2026
+1560723,J Mbabazi,Uganda,United States of America,Entebbe Cricket Oval,2026-11-08,T20I,14,22,0,0,1,63.64,2026
+1560723,NP Doshi,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,17,18,0,0,0,94.44,2026
+1560723,P Alako,Uganda,United States of America,Entebbe Cricket Oval,2026-11-08,T20I,7,7,1,0,1,100.0,2026
+1560723,R Musamali,Uganda,United States of America,Entebbe Cricket Oval,2026-11-08,T20I,27,18,4,0,0,150.0,2026
+1560723,RP Singh,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,10,15,0,0,0,66.67,2026
+1560723,S Kambalapalli,United States of America,Uganda,Entebbe Cricket Oval,2026-11-08,T20I,13,14,1,0,1,92.86,2026
+1560723,S Nampiina,Uganda,United States of America,Entebbe Cricket Oval,2026-11-08,T20I,37,44,2,0,1,84.09,2026
+1560724,B Murekatete,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-10,T20I,6,5,0,0,0,120.0,2026
+1560724,C Uwase,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-10,T20I,19,24,2,0,1,79.17,2026
+1560724,CR Pagydyala,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-10,T20I,12,23,0,0,1,52.17,2026
+1560724,E Claridge,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-10,T20I,12,19,1,0,1,63.16,2026
+1560724,F Utagushimaninde,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-10,T20I,21,17,2,0,1,123.53,2026
+1560724,G Ishimwe,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-10,T20I,20,30,1,0,1,66.67,2026
+1560724,H Ishimwe,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-10,T20I,7,5,0,0,0,140.0,2026
+1560724,IM Vaghela,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-10,T20I,28,30,1,0,1,93.33,2026
+1560724,MD Bimenyimana,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-10,T20I,20,37,0,0,1,54.05,2026
+1560724,NP Doshi,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-10,T20I,19,21,0,0,0,90.48,2026
+1560724,S Kambalapalli,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-10,T20I,2,5,0,0,1,40.0,2026
+1560724,S Niyomuhoza,Rwanda,United States of America,Entebbe Cricket Oval,2026-11-10,T20I,0,2,0,0,1,0.0,2026
+1560724,T Chopra,United States of America,Rwanda,Entebbe Cricket Oval,2026-11-10,T20I,20,22,0,0,0,90.91,2026
+1560725,E Iloku,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,0,7,0,0,1,0.0,2026
+1560725,E Van Zyl,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,1,5,0,0,1,20.0,2026
+1560725,I Nakisuuyi,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,2,6,0,0,1,33.33,2026
+1560725,J Mbabazi,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,1,7,0,0,1,14.29,2026
+1560725,JA Diergaardt,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,10,7,1,0,1,142.86,2026
+1560725,K Awino,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,3,6,0,0,1,50.0,2026
+1560725,K Nainhabo,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,1,5,0,0,0,20.0,2026
+1560725,KA Green,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,6,15,0,0,1,40.0,2026
+1560725,M Ariokot,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,12,19,1,0,1,63.16,2026
+1560725,M Gorases,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,1,7,0,0,1,14.29,2026
+1560725,M Mwatile,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,27,34,0,0,1,79.41,2026
+1560725,N Benjamin,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,5,17,0,0,1,29.41,2026
+1560725,P Alako,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,21,23,3,0,1,91.3,2026
+1560725,R Musamali,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,19,28,1,0,1,67.86,2026
+1560725,S Nampiina,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,4,11,1,0,1,36.36,2026
+1560725,S Walaza,Uganda,Namibia,Entebbe Cricket Oval,2026-11-10,T20I,3,8,0,0,1,37.5,2026
+1560725,SA Wittmann,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,8,13,1,0,1,61.54,2026
+1560725,SN Shihepo,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,0,2,0,0,1,0.0,2026
+1560725,V Hamunyela,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,14,13,1,0,0,107.69,2026
+1560725,W Mwatile,Namibia,Uganda,Entebbe Cricket Oval,2026-11-10,T20I,0,2,0,0,1,0.0,2026
+1560726,B Murekatete,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-11,T20I,2,2,0,0,0,100.0,2026
+1560726,C Uwase,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-11,T20I,14,21,1,0,1,66.67,2026
+1560726,E Iloku,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,0,2,0,0,1,0.0,2026
+1560726,F Utagushimaninde,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-11,T20I,10,15,0,0,1,66.67,2026
+1560726,G Ishimwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-11,T20I,32,46,1,0,1,69.57,2026
+1560726,H Ishimwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-11,T20I,16,15,0,0,0,106.67,2026
+1560726,I Nakisuuyi,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,10,10,1,0,1,100.0,2026
+1560726,J Mbabazi,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,9,25,1,0,1,36.0,2026
+1560726,K Awino,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,13,19,0,0,0,68.42,2026
+1560726,M Ariokot,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,21,19,2,0,0,110.53,2026
+1560726,M Uwase,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-11,T20I,1,2,0,0,1,50.0,2026
+1560726,P Alako,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,9,16,1,0,1,56.25,2026
+1560726,R Musamali,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,5,12,0,0,1,41.67,2026
+1560726,S Nampiina,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-11,T20I,2,5,0,0,1,40.0,2026
+1560726,S Niyomuhoza,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-11,T20I,11,7,1,0,1,157.14,2026
+1560727,AI Chudasama,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,2,2,0,0,1,100.0,2026
+1560727,CR Pagydyala,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,9,12,1,0,1,75.0,2026
+1560727,E Claridge,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,18,31,1,0,0,58.06,2026
+1560727,E Van Zyl,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,7,20,1,0,1,35.0,2026
+1560727,EU Kejarukua,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,1,1,0,0,0,100.0,2026
+1560727,G Kodali,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,3,4,0,0,1,75.0,2026
+1560727,IM Vaghela,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,2,8,0,0,1,25.0,2026
+1560727,JA Diergaardt,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,0,1,0,0,1,0.0,2026
+1560727,JL Aras,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,2,4,0,0,1,50.0,2026
+1560727,KA Green,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,23,28,2,0,1,82.14,2026
+1560727,L Shetty,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,1,2,0,0,0,50.0,2026
+1560727,M Gorases,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,2,6,0,0,0,33.33,2026
+1560727,M Mwatile,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,20,20,3,0,1,100.0,2026
+1560727,N Benjamin,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,0,2,0,0,1,0.0,2026
+1560727,NP Doshi,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,19,25,1,0,1,76.0,2026
+1560727,RP Singh,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,9,7,1,0,1,128.57,2026
+1560727,S Kambalapalli,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,4,5,0,0,0,80.0,2026
+1560727,SA Wittmann,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,2,4,0,0,1,50.0,2026
+1560727,SN Shihepo,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,23,15,2,0,0,153.33,2026
+1560727,T Chopra,United States of America,Namibia,Entebbe Cricket Oval,2026-11-11,T20I,17,21,0,0,0,80.95,2026
+1560727,V Hamunyela,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,0,2,0,0,1,0.0,2026
+1560727,W Mwatile,Namibia,United States of America,Entebbe Cricket Oval,2026-11-11,T20I,15,21,1,0,1,71.43,2026
+1560728,AI Chudasama,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,1,4,0,0,1,25.0,2026
+1560728,CR Pagydyala,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,11,14,1,0,1,78.57,2026
+1560728,E Claridge,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,24,27,0,0,0,88.89,2026
+1560728,E Iloku,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,9,9,1,0,0,100.0,2026
+1560728,G Kodali,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,2,5,0,0,0,40.0,2026
+1560728,I Nakisuuyi,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,1,2,0,0,1,50.0,2026
+1560728,IM Vaghela,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,5,9,0,0,1,55.56,2026
+1560728,J Mbabazi,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,2,9,0,0,1,22.22,2026
+1560728,K Awino,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,1,1,0,0,0,100.0,2026
+1560728,L Shetty,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,1,3,0,0,0,33.33,2026
+1560728,M Ariokot,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,7,9,1,0,1,77.78,2026
+1560728,NP Doshi,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,1,4,0,0,1,25.0,2026
+1560728,P Alako,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,3,11,0,0,1,27.27,2026
+1560728,Pooja Ganesh,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,0,1,0,0,1,0.0,2026
+1560728,R Musamali,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,22,28,0,0,1,78.57,2026
+1560728,RP Singh,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,6,10,0,0,1,60.0,2026
+1560728,S Kambalapalli,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,25,31,2,0,1,80.65,2026
+1560728,S Nampiina,Uganda,United States of America,Entebbe Cricket Oval,2026-11-12,T20I,53,51,7,1,1,103.92,2026
+1560728,T Chopra,United States of America,Uganda,Entebbe Cricket Oval,2026-11-12,T20I,4,13,0,0,1,30.77,2026
+1560729,A Ikuzwe,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,9,14,0,0,0,64.29,2026
+1560729,C Uwase,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,8,16,0,0,1,50.0,2026
+1560729,EU Kejarukua,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,0,2,0,0,1,0.0,2026
+1560729,F Utagushimaninde,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,0,3,0,0,1,0.0,2026
+1560729,G Ishimwe,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,8,11,0,0,1,72.73,2026
+1560729,H Ishimwe,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,1,3,0,0,1,33.33,2026
+1560729,JA Diergaardt,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,4,7,0,0,1,57.14,2026
+1560729,KA Green,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,12,23,0,0,1,52.17,2026
+1560729,M Gorases,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,3,10,0,0,1,30.0,2026
+1560729,M Mwatile,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,2,3,0,0,1,66.67,2026
+1560729,M Uwase,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,13,30,0,0,0,43.33,2026
+1560729,MD Bimenyimana,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,3,6,0,0,1,50.0,2026
+1560729,N Benjamin,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,0,4,0,0,1,0.0,2026
+1560729,S Niyomuhoza,Rwanda,Namibia,Entebbe Cricket Oval,2026-11-12,T20I,6,12,1,0,1,50.0,2026
+1560729,S Tuhadeleni,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,1,4,0,0,0,25.0,2026
+1560729,SA Wittmann,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,10,22,0,0,1,45.45,2026
+1560729,SN Shihepo,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,8,13,0,0,1,61.54,2026
+1560729,V Hamunyela,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,3,7,0,0,1,42.86,2026
+1560729,W Mwatile,Namibia,Rwanda,Entebbe Cricket Oval,2026-11-12,T20I,6,7,0,0,1,85.71,2026
+1560730,CR Pagydyala,United States of America,Namibia,Entebbe Cricket Oval,2026-11-14,T20I,1,3,0,0,1,33.33,2026
+1560730,E Claridge,United States of America,Namibia,Entebbe Cricket Oval,2026-11-14,T20I,6,19,0,0,1,31.58,2026
+1560730,E Van Zyl,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,1,9,0,0,1,11.11,2026
+1560730,EU Kejarukua,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,0,1,0,0,1,0.0,2026
+1560730,IM Vaghela,United States of America,Namibia,Entebbe Cricket Oval,2026-11-14,T20I,12,19,1,0,1,63.16,2026
+1560730,JA Diergaardt,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,9,18,1,0,1,50.0,2026
+1560730,KA Green,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,13,14,2,0,1,92.86,2026
+1560730,M Gorases,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,0,6,0,0,1,0.0,2026
+1560730,M Mwatile,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,15,18,0,0,1,83.33,2026
+1560730,N Benjamin,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,3,7,0,0,1,42.86,2026
+1560730,NP Doshi,United States of America,Namibia,Entebbe Cricket Oval,2026-11-14,T20I,29,26,2,0,0,111.54,2026
+1560730,Pooja Ganesh,United States of America,Namibia,Entebbe Cricket Oval,2026-11-14,T20I,40,42,4,0,0,95.24,2026
+1560730,S Kambalapalli,United States of America,Namibia,Entebbe Cricket Oval,2026-11-14,T20I,9,12,1,0,1,75.0,2026
+1560730,SA Wittmann,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,0,1,0,0,1,0.0,2026
+1560730,SN Shihepo,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,2,4,0,0,1,50.0,2026
+1560730,V Hamunyela,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,11,10,1,0,0,110.0,2026
+1560730,W Mwatile,Namibia,United States of America,Entebbe Cricket Oval,2026-11-14,T20I,11,21,0,0,1,52.38,2026
+1560731,A Akurut,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,2,2,0,0,0,100.0,2026
+1560731,A Ikuzwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,5,6,0,0,0,83.33,2026
+1560731,B Murekatete,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,0,1,0,0,1,0.0,2026
+1560731,C Uwase,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,13,19,1,0,1,68.42,2026
+1560731,E Iloku,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,8,10,0,0,1,80.0,2026
+1560731,F Utagushimaninde,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,16,18,2,0,1,88.89,2026
+1560731,G Ishimwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,13,34,0,0,1,38.24,2026
+1560731,H Ishimwe,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,1,6,0,0,1,16.67,2026
+1560731,I Nakisuuyi,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,13,11,0,0,1,118.18,2026
+1560731,J Mbabazi,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,8,14,1,0,1,57.14,2026
+1560731,K Awino,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,2,4,0,0,1,50.0,2026
+1560731,M Ariokot,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,4,4,0,0,1,100.0,2026
+1560731,M Uwase,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,11,18,0,0,1,61.11,2026
+1560731,MD Bimenyimana,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,0,6,0,0,1,0.0,2026
+1560731,P Alako,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,25,27,3,0,1,92.59,2026
+1560731,R Musamali,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,0,1,0,0,1,0.0,2026
+1560731,R Uwimana,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,3,3,0,0,0,100.0,2026
+1560731,Rosine Irera,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,5,4,0,0,0,125.0,2026
+1560731,S Nampiina,Uganda,Rwanda,Entebbe Cricket Oval,2026-11-14,T20I,27,47,0,0,1,57.45,2026
+1560731,S Niyomuhoza,Rwanda,Uganda,Entebbe Cricket Oval,2026-11-14,T20I,1,5,0,0,1,20.0,2026
+1562227,A Balamugunthan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,8,17,0,0,1,47.06,2026
+1562227,Ashar Abbas,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,15,16,1,0,1,93.75,2026
+1562227,D Johnson,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-15,T20I,1,3,0,0,0,33.33,2026
+1562227,E Gildenhuys,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-15,T20I,25,32,1,1,1,78.12,2026
+1562227,J Alexander,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-15,T20I,25,19,3,1,1,131.58,2026
+1562227,K Shivam,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,4,1,1,0,0,400.0,2026
+1562227,MFW Ara,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,18,23,2,0,1,78.26,2026
+1562227,P Stroud,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-15,T20I,6,4,1,0,0,150.0,2026
+1562227,S Ravikumar,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,34,48,2,0,0,70.83,2026
+1562227,Sarfraz Rao,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-15,T20I,41,46,3,0,1,89.13,2026
+1562227,TV Badri Narayanan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,17,17,3,0,1,100.0,2026
+1562229,A Balamugunthan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-16,T20I,5,5,0,0,1,100.0,2026
+1562229,Ashar Abbas,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-16,T20I,17,19,1,0,1,89.47,2026
+1562229,D Johnson,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-16,T20I,25,23,2,1,0,108.7,2026
+1562229,E Gildenhuys,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-16,T20I,40,49,3,1,0,81.63,2026
+1562229,J Alexander,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-16,T20I,17,14,2,1,1,121.43,2026
+1562229,K Shivam,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-16,T20I,1,2,0,0,0,50.0,2026
+1562229,MFW Ara,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-16,T20I,9,17,1,0,1,52.94,2026
+1562229,P Stroud,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-16,T20I,2,6,0,0,1,33.33,2026
+1562229,Pawan Kumar,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-16,T20I,24,28,2,0,0,85.71,2026
+1562229,S Ravikumar,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-16,T20I,15,25,0,0,1,60.0,2026
+1562229,Sarfraz Rao,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-16,T20I,4,12,0,0,1,33.33,2026
+1562229,TV Badri Narayanan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-16,T20I,15,24,1,0,1,62.5,2026
+1562231,A Balamugunthan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-17,T20I,26,29,3,0,1,89.66,2026
+1562231,Ashar Abbas,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-17,T20I,8,13,0,0,1,61.54,2026
+1562231,D Hercules,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-17,T20I,4,7,0,0,0,57.14,2026
+1562231,D Johnson,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-17,T20I,24,26,1,0,1,92.31,2026
+1562231,E Gildenhuys,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-17,T20I,0,2,0,0,1,0.0,2026
+1562231,J Alexander,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-17,T20I,97,57,6,5,0,170.18,2026
+1562231,MFW Ara,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-17,T20I,67,49,7,1,0,136.73,2026
+1562231,P Stroud,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-17,T20I,14,16,1,0,1,87.5,2026
+1562231,S Ravikumar,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-17,T20I,32,17,3,2,0,188.24,2026
+1562231,Sarfraz Rao,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-17,T20I,0,5,0,0,1,0.0,2026
+1562231,TV Badri Narayanan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-17,T20I,6,12,0,0,1,50.0,2026
+1562233,A Balamugunthan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-18,T20I,21,25,1,1,1,84.0,2026
+1562233,Ashar Abbas,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-18,T20I,36,31,3,2,1,116.13,2026
+1562233,D Hercules,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-18,T20I,1,1,0,0,0,100.0,2026
+1562233,D Johnson,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-18,T20I,1,3,0,0,1,33.33,2026
+1562233,E Gildenhuys,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-18,T20I,37,38,4,0,1,97.37,2026
+1562233,J Alexander,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-18,T20I,6,5,1,0,1,120.0,2026
+1562233,MFW Ara,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-18,T20I,64,41,3,4,0,156.1,2026
+1562233,P Stroud,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-18,T20I,56,30,4,2,0,186.67,2026
+1562233,S Ravikumar,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-18,T20I,12,7,2,0,0,171.43,2026
+1562233,Sarfraz Rao,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-18,T20I,43,43,4,0,1,100.0,2026
+1562233,TV Badri Narayanan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-18,T20I,12,16,1,0,1,75.0,2026
+1562325,Aina Najwa,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,8,12,0,0,0,66.67,2026
+1562325,Ainna Hamizah Hashim,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,10,13,2,0,1,76.92,2026
+1562325,M Corazon,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,28,33,2,0,1,84.85,2026
+1562325,Mahirah Izzati Ismail,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,2,2,0,0,1,100.0,2026
+1562325,Mas Elysa,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,27,27,4,0,1,100.0,2026
+1562325,NKF Rada Rani,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,12,10,0,1,0,120.0,2026
+1562325,NLKWR Dewi,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,8,17,1,0,1,47.06,2026
+1562325,NPAN Sakarini,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,25,24,1,1,0,104.17,2026
+1562325,Nur Aliya,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,0,2,0,0,1,0.0,2026
+1562325,Nur Arianna Natsya,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,2,2,0,0,0,100.0,2026
+1562325,Nurin Imanina,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,6,15,0,0,0,40.0,2026
+1562325,RD Pangestuti,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,16,29,1,0,0,55.17,2026
+1562325,WA Duraisingam,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-20,T20I,31,48,0,0,0,64.58,2026
+1562326,Cai Yuzhi,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,6,13,0,0,1,46.15,2026
+1562326,Gong Yuting,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,6,16,0,0,1,37.5,2026
+1562326,Hong Yali,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,12,12,1,0,0,100.0,2026
+1562326,Jiaping Li,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,4,17,0,0,1,23.53,2026
+1562326,Lyu Yihan,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,4,4,0,0,1,100.0,2026
+1562326,M Corazon,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,0,1,0,0,1,0.0,2026
+1562326,M Zhu,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,17,23,0,0,1,73.91,2026
+1562326,NKF Rada Rani,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,23,21,2,0,0,109.52,2026
+1562326,NLKWR Dewi,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,59,60,3,1,0,98.33,2026
+1562326,NPAN Sakarini,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,14,35,1,0,1,40.0,2026
+1562326,RD Pangestuti,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,1,4,0,0,1,25.0,2026
+1562326,Wang Chunjing,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,6,3,0,0,0,200.0,2026
+1562326,Wang Huiying,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,17,15,3,0,0,113.33,2026
+1562326,Wang Kaizhen,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,0,1,0,0,1,0.0,2026
+1562326,Wei Haiting,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,17,15,3,0,1,113.33,2026
+1562326,Zhao Yihan,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-21,T20I,1,1,0,0,0,100.0,2026
+1562327,Aina Najwa,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,1,1,0,0,0,100.0,2026
+1562327,Ainna Hamizah Hashim,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,11,8,2,0,1,137.5,2026
+1562327,Cai Yuzhi,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,12,8,0,0,0,150.0,2026
+1562327,Gong Yuting,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,11,13,0,0,1,84.62,2026
+1562327,Hong Yali,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,4,5,0,0,1,80.0,2026
+1562327,Jiaping Li,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,3,3,0,0,1,100.0,2026
+1562327,Lyu Yihan,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,1,1,0,0,0,100.0,2026
+1562327,M Zhu,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,43,40,4,1,1,107.5,2026
+1562327,Mahirah Izzati Ismail,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,24,35,0,0,1,68.57,2026
+1562327,Mas Elysa,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,61,52,2,1,0,117.31,2026
+1562327,Nur Aliya,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,5,6,0,0,1,83.33,2026
+1562327,Nurin Imanina,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,6,8,0,0,0,75.0,2026
+1562327,Wang Huiying,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,29,44,2,0,1,65.91,2026
+1562327,Wei Haiting,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-22,T20I,2,6,0,0,1,33.33,2026
+1562328,AEE Yaung,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,4,8,0,0,1,50.0,2026
+1562328,Ainna Hamizah Hashim,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,3,5,0,0,1,60.0,2026
+1562328,D Wulandari,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,6,8,0,0,0,75.0,2026
+1562328,M Corazon,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,25,27,0,2,0,92.59,2026
+1562328,Mahirah Izzati Ismail,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,27,47,1,0,1,57.45,2026
+1562328,Mas Elysa,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,14,19,0,0,1,73.68,2026
+1562328,NLKWR Dewi,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,14,22,1,0,1,63.64,2026
+1562328,NMP Suwandewi,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,4,4,0,0,0,100.0,2026
+1562328,Nazatul Hidayah Husna,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,1,4,0,0,1,25.0,2026
+1562328,Nur Arianna Natsya,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,4,4,0,0,1,100.0,2026
+1562328,Nur Dania Syuhada,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,5,9,0,0,1,55.56,2026
+1562328,Nurin Imanina,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,20,32,0,0,0,62.5,2026
+1562328,RD Pangestuti,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-23,T20I,25,30,3,0,1,83.33,2026
+1562329,AEE Yaung,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,2,3,0,0,1,66.67,2026
+1562329,Cai Yuzhi,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,1,2,0,0,0,50.0,2026
+1562329,D Wulandari,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,4,10,0,0,1,40.0,2026
+1562329,Gong Yuting,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,1,5,0,0,1,20.0,2026
+1562329,Hong Yali,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,9,21,0,0,0,42.86,2026
+1562329,Jiaping Li,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,8,14,0,0,0,57.14,2026
+1562329,KS Kasse,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,6,13,0,0,1,46.15,2026
+1562329,Lyu Yihan,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,13,18,0,0,1,72.22,2026
+1562329,M Corazon,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,77,45,6,4,1,171.11,2026
+1562329,M Zhu,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,5,6,0,0,1,83.33,2026
+1562329,NK Ariani,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,1,2,0,0,0,50.0,2026
+1562329,NLKWR Dewi,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,12,9,1,0,1,133.33,2026
+1562329,NMP Suwandewi,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,1,3,0,0,1,33.33,2026
+1562329,NPAN Sakarini,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,8,14,0,0,1,57.14,2026
+1562329,RD Pangestuti,Indonesia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,17,23,1,0,1,73.91,2026
+1562329,Wang Chunjing,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,1,4,0,0,1,25.0,2026
+1562329,Wang Huiying,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,1,3,0,0,1,33.33,2026
+1562329,Wei Haiting,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,7,13,0,0,1,53.85,2026
+1562329,Wu Ruoruo,China,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-24,T20I,4,6,0,0,1,66.67,2026
+1562330,Aina Najwa,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,8,7,0,0,0,114.29,2026
+1562330,Ainna Hamizah Hashim,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,17,31,1,0,1,54.84,2026
+1562330,Cai Yuzhi,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,2,6,0,0,1,33.33,2026
+1562330,Gong Yuting,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,24,34,1,0,1,70.59,2026
+1562330,Hong Yali,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,7,6,0,0,0,116.67,2026
+1562330,Jiaping Li,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,5,6,1,0,1,83.33,2026
+1562330,Lyu Yihan,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,3,7,0,0,1,42.86,2026
+1562330,M Zhu,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,9,7,2,0,1,128.57,2026
+1562330,Mahirah Izzati Ismail,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,5,8,0,0,1,62.5,2026
+1562330,Mas Elysa,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,32,29,5,0,1,110.34,2026
+1562330,Nur Arianna Natsya,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,6,6,1,0,1,100.0,2026
+1562330,Nur Dania Syuhada,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,8,9,0,0,0,88.89,2026
+1562330,Nurin Imanina,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,12,18,0,0,1,66.67,2026
+1562330,WA Duraisingam,Malaysia,China,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,7,12,0,0,0,58.33,2026
+1562330,Wang Chunjing,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,0,3,0,0,0,0.0,2026
+1562330,Wang Huiying,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,0,1,0,0,1,0.0,2026
+1562330,Wei Haiting,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,36,45,2,0,1,80.0,2026
+1562330,Wu Ruoruo,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,1,1,0,0,0,100.0,2026
+1562330,Zhao Yihan,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,0,1,0,0,1,0.0,2026
+1562348,A Sharma,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,8,7,2,0,1,114.29,2026
+1562348,Aftab Alam,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,4,19,0,0,1,21.05,2026
+1562348,Ansh Tandon,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,1,1,0,0,0,100.0,2026
+1562348,Arjun Kumal,Nepal,United Arab Emirates,University of Doha for Science and Technology,2026-11-22,ODI,5,10,1,0,1,50.0,2026
+1562348,Basil Hameed,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,2,19,0,0,1,10.53,2026
+1562348,Basir Ahamad,Nepal,United Arab Emirates,University of Doha for Science and Technology,2026-11-22,ODI,18,31,0,0,0,58.06,2026
+1562348,D Khanal,Nepal,United Arab Emirates,University of Doha for Science and Technology,2026-11-22,ODI,0,1,0,0,1,0.0,2026
+1562348,Ethan D'Souza,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,6,8,0,1,1,75.0,2026
+1562348,Harpreet Singh,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,32,48,4,0,1,66.67,2026
+1562348,Ibrar Ahmad,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,1,13,0,0,1,7.69,2026
+1562348,K Bhurtel,Nepal,United Arab Emirates,University of Doha for Science and Technology,2026-11-22,ODI,57,56,6,1,1,101.79,2026
+1562348,Mayan Yadav,Nepal,United Arab Emirates,University of Doha for Science and Technology,2026-11-22,ODI,27,28,4,1,1,96.43,2026
+1562348,Muhammad Mohsin,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,0,6,0,0,0,0.0,2026
+1562348,Muhammad Shahdad,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,40,70,5,0,1,57.14,2026
+1562348,Noorullah Ayobi,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,12,24,0,1,1,50.0,2026
+1562348,P Sarraf,Nepal,United Arab Emirates,University of Doha for Science and Technology,2026-11-22,ODI,9,8,2,0,0,112.5,2026
+1562348,U Suri,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,8,24,0,0,1,33.33,2026
