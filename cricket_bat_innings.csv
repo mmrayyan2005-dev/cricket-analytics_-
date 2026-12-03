@@ -192652,6 +192652,22 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1525663,Taskin Ahmed,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,12,17,2,0,1,70.59,2026
 1525663,Towhid Hridoy,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-11-23,Test,60,75,9,2,1,80.0,2026
 1525663,Zubayr Hamza,South Africa,Bangladesh,"SuperSport Park, Centurion",2026-11-23,Test,27,61,3,0,1,44.26,2026
+1525664,D Brevis,South Africa,Bangladesh,"Buffalo Park, East London",2026-12-01,ODI,10,12,1,0,1,83.33,2026
+1525664,LG Pretorius,South Africa,Bangladesh,"Buffalo Park, East London",2026-12-01,ODI,57,37,10,1,1,154.05,2026
+1525664,Liton Das,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,18,17,3,0,1,105.88,2026
+1525664,Mehedi Hasan Miraz,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,46,55,4,0,1,83.64,2026
+1525664,Nazmul Hossain Shanto,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,0,2,0,0,1,0.0,2026
+1525664,Parvez Hossain Emon,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,43,69,3,1,1,62.32,2026
+1525664,Q de Kock,South Africa,Bangladesh,"Buffalo Park, East London",2026-12-01,ODI,70,48,5,6,1,145.83,2026
+1525664,S Qeshile,South Africa,Bangladesh,"Buffalo Park, East London",2026-12-01,ODI,18,29,1,0,1,62.07,2026
+1525664,Shoriful Islam,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,1,2,0,0,1,50.0,2026
+1525664,T Stubbs,South Africa,Bangladesh,"Buffalo Park, East London",2026-12-01,ODI,21,24,1,1,0,87.5,2026
+1525664,T de Zorzi,South Africa,Bangladesh,"Buffalo Park, East London",2026-12-01,ODI,65,73,6,1,0,89.04,2026
+1525664,Tanvir Islam,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,1,2,0,0,0,50.0,2026
+1525664,Tanzid Hasan,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,11,14,0,0,1,78.57,2026
+1525664,Taskin Ahmed,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,3,4,0,0,1,75.0,2026
+1525664,Towhid Hridoy,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,68,87,8,0,1,78.16,2026
+1525664,Yasir Ali Chowdhury,Bangladesh,South Africa,"Buffalo Park, East London",2026-12-01,ODI,46,45,2,1,0,102.22,2026
 1526564,A Gardner,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,1,2,0,0,1,50.0,2026
 1526564,A King,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,1,2,0,0,0,50.0,2026
 1526564,BL Mooney,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,79,55,7,2,1,143.64,2026
@@ -195279,6 +195295,62 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1528707,SB Harper,Australia,England,Carrara Oval,2026-11-24,T20I,3,3,0,0,0,100.0,2026
 1528707,T Banton,England,Australia,Carrara Oval,2026-11-24,T20I,26,8,1,3,0,325.0,2026
 1528707,TH David,Australia,England,Carrara Oval,2026-11-24,T20I,6,5,1,0,1,120.0,2026
+1528708,A Zampa,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,3,9,0,0,1,33.33,2026
+1528708,AHT Donald,England,Australia,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,32,13,5,1,1,246.15,2026
+1528708,B Stanlake,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,0,4,0,0,1,0.0,2026
+1528708,BJ Dwarshuis,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,0,4,0,0,1,0.0,2026
+1528708,HC Brook,England,Australia,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,9,8,0,1,1,112.5,2026
+1528708,J Fraser-McGurk,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,22,11,1,2,1,200.0,2026
+1528708,JD Davies,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,3,6,0,0,1,50.0,2026
+1528708,JM Cox,England,Australia,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,33,14,5,1,0,235.71,2026
+1528708,MJ Owen,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,17,13,1,1,1,130.77,2026
+1528708,MR Marsh,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,11,8,1,1,1,137.5,2026
+1528708,Nikhil Chaudhary,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,19,22,2,0,1,86.36,2026
+1528708,PD Salt,England,Australia,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,5,7,0,0,1,71.43,2026
+1528708,RP Meredith,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,0,3,0,0,0,0.0,2026
+1528708,SB Harper,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,26,14,1,3,1,185.71,2026
+1528708,T Banton,England,Australia,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,10,11,1,0,0,90.91,2026
+1528708,TH David,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane",2026-11-27,T20I,6,7,1,0,1,85.71,2026
+1528709,A Zampa,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,1,1,0,0,0,100.0,2026
+1528709,AHT Donald,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,7,3,0,1,1,233.33,2026
+1528709,HC Brook,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,9,7,0,1,1,128.57,2026
+1528709,J Edwards,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,4,6,0,0,0,66.67,2026
+1528709,J Fraser-McGurk,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,0,2,0,0,1,0.0,2026
+1528709,J Overton,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,20,9,0,3,0,222.22,2026
+1528709,JD Davies,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,0,1,0,0,1,0.0,2026
+1528709,JM Coles,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,33,29,2,1,1,113.79,2026
+1528709,JM Cox,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,23,19,1,1,1,121.05,2026
+1528709,L Shaw,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,6,14,0,0,1,42.86,2026
+1528709,LA Dawson,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,23,14,2,1,1,164.29,2026
+1528709,MR Marsh,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,119,57,9,9,1,208.77,2026
+1528709,Nikhil Chaudhary,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,12,10,0,1,1,120.0,2026
+1528709,PD Salt,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,7,8,1,0,1,87.5,2026
+1528709,SB Harper,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,18,16,2,1,1,112.5,2026
+1528709,SM Curran,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,50,28,2,4,0,178.57,2026
+1528709,T Banton,England,Australia,Sydney Cricket Ground,2026-11-29,T20I,3,5,0,0,1,60.0,2026
+1528709,TH David,Australia,England,Sydney Cricket Ground,2026-11-29,T20I,12,14,0,1,1,85.71,2026
+1528710,A Zampa,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,2,3,0,0,0,66.67,2026
+1528710,AHT Donald,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,0,4,0,0,1,0.0,2026
+1528710,AM Tribe,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,5,6,1,0,1,83.33,2026
+1528710,AU Rashid,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,7,8,1,0,1,87.5,2026
+1528710,HT Crocombe,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,3,4,0,0,0,75.0,2026
+1528710,J Edwards,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,8,10,1,0,1,80.0,2026
+1528710,J Overton,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,3,4,0,0,1,75.0,2026
+1528710,JD Davies,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,0,1,0,0,1,0.0,2026
+1528710,JM Coles,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,16,17,0,1,1,94.12,2026
+1528710,L Shaw,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,4,5,0,0,1,80.0,2026
+1528710,LA Dawson,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,39,30,3,1,1,130.0,2026
+1528710,MJ Owen,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,15,10,3,0,1,150.0,2026
+1528710,MR Marsh,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,105,58,7,9,1,181.03,2026
+1528710,Nikhil Chaudhary,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,3,5,0,0,1,60.0,2026
+1528710,PD Salt,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,1,2,0,0,1,50.0,2026
+1528710,RP Meredith,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,1,1,0,0,0,100.0,2026
+1528710,SB Harper,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,21,20,2,0,1,105.0,2026
+1528710,SH Johnson,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,0,2,0,0,1,0.0,2026
+1528710,SM Curran,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,44,29,2,2,1,151.72,2026
+1528710,T Banton,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,1,4,0,0,1,25.0,2026
+1528710,TH David,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,0,3,0,0,1,0.0,2026
+1528710,THS Rew,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,1,8,0,0,1,12.5,2026
 1528716,A Sutherland,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,25,23,2,0,0,108.7,2026
 1528716,BL Mooney,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,13,12,2,0,1,108.33,2026
 1528716,EA Perry,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,26,45,2,0,0,57.78,2026
@@ -201766,6 +201838,28 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1539442,TWM Latham,New Zealand,India,"Basin Reserve, Wellington",2026-11-19,Test,0,4,0,0,1,0.0,2026
 1539442,Washington Sundar,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,24,26,2,0,1,92.31,2026
 1539442,YBK Jaiswal,India,New Zealand,"Basin Reserve, Wellington",2026-11-19,Test,85,89,16,0,1,95.51,2026
+1539443,A Kamboj,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,0,5,0,0,1,0.0,2026
+1539443,Akash Deep,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,29,52,4,0,1,55.77,2026
+1539443,D Padikkal,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,80,176,7,1,1,45.45,2026
+1539443,DJ Mitchell,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,107,185,11,2,1,57.84,2026
+1539443,DP Conway,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,82,176,10,0,1,46.59,2026
+1539443,Dhruv Jurel,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,88,170,14,0,1,51.76,2026
+1539443,GD Phillips,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,46,74,6,0,1,62.16,2026
+1539443,Gurnoor Brar,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,10,46,1,0,1,21.74,2026
+1539443,HM Nicholls,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,38,88,2,0,1,43.18,2026
+1539443,JA Duffy,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,2,2,0,0,0,100.0,2026
+1539443,JJ Bumrah,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,4,17,1,0,0,23.53,2026
+1539443,KA Jamieson,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,19,26,4,0,1,73.08,2026
+1539443,KL Rahul,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,87,265,7,0,1,32.83,2026
+1539443,MJ Henry,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,19,25,4,0,1,76.0,2026
+1539443,NG Smith,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,26,45,4,0,1,57.78,2026
+1539443,R Ravindra,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,120,183,14,2,1,65.57,2026
+1539443,RR Pant,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,23,39,1,1,1,58.97,2026
+1539443,Shubman Gill,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,17,29,3,0,1,58.62,2026
+1539443,TA Blundell,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,103,217,13,0,1,47.47,2026
+1539443,TWM Latham,New Zealand,India,"Hagley Oval, Christchurch",2026-11-27,Test,67,143,8,0,1,46.85,2026
+1539443,Washington Sundar,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,10,60,0,0,1,16.67,2026
+1539443,YBK Jaiswal,India,New Zealand,"Hagley Oval, Christchurch",2026-11-27,Test,22,61,3,0,1,36.07,2026
 1539464,A Mundra,Sweden,Norway,"Botkyrka Cricket Center, Stockholm",2026-06-11,T20I,8,5,2,0,1,160.0,2026
 1539464,Ahmadullah Shinwari,Norway,Sweden,"Botkyrka Cricket Center, Stockholm",2026-06-11,T20I,1,1,0,0,0,100.0,2026
 1539464,Chaudhary Akram,Norway,Sweden,"Botkyrka Cricket Center, Stockholm",2026-06-11,T20I,9,11,0,0,1,81.82,2026
@@ -209503,6 +209597,18 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1562330,Wei Haiting,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,36,45,2,0,1,80.0,2026
 1562330,Wu Ruoruo,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,1,1,0,0,0,100.0,2026
 1562330,Zhao Yihan,China,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-25,T20I,0,1,0,0,1,0.0,2026
+1562331,Ainna Hamizah Hashim,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,5,9,0,0,1,55.56,2026
+1562331,M Corazon,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,9,10,1,0,1,90.0,2026
+1562331,Mahirah Izzati Ismail,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,0,2,0,0,1,0.0,2026
+1562331,Mas Elysa,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,17,11,2,0,0,154.55,2026
+1562331,NLKWR Dewi,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,40,26,4,0,0,153.85,2026
+1562331,NPAN Sakarini,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,2,6,0,0,0,33.33,2026
+1562331,Nur Arianna Natsya,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,8,13,0,0,1,61.54,2026
+1562331,Nur Dania Syuhada,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,7,7,0,0,0,100.0,2026
+1562331,Nurin Imanina,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,18,28,1,0,1,64.29,2026
+1562331,RD Pangestuti,Indonesia,Malaysia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,16,21,0,0,1,76.19,2026
+1562331,Suabika Manivannan,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,8,6,0,0,0,133.33,2026
+1562331,WA Duraisingam,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur",2026-11-27,T20I,0,2,0,0,1,0.0,2026
 1562348,A Sharma,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,8,7,2,0,1,114.29,2026
 1562348,Aftab Alam,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,4,19,0,0,1,21.05,2026
 1562348,Ansh Tandon,United Arab Emirates,Nepal,University of Doha for Science and Technology,2026-11-22,ODI,1,1,0,0,0,100.0,2026
