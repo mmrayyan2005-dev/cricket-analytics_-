@@ -5590,6 +5590,7 @@ match_id,date,format,team1,team2,venue
 1539441,2026-11-15,ODI,India,New Zealand,"Bay Oval, Mount Maunganui"
 1528705,2026-11-18,ODI,England,Australia,"Bellerive Oval, Hobart"
 1562348,2026-11-22,ODI,United Arab Emirates,Nepal,University of Doha for Science and Technology
+1525664,2026-12-01,ODI,Bangladesh,South Africa,"Buffalo Park, East London"
 959175,2016-02-04,PSL,Islamabad United,Quetta Gladiators,Dubai International Cricket Stadium
 959177,2016-02-05,PSL,Lahore Qalandars,Karachi Kings,Dubai International Cricket Stadium
 959179,2016-02-05,PSL,Peshawar Zalmi,Islamabad United,Dubai International Cricket Stadium
@@ -11679,6 +11680,10 @@ match_id,date,format,team1,team2,venue
 1562329,2026-11-24,T20I,Indonesia,China,"Bayuemas Oval, Kuala Lumpur"
 1557572,2026-11-25,T20I,Ireland,Sri Lanka,"Karwan Sports Club Cricket Ground, Ajman"
 1562330,2026-11-25,T20I,Malaysia,China,"Bayuemas Oval, Kuala Lumpur"
+1528708,2026-11-27,T20I,Australia,England,"Brisbane Cricket Ground, Woolloongabba, Brisbane"
+1562331,2026-11-27,T20I,Malaysia,Indonesia,"Bayuemas Oval, Kuala Lumpur"
+1528709,2026-11-29,T20I,England,Australia,Sydney Cricket Ground
+1528710,2026-12-02,T20I,Australia,England,"Manuka Oval, Canberra"
 63963,2001-12-19,Test,England,India,"M Chinnaswamy Stadium, Bangalore"
 64012,2002-12-26,Test,Australia,England,Melbourne Cricket Ground
 64022,2002-12-26,Test,South Africa,Pakistan,"Kingsmead, Durban"
@@ -12608,6 +12613,7 @@ match_id,date,format,team1,team2,venue
 1550712,2026-11-17,Test,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium
 1539442,2026-11-19,Test,New Zealand,India,"Basin Reserve, Wellington"
 1525663,2026-11-23,Test,Bangladesh,South Africa,"SuperSport Park, Centurion"
+1539443,2026-11-27,Test,New Zealand,India,"Hagley Oval, Christchurch"
 1358929,2023-03-04,WPL,Mumbai Indians,Gujarat Giants,"Dr DY Patil Sports Academy, Mumbai"
 1358930,2023-03-05,WPL,Delhi Capitals,Royal Challengers Bangalore,"Brabourne Stadium, Mumbai"
 1358931,2023-03-05,WPL,Gujarat Giants,UP Warriorz,"Dr DY Patil Sports Academy, Mumbai"
