@@ -5197,6 +5197,7 @@ AJ Mosca,Kerava National Cricket Ground,T20I,2,88,58,2,8,2,44.0,151.72
 AJ Mosca,Roma Cricket Ground,T20I,2,30,32,1,3,0,30.0,93.75
 AJ Mosca,"Simar Cricket Ground, Rome",T20I,2,57,50,2,3,3,28.5,114.0
 AJ Mosca,"Sportpark Westvliet, Voorburg",T20I,2,17,17,0,1,0,17.0,100.0
+AJ Mosca,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,1,20,17,1,1,1,20.0,117.65
 AJ Mosca,"Wankhede Stadium, Mumbai",T20I,1,62,32,0,3,6,62.0,193.75
 AJ Nair,Adelaide Oval,BBL,3,46,47,0,0,2,46.0,97.87
 AJ Nair,Bellerive Oval,BBL,2,4,4,1,1,0,4.0,100.0
@@ -6390,7 +6391,7 @@ AP Tare,Sheikh Zayed Stadium,IPL,1,24,22,1,2,1,24.0,109.09
 AP Tare,Wankhede Stadium,IPL,7,111,68,5,14,3,22.2,163.24
 AP Venkata,"UKM-YSD Cricket Oval, Bangi",T20I,1,2,9,1,0,0,2.0,22.22
 AP Yadav,"Bayuemas Oval, Kuala Lumpur",T20I,13,383,363,9,32,9,42.56,105.51
-AP Yadav,Gelephu International Cricket Ground,T20I,4,90,86,4,6,3,22.5,104.65
+AP Yadav,Gelephu International Cricket Ground,T20I,5,98,96,5,7,3,19.6,102.08
 AP Yadav,Sano International Cricket Ground,T20I,4,91,118,3,6,1,30.33,77.12
 AP Yadav,"Selangor Turf Club, Kuala Lumpur",T20I,1,1,3,1,0,0,1.0,33.33
 AP Yadav,Singapore National Cricket Ground,T20I,3,13,18,2,2,0,6.5,72.22
@@ -6749,6 +6750,7 @@ AR Ramjani,"Gahanga International Cricket Stadium, Rwanda",T20I,15,385,268,9,28,
 AR Ramjani,"Gymkhana Club Ground, Nairobi",T20I,4,45,46,3,5,1,15.0,97.83
 AR Ramjani,Harare Sports Club,T20I,1,14,18,1,0,0,14.0,77.78
 AR Ramjani,Jinja Cricket Ground,T20I,1,8,10,1,0,0,8.0,80.0
+AR Ramjani,Mulpani Cricket Ground,ODI,1,0,7,0,0,0,0.0,0.0
 AR Ramjani,"Nigeria Cricket Federation Oval 1, Abuja",T20I,2,30,32,2,2,0,15.0,93.75
 AR Ramjani,"Nigeria Cricket Federation Oval 2, Abuja",T20I,1,11,13,0,1,0,11.0,84.62
 AR Ramjani,"Providence Stadium, Guyana",T20I,2,13,16,2,2,0,6.5,81.25
@@ -7408,7 +7410,7 @@ AV Lalcheta,Himachal Pradesh Cricket Association Stadium,T20I,2,7,8,1,1,0,7.0,87
 AV Lalcheta,Mannofield Park,ODI,2,18,47,2,1,0,9.0,38.3
 AV Lalcheta,Sheikh Zayed Stadium,T20I,2,14,15,1,0,1,14.0,93.33
 AV Lazarus,"Bayuemas Oval, Kuala Lumpur",T20I,9,169,168,7,15,2,24.14,100.6
-AV Lazarus,Gelephu International Cricket Ground,T20I,4,124,107,3,10,4,41.33,115.89
+AV Lazarus,Gelephu International Cricket Ground,T20I,5,131,115,3,10,4,43.67,113.91
 AV Lazarus,Sano International Cricket Ground,T20I,4,70,62,2,4,2,35.0,112.9
 AV Lazarus,"Selangor Turf Club, Kuala Lumpur",T20I,1,12,21,1,0,0,12.0,57.14
 AV Lazarus,Singapore National Cricket Ground,T20I,3,25,14,2,2,2,12.5,178.57
@@ -7641,7 +7643,7 @@ Aasif Sheikh,"Sportpark Maarschalkerweerd, Utrecht",ODI,4,113,225,4,9,0,28.25,50
 Aasif Sheikh,"Takashinga Sports Club, Highfield, Harare",ODI,2,12,18,2,2,0,6.0,66.67
 Aasif Sheikh,"Titwood, Glasgow",ODI,2,111,120,2,16,1,55.5,92.5
 Aasif Sheikh,"Titwood, Glasgow",T20I,2,21,13,1,2,1,21.0,161.54
-Aasif Sheikh,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,26,801,952,22,95,17,36.41,84.14
+Aasif Sheikh,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,27,820,992,23,96,18,35.65,82.66
 Aasif Sheikh,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,20,512,402,19,42,22,26.95,127.36
 Aasif Sheikh,"United Cricket Club Ground, Windhoek",ODI,4,35,70,4,4,0,8.75,50.0
 Aasif Sheikh,"Wankhede Stadium, Mumbai",T20I,4,71,66,4,5,2,17.75,107.58
@@ -9225,7 +9227,7 @@ Amarpal Kaur,"Woodley Cricket Field, Los Angeles",T20I,6,95,121,3,3,0,31.67,78.5
 Amaya Rajapaksha,"Gahanga B Ground, Rwanda",T20I,1,0,5,1,0,0,0.0,0.0
 Amaya Rajapaksha,"Gahanga International Cricket Stadium, Rwanda",T20I,1,8,13,1,1,0,8.0,61.54
 Amaya Rajapaksha,"Hazelaarweg, Rotterdam",T20I,1,1,3,0,0,0,1.0,33.33
-Ameel Mauroof,Gelephu International Cricket Ground,T20I,1,9,7,0,0,1,9.0,128.57
+Ameel Mauroof,Gelephu International Cricket Ground,T20I,2,9,8,1,0,1,9.0,112.5
 Ameel Mauroof,Kinrara Academy Oval,T20I,1,3,7,0,0,0,3.0,42.86
 Ameel Mauroof,"Selangor Turf Club, Kuala Lumpur",T20I,1,1,4,0,0,0,1.0,25.0
 Ameel Mauroof,Tribhuvan University International Cricket Ground,T20I,2,15,27,2,1,0,7.5,55.56
@@ -9705,7 +9707,7 @@ Aritra Dutta,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,
 Aritra Dutta,"YSD-UKM Cricket Oval, Bangi",T20I,2,26,23,2,3,1,13.0,113.04
 Arjun Kumal,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),ODI,3,150,225,3,12,0,50.0,66.67
 Arjun Kumal,"Bayuemas Oval, Kuala Lumpur",ODI,1,43,63,0,6,0,43.0,68.25
-Arjun Kumal,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,3,59,111,3,6,0,19.67,53.15
+Arjun Kumal,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,4,106,200,4,8,0,26.5,53.0
 Arjun Kumal,University of Doha for Science and Technology,ODI,1,5,10,1,1,0,5.0,50.0
 Arjun Tendulkar,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",IPL,1,5,5,0,0,0,5.0,100.0
 Arjun Tendulkar,"Narendra Modi Stadium, Ahmedabad",IPL,1,13,9,1,0,1,13.0,144.44
@@ -11967,6 +11969,7 @@ BC Fortuin,"Namibia Cricket Ground, Windhoek",T20I,3,21,27,2,0,0,10.5,77.78
 BC Fortuin,"Newlands, Cape Town",ODI,1,9,13,1,0,0,9.0,69.23
 BC Fortuin,"Old Trafford, Manchester",T20I,1,32,16,1,3,2,32.0,200.0
 BC Fortuin,"Sabina Park, Kingston, Jamaica",T20I,3,11,15,1,1,0,11.0,73.33
+BC Fortuin,"St George's Park, Gqeberha",ODI,1,2,2,0,0,0,2.0,100.0
 BC Fortuin,"SuperSport Park, Centurion",T20I,2,12,8,2,2,0,6.0,150.0
 BC Fortuin,"The Wanderers Stadium, Johannesburg",ODI,2,13,21,2,0,1,6.5,61.9
 BC Fortuin,"The Wanderers Stadium, Johannesburg",T20I,1,0,1,0,0,0,0.0,0.0
@@ -13895,6 +13898,7 @@ Bilal Hassun,"Achimota Senior Secondary School A Field, Accra",T20I,1,0,1,1,0,0,
 Bilal Hassun,Entebbe Cricket Oval,T20I,2,1,2,2,0,0,0.5,50.0
 Bilal Hassun,"Gahanga International Cricket Stadium, Rwanda",T20I,5,37,26,3,5,1,12.33,142.31
 Bilal Hassun,"Gymkhana Club Ground, Nairobi",T20I,1,3,9,1,0,0,3.0,33.33
+Bilal Hassun,Mulpani Cricket Ground,ODI,1,5,6,0,0,0,5.0,83.33
 Bilal Hassun,"Queens Sports Club, Bulawayo",T20I,3,6,9,0,0,0,6.0,66.67
 Bilal Hassun,"Wanderers Cricket Ground, Windhoek",T20I,1,17,15,1,1,1,17.0,113.33
 Bilal Khan,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),ODI,5,14,22,4,1,0,3.5,63.64
@@ -14156,6 +14160,7 @@ C Bosch,Rawalpindi Cricket Stadium,T20I,1,7,5,1,1,0,7.0,140.0
 C Bosch,"Senwes Park, Potchefstroom",ODI,1,13,20,0,1,0,13.0,65.0
 C Bosch,"Shaheed Veer Narayan Singh International Stadium, Raipur",IPL,1,5,5,0,0,0,5.0,100.0
 C Bosch,"Shaheed Veer Narayan Singh International Stadium, Raipur",ODI,1,29,15,0,4,0,29.0,193.33
+C Bosch,"St George's Park, Gqeberha",ODI,1,10,9,1,1,0,10.0,111.11
 C Bosch,"SuperSport Park, Centurion",Test,1,81,94,1,15,0,81.0,86.17
 C Bosch,"The Rose Bowl, Southampton",ODI,1,20,32,1,3,0,20.0,62.5
 C Bosch,"The Wanderers Stadium, Johannesburg",ODI,1,40,44,0,5,0,40.0,90.91
@@ -14267,7 +14272,7 @@ C Chatonzwa,"Tolerance Oval, Abu Dhabi",T20I,1,6,4,0,0,0,6.0,150.0
 C Chatonzwa,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,2,16,18,0,1,0,16.0,88.89
 C Chatonzwa,"University Oval, Dunedin",ODI,3,7,39,3,0,0,2.33,17.95
 C Chatphaisan,"Bayuemas Oval, Kuala Lumpur",T20I,14,78,108,13,11,0,6.0,72.22
-C Chatphaisan,Gelephu International Cricket Ground,T20I,4,111,92,3,13,5,37.0,120.65
+C Chatphaisan,Gelephu International Cricket Ground,T20I,5,112,98,4,13,5,28.0,114.29
 C Chatphaisan,Sano International Cricket Ground,T20I,4,58,66,4,2,3,14.5,87.88
 C Chatphaisan,"Selangor Turf Club, Kuala Lumpur",T20I,1,37,34,1,0,3,37.0,108.82
 C Chatphaisan,Singapore National Cricket Ground,T20I,3,1,10,3,0,0,0.33,10.0
@@ -14780,6 +14785,7 @@ C Murrombe,Botswana Cricket Association Oval 2,T20I,1,1,12,1,0,0,1.0,8.33
 C Murrombe,Old Hararians,T20I,2,18,55,2,2,0,9.0,32.73
 C Musemez,"Gahanga B Ground, Rwanda",T20I,4,134,91,4,12,8,33.5,147.25
 C Musemez,"Gahanga International Cricket Stadium, Rwanda",T20I,4,80,65,4,8,4,20.0,123.08
+C Musemez,Mulpani Cricket Ground,ODI,1,29,53,1,1,0,29.0,54.72
 C Mutasa,Harare Sports Club,T20I,2,6,6,1,0,0,6.0,100.0
 C Mutasa,"Karwan Sports Club Cricket Ground, Ajman",T20I,2,15,17,2,3,0,7.5,88.24
 C Mutasa,"National Stadium, Karachi",ODI,3,3,12,3,0,0,1.0,25.0
@@ -18287,6 +18293,7 @@ D Brevis,Rawalpindi Cricket Stadium,T20I,1,9,5,1,0,1,9.0,180.0
 D Brevis,Rawalpindi Cricket Stadium,Test,1,0,4,1,0,0,0.0,0.0
 D Brevis,"Shaheed Veer Narayan Singh International Stadium, Raipur",ODI,1,54,34,1,1,5,54.0,158.82
 D Brevis,"Sophia Gardens, Cardiff",T20I,1,23,10,1,0,3,23.0,230.0
+D Brevis,"St George's Park, Gqeberha",ODI,1,0,2,1,0,0,0.0,0.0
 D Brevis,"SuperSport Park, Centurion",T20I,1,4,6,1,0,0,4.0,66.67
 D Brevis,"The Rose Bowl, Southampton",ODI,1,6,12,1,0,1,6.0,50.0
 D Brevis,"The Wanderers Stadium, Johannesburg",T20I,1,17,10,1,0,2,17.0,170.0
@@ -18682,7 +18689,7 @@ D Khanal,"Cambusdoon New Ground, Ayr",ODI,2,35,76,2,2,0,17.5,46.05
 D Khanal,"Maple Leaf North-West Ground, King City",T20I,3,31,35,3,4,1,10.33,88.57
 D Khanal,"Moosa Cricket Stadium, Pearland",ODI,4,132,181,4,11,1,33.0,72.93
 D Khanal,"Titwood, Glasgow",ODI,2,14,41,2,0,0,7.0,34.15
-D Khanal,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,4,148,178,4,11,5,37.0,83.15
+D Khanal,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,5,158,203,5,11,5,31.6,77.83
 D Khanal,University of Doha for Science and Technology,ODI,1,0,1,1,0,0,0.0,0.0
 D Klein,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),T20I,3,11,14,3,1,0,3.67,78.57
 D Klein,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 2),T20I,1,0,2,1,0,0,0.0,0.0
@@ -21669,6 +21676,7 @@ DM Nakrani,Integrated Polytechnic Regional Centre,T20I,4,128,78,3,8,12,42.67,164
 DM Nakrani,Jinja Cricket Ground,T20I,2,8,7,1,0,1,8.0,114.29
 DM Nakrani,Kyambogo Cricket Oval,T20I,2,15,20,1,0,1,15.0,75.0
 DM Nakrani,Lugogo Cricket Oval,T20I,2,37,28,2,2,2,18.5,132.14
+DM Nakrani,Mulpani Cricket Ground,ODI,1,20,9,1,0,3,20.0,222.22
 DM Nakrani,"Providence Stadium, Guyana",T20I,2,0,5,2,0,0,0.0,0.0
 DM Nakrani,"Queens Sports Club, Bulawayo",T20I,2,26,36,2,0,2,13.0,72.22
 DM Nakrani,"Takashinga Sports Club, Highfield, Harare",T20I,2,37,33,1,2,0,37.0,112.12
@@ -28713,7 +28721,7 @@ Gulsan Jha,Pallekele International Cricket Stadium,ODI,1,23,35,1,3,0,23.0,65.71
 Gulsan Jha,Sharjah Cricket Stadium,T20I,3,38,34,2,0,4,19.0,111.76
 Gulsan Jha,"Sportpark Maarschalkerweerd, Utrecht",ODI,4,79,116,3,5,3,26.33,68.1
 Gulsan Jha,"Takashinga Sports Club, Highfield, Harare",ODI,3,84,97,2,6,3,42.0,86.6
-Gulsan Jha,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,14,404,449,8,27,21,50.5,89.98
+Gulsan Jha,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,15,435,484,9,29,23,48.33,89.88
 Gulsan Jha,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,8,174,129,8,9,12,21.75,134.88
 Gulsan Jha,"United Cricket Club Ground, Windhoek",ODI,4,54,77,3,3,3,18.0,70.13
 Gulsan Jha,"Wankhede Stadium, Mumbai",T20I,4,39,37,3,1,3,13.0,105.41
@@ -30593,6 +30601,7 @@ HJ Manenti,Roma Cricket Ground,T20I,2,61,56,1,4,2,61.0,108.93
 HJ Manenti,"Simar Cricket Ground, Rome",T20I,2,80,62,2,14,0,40.0,129.03
 HJ Manenti,"Sportpark Westvliet, Voorburg",T20I,3,83,83,3,4,2,27.67,100.0
 HJ Manenti,Tikkurila Cricket Ground,T20I,1,2,3,1,0,0,2.0,66.67
+HJ Manenti,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,1,36,69,0,0,1,36.0,52.17
 HJ Nielsen,Adelaide Oval,BBL,10,123,110,6,9,2,20.5,111.82
 HJ Nielsen,Aurora Stadium,BBL,1,5,3,1,1,0,5.0,166.67
 HJ Nielsen,Bellerive Oval,BBL,1,8,11,1,1,0,8.0,72.73
@@ -32587,7 +32596,7 @@ I Pandey,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),T20I,2,24,36,2,
 I Pandey,"Bayuemas Oval, Kuala Lumpur",ODI,2,14,28,2,1,0,7.0,50.0
 I Pandey,Indian Association Ground,T20I,2,9,14,2,2,0,4.5,64.29
 I Pandey,"Sportpark Maarschalkerweerd, Utrecht",ODI,4,42,104,4,2,0,10.5,40.38
-I Pandey,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,3,159,174,2,14,3,79.5,91.38
+I Pandey,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,4,162,188,3,14,3,54.0,86.17
 I Ranaweera,Allan Border Field,ODI,2,2,21,1,0,0,2.0,9.52
 I Ranaweera,"Barsapara Cricket Stadium, Guwahati",ODI,1,3,8,1,0,0,3.0,37.5
 I Ranaweera,Bert Sutcliffe Oval,ODI,2,15,34,0,1,0,15.0,44.12
@@ -33614,7 +33623,7 @@ Ibrahim Rahimi,"Stubberudmyra Cricket Ground, Oslo",T20I,2,48,20,1,1,5,48.0,240.
 Ibrahim Rahimi,"Svanholm Park, Brondby",T20I,1,4,4,1,1,0,4.0,100.0
 Ibrahim Rizan,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),T20I,1,8,9,0,1,0,8.0,88.89
 Ibrahim Rizan,"Bayuemas Oval, Kuala Lumpur",T20I,2,13,10,1,0,0,13.0,130.0
-Ibrahim Rizan,Gelephu International Cricket Ground,T20I,1,4,4,0,0,0,4.0,100.0
+Ibrahim Rizan,Gelephu International Cricket Ground,T20I,2,7,10,1,0,0,7.0,70.0
 Ibrahim Rizan,"Selangor Turf Club, Kuala Lumpur",T20I,1,4,4,0,0,0,4.0,100.0
 Ibrahim Rizan,"Terdthai Cricket Ground, Bangkok",T20I,7,28,32,3,3,1,9.33,87.5
 Ibrahim Rizan,Tribhuvan University International Cricket Ground,T20I,2,4,14,2,0,0,2.0,28.57
@@ -34460,7 +34469,7 @@ Ismaeel Zia,Bayer Uerdingen Cricket Ground,T20I,3,33,32,3,4,0,11.0,103.12
 Ismaeel Zia,Kerava National Cricket Ground,T20I,1,19,22,1,2,0,19.0,86.36
 Ismaeel Zia,Tikkurila Cricket Ground,T20I,2,2,14,2,0,0,1.0,14.29
 Ismail Ali,"Bayuemas Oval, Kuala Lumpur",T20I,4,52,41,2,2,3,26.0,126.83
-Ismail Ali,Gelephu International Cricket Ground,T20I,3,46,49,3,3,3,15.33,93.88
+Ismail Ali,Gelephu International Cricket Ground,T20I,4,56,54,4,4,4,14.0,103.7
 Ismail Ali,"Selangor Turf Club, Kuala Lumpur",T20I,1,37,13,1,2,4,37.0,284.62
 Ismail Ali,"Terdthai Cricket Ground, Bangkok",T20I,7,84,68,7,5,5,12.0,123.53
 Ismail Ali,"YSD-UKM Cricket Oval, Bangi",T20I,3,12,21,3,1,0,4.0,57.14
@@ -34544,6 +34553,7 @@ J Avendano,Sydney Showground Stadium,BBL,1,28,31,1,1,2,28.0,90.32
 J Baguma,"Gahanga B Ground, Rwanda",T20I,1,1,1,0,0,0,1.0,100.0
 J Baguma,"Gahanga International Cricket Stadium, Rwanda",T20I,9,51,71,4,4,0,12.75,71.83
 J Baguma,Harare Sports Club,T20I,1,0,1,1,0,0,0.0,0.0
+J Baguma,Mulpani Cricket Ground,ODI,1,6,15,1,1,0,6.0,40.0
 J Baguma,"Nigeria Cricket Federation Oval 1, Abuja",T20I,1,1,1,0,0,0,1.0,100.0
 J Baguma,"Takashinga Sports Club, Highfield, Harare",T20I,1,2,3,1,0,0,2.0,66.67
 J Baker,"Belgrano Athletic Club Ground, Buenos Aires",T20I,1,55,61,0,5,2,55.0,90.16
@@ -35106,6 +35116,7 @@ J Henry,Gahanga International Cricket Stadium. Rwanda,T20I,2,18,13,2,1,1,9.0,138
 J Henry,Integrated Polytechnic Regional Centre,T20I,1,2,3,1,0,0,2.0,66.67
 J Hermann,"Namibia Cricket Ground, Windhoek",ODI,3,247,209,3,32,4,82.33,118.18
 J Hermann,"Namibia Cricket Ground, Windhoek",T20I,5,109,77,4,13,3,27.25,141.56
+J Hermann,"St George's Park, Gqeberha",ODI,1,7,9,1,1,0,7.0,77.78
 J Hicks,"Moara Vlasiei Cricket Ground, Ilfov County",T20I,3,12,34,1,0,0,12.0,35.29
 J Hicks,"New Farnley CC, Leeds",T20I,2,0,7,1,0,0,0.0,0.0
 J Hicks,Roma Cricket Ground,T20I,1,0,1,1,0,0,0.0,0.0
@@ -35344,6 +35355,7 @@ J Miyaji,"Gahanga B Ground, Rwanda",T20I,2,5,6,2,1,0,2.5,83.33
 J Miyaji,"Gahanga International Cricket Stadium, Rwanda",T20I,10,113,105,8,1,8,14.12,107.62
 J Miyaji,Harare Sports Club,T20I,1,3,8,1,0,0,3.0,37.5
 J Miyaji,Jinja Cricket Ground,T20I,1,6,2,1,0,1,6.0,300.0
+J Miyaji,Mulpani Cricket Ground,ODI,1,0,3,1,0,0,0.0,0.0
 J Miyaji,"Nigeria Cricket Federation Oval 1, Abuja",T20I,2,13,5,1,1,1,13.0,260.0
 J Miyaji,"Providence Stadium, Guyana",T20I,2,26,36,0,0,0,26.0,72.22
 J Miyaji,"Queens Sports Club, Bulawayo",T20I,3,36,37,2,0,3,18.0,97.3
@@ -35362,6 +35374,7 @@ J Mosca,Roma Cricket Ground,T20I,2,29,17,2,3,2,14.5,170.59
 J Mosca,"Simar Cricket Ground, Rome",T20I,3,125,66,1,14,4,125.0,189.39
 J Mosca,"Sportpark Westvliet, Voorburg",T20I,3,80,53,2,7,3,40.0,150.94
 J Mosca,Tikkurila Cricket Ground,T20I,1,30,21,0,1,2,30.0,142.86
+J Mosca,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,1,28,35,1,2,2,28.0,80.0
 J Mosca,"Wankhede Stadium, Mumbai",T20I,1,60,44,0,5,3,60.0,136.36
 J Mubarak,Adelaide Oval,ODI,2,38,66,2,3,2,19.0,57.58
 J Mubarak,Asgiriya Stadium,Test,1,9,37,2,2,0,4.5,24.32
@@ -37998,6 +38011,7 @@ JJ Smit,"Kensington Oval, Bridgetown, Barbados",T20I,2,19,20,2,1,1,9.5,95.0
 JJ Smit,Kyambogo Cricket Oval,T20I,1,16,15,1,2,0,16.0,106.67
 JJ Smit,"MA Chidambaram Stadium, Chepauk, Chennai",T20I,1,31,23,1,1,1,31.0,134.78
 JJ Smit,"Maple Leaf North-West Ground, King City",ODI,3,61,42,2,2,5,30.5,145.24
+JJ Smit,Mulpani Cricket Ground,ODI,1,3,3,1,0,0,3.0,100.0
 JJ Smit,"Namibia Cricket Ground, Windhoek",ODI,5,104,118,5,6,7,20.8,88.14
 JJ Smit,"Namibia Cricket Ground, Windhoek",T20I,9,120,87,6,6,6,20.0,137.93
 JJ Smit,"Queens Sports Club, Bulawayo",T20I,3,7,12,2,0,0,3.5,58.33
@@ -39075,6 +39089,7 @@ JN Frylinck,"Kensington Oval, Bridgetown, Barbados",T20I,2,57,62,2,8,0,28.5,91.9
 JN Frylinck,Kyambogo Cricket Oval,T20I,1,19,10,0,1,1,19.0,190.0
 JN Frylinck,"MA Chidambaram Stadium, Chepauk, Chennai",T20I,1,19,15,1,1,1,19.0,126.67
 JN Frylinck,"Maple Leaf North-West Ground, King City",ODI,3,177,204,3,13,5,59.0,86.76
+JN Frylinck,Mulpani Cricket Ground,ODI,1,10,26,1,0,0,10.0,38.46
 JN Frylinck,"Namibia Cricket Ground, Windhoek",ODI,7,142,217,7,12,2,20.29,65.44
 JN Frylinck,"Namibia Cricket Ground, Windhoek",T20I,11,404,286,11,30,20,36.73,141.26
 JN Frylinck,"Queens Sports Club, Bulawayo",T20I,5,142,83,4,14,6,35.5,171.08
@@ -40336,6 +40351,7 @@ JT Smuts,"SuperSport Park, Centurion",ODI,1,17,18,1,2,0,17.0,94.44
 JT Smuts,The Rose Bowl,T20I,1,0,1,1,0,0,0.0,0.0
 JT Smuts,The Wanderers Stadium,ODI,1,31,38,1,2,1,31.0,81.58
 JT Smuts,The Wanderers Stadium,T20I,2,21,14,2,4,0,10.5,150.0
+JT Smuts,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,1,11,11,1,1,0,11.0,100.0
 JU Goolie,"Arnos Vale Ground, Kingstown, St Vincent",CPL,1,2,5,0,0,0,2.0,40.0
 JU Goolie,"Brian Lara Stadium, Tarouba, Trinidad",CPL,2,5,8,2,0,0,2.5,62.5
 JU Goolie,"Kensington Oval, Bridgetown, Barbados",CPL,2,25,20,1,3,0,25.0,125.0
@@ -41179,7 +41195,7 @@ K Bhurtel,"Sportpark Maarschalkerweerd, Utrecht",ODI,4,45,72,4,4,1,11.25,62.5
 K Bhurtel,"Takashinga Sports Club, Highfield, Harare",ODI,4,109,174,4,12,1,27.25,62.64
 K Bhurtel,"Titwood, Glasgow",ODI,2,30,44,2,5,0,15.0,68.18
 K Bhurtel,"Titwood, Glasgow",T20I,4,151,118,5,17,2,30.2,127.97
-K Bhurtel,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,25,732,765,24,91,19,30.5,95.69
+K Bhurtel,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,26,736,769,25,91,19,29.44,95.71
 K Bhurtel,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,21,709,497,18,73,37,39.39,142.66
 K Bhurtel,"United Cricket Club Ground, Windhoek",ODI,3,16,20,3,0,1,5.33,80.0
 K Bhurtel,University of Doha for Science and Technology,ODI,1,57,56,1,6,1,57.0,101.79
@@ -42275,6 +42291,7 @@ KA Maharaj,"Shere Bangla National Stadium, Mirpur",Test,1,0,1,1,0,0,0.0,0.0
 KA Maharaj,Sinhalese Sports Club Ground,Test,1,2,5,2,0,0,1.0,40.0
 KA Maharaj,"Sir Vivian Richards Stadium, North Sound, Antigua",T20I,1,2,6,1,0,0,2.0,33.33
 KA Maharaj,St George's Park,Test,4,107,158,6,13,5,17.83,67.72
+KA Maharaj,"St George's Park, Gqeberha",ODI,1,2,1,0,0,0,2.0,200.0
 KA Maharaj,"St George's Park, Gqeberha",Test,1,14,26,1,1,1,14.0,53.85
 KA Maharaj,"St George's Park, Port Elizabeth",Test,2,89,100,2,10,3,44.5,89.0
 KA Maharaj,SuperSport Park,Test,4,118,214,6,12,2,19.67,55.14
@@ -45626,7 +45643,7 @@ Karan KC,"Titwood, Glasgow",ODI,1,7,4,1,1,0,7.0,175.0
 Karan KC,"Titwood, Glasgow",T20I,2,11,8,1,0,1,11.0,137.5
 Karan KC,Tribhuvan University International Cricket Ground,ODI,3,22,45,3,3,0,7.33,48.89
 Karan KC,Tribhuvan University International Cricket Ground,T20I,1,40,16,0,2,4,40.0,250.0
-Karan KC,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,11,185,223,8,12,10,23.12,82.96
+Karan KC,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,12,189,235,8,12,10,23.62,80.43
 Karan KC,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,12,181,87,7,9,17,25.86,208.05
 Karan KC,"United Cricket Club Ground, Windhoek",ODI,1,8,18,0,1,0,8.0,44.44
 Karan KC,VRA Ground,T20I,1,2,10,0,0,0,2.0,20.0
@@ -45780,6 +45797,7 @@ Khaled Ahmed,Seddon Park,Test,1,4,19,1,1,0,4.0,21.05
 Khaled Ahmed,"Shere Bangla National Stadium, Mirpur",ODI,2,1,4,1,0,0,1.0,25.0
 Khaled Ahmed,"Shere Bangla National Stadium, Mirpur",Test,5,16,46,7,2,1,2.29,34.78
 Khaled Ahmed,"Sir Vivian Richards Stadium, North Sound, Antigua",Test,1,0,8,1,0,0,0.0,0.0
+Khaled Ahmed,"St George's Park, Gqeberha",ODI,1,0,2,1,0,0,0.0,0.0
 Khaled Ahmed,"St George's Park, Port Elizabeth",Test,1,0,4,1,0,0,0.0,0.0
 Khaled Ahmed,"SuperSport Park, Centurion",Test,1,5,13,2,1,0,2.5,38.46
 Khaled Ahmed,Sylhet International Cricket Stadium,Test,2,26,33,3,2,2,8.67,78.79
@@ -47090,6 +47108,7 @@ L Scott,Sydney Cricket Ground,BBL,1,51,32,1,3,3,51.0,159.38
 L Scott,Sydney Showground Stadium,BBL,1,2,3,1,0,0,2.0,66.67
 L Senokwane,"Queens Sports Club, Bulawayo",Test,1,3,36,1,0,0,3.0,8.33
 L Shafeeg,"Bayuemas Oval, Kuala Lumpur",T20I,1,10,10,0,0,0,10.0,100.0
+L Shafeeg,Gelephu International Cricket Ground,T20I,1,7,5,1,1,0,7.0,140.0
 L Shafeeg,Tribhuvan University International Cricket Ground,T20I,1,19,11,0,2,1,19.0,172.73
 L Shafeeg,"UKM-YSD Cricket Oval, Bangi",T20I,2,1,3,2,0,0,0.5,33.33
 L Shafeeg,"West End Park International Cricket Stadium, Doha",T20I,3,11,18,1,0,0,11.0,61.11
@@ -47169,6 +47188,7 @@ L Steenkamp,"Grand Prairie Stadium, Dallas",ODI,4,168,217,3,13,3,56.0,77.42
 L Steenkamp,Harare Sports Club,T20I,5,110,75,5,11,2,22.0,146.67
 L Steenkamp,"High Performance Oval, Windhoek",ODI,5,106,136,5,17,2,21.2,77.94
 L Steenkamp,"MA Chidambaram Stadium, Chepauk, Chennai",T20I,1,58,39,1,5,3,58.0,148.72
+L Steenkamp,Mulpani Cricket Ground,ODI,1,122,157,1,10,5,122.0,77.71
 L Steenkamp,"Namibia Cricket Ground, Windhoek",ODI,7,241,333,7,19,4,34.43,72.37
 L Steenkamp,"Namibia Cricket Ground, Windhoek",T20I,8,213,160,7,22,6,30.43,133.12
 L Steenkamp,"Queens Sports Club, Bulawayo",T20I,1,14,14,1,1,0,14.0,100.0
@@ -47959,6 +47979,7 @@ LG Pretorius,"Queens Sports Club, Bulawayo",Test,2,235,253,3,18,7,78.33,92.89
 LG Pretorius,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",IPL,1,0,2,1,0,0,0.0,0.0
 LG Pretorius,"Sawai Mansingh Stadium, Jaipur",IPL,1,7,6,0,0,0,7.0,116.67
 LG Pretorius,"Sophia Gardens, Cardiff",T20I,1,2,4,1,0,0,2.0,50.0
+LG Pretorius,"St George's Park, Gqeberha",ODI,1,124,114,1,12,3,124.0,108.77
 LH Ferguson,Bay Oval,ODI,3,33,60,2,1,1,16.5,55.0
 LH Ferguson,"Bay Oval, Mount Maunganui",T20I,1,1,1,0,0,0,1.0,100.0
 LH Ferguson,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",T20I,1,0,2,1,0,0,0.0,0.0
@@ -49205,6 +49226,7 @@ Liton Das,"Sinhalese Sports Club Ground, Colombo",Test,1,48,99,2,2,1,24.0,48.48
 Liton Das,Sir Vivian Richards Stadium,Test,1,27,70,2,2,0,13.5,38.57
 Liton Das,"Sir Vivian Richards Stadium, North Sound, Antigua",T20I,2,29,35,2,3,1,14.5,82.86
 Liton Das,"Sir Vivian Richards Stadium, North Sound, Antigua",Test,2,91,142,4,10,0,22.75,64.08
+Liton Das,"St George's Park, Gqeberha",ODI,1,8,16,1,0,1,8.0,50.0
 Liton Das,"St George's Park, Port Elizabeth",Test,1,38,47,2,7,0,19.0,80.85
 Liton Das,"SuperSport Park, Centurion",ODI,2,98,124,2,13,1,49.0,79.03
 Liton Das,"SuperSport Park, Centurion",Test,1,23,41,2,3,0,11.5,56.1
@@ -49668,6 +49690,7 @@ M Gouws,"Royal Brussels Cricket Club Ground, Waterloo",T20I,1,0,1,1,0,0,0.0,0.0
 M Grzinic,Bayer Uerdingen Cricket Ground,T20I,3,12,19,3,0,0,4.0,63.16
 M Hayward,"Kingsmead, Durban",Test,1,10,18,1,2,0,10.0,55.56
 M Heingo,"Arun Jaitley Stadium, Delhi",T20I,1,0,2,0,0,0,0.0,0.0
+M Heingo,Mulpani Cricket Ground,ODI,1,8,5,0,0,1,8.0,160.0
 M Heingo,"Namibia Cricket Ground, Windhoek",ODI,2,20,9,1,2,2,20.0,222.22
 M Hill,Asian Institute of Technology Ground,T20I,4,21,38,4,0,0,5.25,55.26
 M Hill,"Asian Institute of Technology Ground, Bangkok",T20I,1,11,11,1,0,0,11.0,100.0
@@ -51467,6 +51490,7 @@ M van Lingen,"Grand Prairie Stadium, Dallas",ODI,3,206,218,3,22,0,68.67,94.5
 M van Lingen,"High Performance Oval, Windhoek",ODI,3,60,73,3,9,0,20.0,82.19
 M van Lingen,"ICC Academy, Dubai",ODI,2,11,30,2,0,0,5.5,36.67
 M van Lingen,"Kensington Oval, Bridgetown, Barbados",T20I,1,0,2,1,0,0,0.0,0.0
+M van Lingen,Mulpani Cricket Ground,ODI,1,16,23,1,3,0,16.0,69.57
 M van Lingen,"Namibia Cricket Ground, Windhoek",ODI,2,2,18,2,0,0,1.0,11.11
 M van Lingen,"Queens Sports Club, Bulawayo",T20I,2,63,55,2,7,1,31.5,114.55
 M van Lingen,Sharjah Cricket Stadium,ODI,2,40,54,2,5,0,20.0,74.07
@@ -52003,6 +52027,7 @@ MB Kruger,Harare Sports Club,T20I,5,85,60,5,12,2,17.0,141.67
 MB Kruger,"High Performance Oval, Windhoek",ODI,3,57,69,3,7,0,19.0,82.61
 MB Kruger,"Kensington Oval, Bridgetown, Barbados",T20I,2,3,9,1,0,0,3.0,33.33
 MB Kruger,"Maple Leaf North-West Ground, King City",ODI,2,93,154,1,4,1,93.0,60.39
+MB Kruger,Mulpani Cricket Ground,ODI,1,41,41,1,3,2,41.0,100.0
 MB Kruger,"Namibia Cricket Ground, Windhoek",ODI,6,79,146,6,6,1,13.17,54.11
 MB Kruger,"Namibia Cricket Ground, Windhoek",T20I,4,29,36,4,2,1,7.25,80.56
 MB Kruger,"Queens Sports Club, Bulawayo",T20I,2,58,57,2,3,3,29.0,101.75
@@ -52999,6 +53024,7 @@ MG Erasmus,"Kensington Oval, Bridgetown, Barbados",T20I,2,73,49,2,8,2,36.5,148.9
 MG Erasmus,Kyambogo Cricket Oval,T20I,1,11,13,1,2,0,11.0,84.62
 MG Erasmus,"MA Chidambaram Stadium, Chepauk, Chennai",T20I,1,6,10,1,0,0,6.0,60.0
 MG Erasmus,"Maple Leaf North-West Ground, King City",ODI,3,25,48,3,3,0,8.33,52.08
+MG Erasmus,Mulpani Cricket Ground,ODI,1,28,37,1,1,1,28.0,75.68
 MG Erasmus,"Namibia Cricket Ground, Windhoek",ODI,7,182,225,7,12,3,26.0,80.89
 MG Erasmus,"Namibia Cricket Ground, Windhoek",T20I,14,492,327,11,32,23,44.73,150.46
 MG Erasmus,"Queens Sports Club, Bulawayo",T20I,8,200,176,6,12,5,33.33,113.64
@@ -57149,6 +57175,7 @@ Maaz Sadaqat,Rawalpindi Cricket Stadium,PSL,2,23,14,1,2,1,23.0,164.29
 Maaz Sadaqat,Rawalpindi Cricket Stadium,T20I,3,146,83,3,10,10,48.67,175.9
 Maaz Sadaqat,"Shere Bangla National Stadium, Mirpur",ODI,3,99,79,3,9,6,33.0,125.32
 Maaz Sadaqat,"Warner Park, Basseterre, St Kitts",CPL,1,2,6,1,0,0,2.0,33.33
+Mabsar Abdulla,Gelephu International Cricket Ground,T20I,1,5,11,1,0,0,5.0,45.45
 Mabsar Abdulla,"YSD-UKM Cricket Oval, Bangi",T20I,1,11,21,1,0,0,11.0,52.38
 Maddelyn Fernanda,Complejo Municipal de Beisbol de Texcoco,T20I,2,0,5,2,0,0,0.0,0.0
 Madeeha Zuberi,Asian Institute of Technology Ground,T20I,4,3,10,3,0,0,1.0,30.0
@@ -57858,6 +57885,7 @@ Mehedi Hasan Miraz,"Sinhalese Sports Club Ground, Colombo",Test,1,42,58,2,4,0,21
 Mehedi Hasan Miraz,Sir Vivian Richards Stadium,Test,1,3,18,2,0,0,1.5,16.67
 Mehedi Hasan Miraz,"Sir Vivian Richards Stadium, North Sound, Antigua",Test,2,72,141,4,8,1,18.0,51.06
 Mehedi Hasan Miraz,Sophia Gardens,ODI,1,12,8,1,2,0,12.0,150.0
+Mehedi Hasan Miraz,"St George's Park, Gqeberha",ODI,1,34,39,1,2,1,34.0,87.18
 Mehedi Hasan Miraz,"St George's Park, Port Elizabeth",Test,1,31,60,2,3,1,15.5,51.67
 Mehedi Hasan Miraz,"SuperSport Park, Centurion",ODI,1,19,13,0,0,2,19.0,146.15
 Mehedi Hasan Miraz,Sydney Cricket Ground,T20I,1,11,13,1,0,0,11.0,84.62
@@ -60402,6 +60430,7 @@ Mustafizur Rahman,"Shrimant Madhavrao Scindia Cricket Stadium, Gwalior",T20I,1,1
 Mustafizur Rahman,Sinhalese Sports Club Ground,ODI,1,1,1,0,0,0,1.0,100.0
 Mustafizur Rahman,"Sir Vivian Richards Stadium, North Sound, Antigua",Test,1,7,13,2,0,1,3.5,53.85
 Mustafizur Rahman,Sophia Gardens,ODI,1,0,3,1,0,0,0.0,0.0
+Mustafizur Rahman,"St George's Park, Gqeberha",ODI,1,0,2,0,0,0,0.0,0.0
 Mustafizur Rahman,Sydney Cricket Ground,T20I,1,9,3,0,0,1,9.0,300.0
 Mustafizur Rahman,Sylhet International Cricket Stadium,ODI,1,1,2,0,0,0,1.0,50.0
 Mustafizur Rahman,Sylhet International Cricket Stadium,T20I,3,15,14,2,1,1,7.5,107.14
@@ -61014,6 +61043,7 @@ N Mlaba,"Western Australia Cricket Association Ground, Perth",Test,1,21,34,2,4,0
 N Mlaba,"Willowmoore Park, Benoni",T20I,2,2,3,1,0,0,2.0,66.67
 N Mokoena,"Namibia Cricket Ground, Windhoek",ODI,1,7,3,0,0,1,7.0,233.33
 N Mokoena,"Namibia Cricket Ground, Windhoek",T20I,1,0,3,1,0,0,0.0,0.0
+N Mokoena,"St George's Park, Gqeberha",ODI,1,12,6,1,0,2,12.0,200.0
 N Mugabe,"Achimota Senior Secondary School A Field, Accra",T20I,2,34,38,2,4,1,17.0,89.47
 N Mugabe,"Achimota Senior Secondary School B Field, Accra",T20I,2,11,19,2,1,0,5.5,57.89
 N Mugabe,"Gymkhana Club Ground, Nairobi",T20I,1,3,7,1,0,0,3.0,42.86
@@ -62111,7 +62141,7 @@ NK Yadav,"Mission Road Ground, Mong Kok, Hong Kong",T20I,1,37,14,1,2,4,37.0,264.
 NK Yadav,Sharjah Cricket Stadium,T20I,1,7,2,0,0,1,7.0,350.0
 NK Yadav,"Sportpark Maarschalkerweerd, Utrecht",ODI,1,1,10,1,0,0,1.0,10.0
 NK Yadav,"Titwood, Glasgow",T20I,1,12,4,0,2,0,12.0,300.0
-NK Yadav,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,3,11,16,1,1,0,11.0,68.75
+NK Yadav,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,4,18,36,2,1,0,9.0,50.0
 NK Yadav,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,1,13,7,1,0,2,13.0,185.71
 NK Yadav,"Wankhede Stadium, Mumbai",T20I,1,0,2,1,0,0,0.0,0.0
 NKD Murtiari,Udayana Cricket Ground,T20I,1,13,20,0,0,0,13.0,65.0
@@ -63967,6 +63997,7 @@ Nazmul Hossain Shanto,"Shrimant Madhavrao Scindia Cricket Stadium, Gwalior",T20I
 Nazmul Hossain Shanto,"Sinhalese Sports Club Ground, Colombo",Test,1,27,79,2,1,1,13.5,34.18
 Nazmul Hossain Shanto,"Sir Vivian Richards Stadium, North Sound, Antigua",T20I,2,81,68,2,6,4,40.5,119.12
 Nazmul Hossain Shanto,"Sir Vivian Richards Stadium, North Sound, Antigua",Test,1,17,50,2,3,0,8.5,34.0
+Nazmul Hossain Shanto,"St George's Park, Gqeberha",ODI,1,113,106,1,8,6,113.0,106.6
 Nazmul Hossain Shanto,"St George's Park, Port Elizabeth",Test,1,40,84,2,7,0,20.0,47.62
 Nazmul Hossain Shanto,"SuperSport Park, Centurion",Test,1,38,103,2,6,0,19.0,36.89
 Nazmul Hossain Shanto,Sydney Cricket Ground,T20I,1,9,9,1,1,0,9.0,100.0
@@ -64685,6 +64716,7 @@ O Shields,"Hagley Oval, Christchurch",Test,1,0,3,1,0,0,0.0,0.0
 O Sow,Gahanga International Cricket Stadium. Rwanda,T20I,1,0,6,1,0,0,0.0,0.0
 O Stewart,"Coolidge Cricket Ground, Antigua",T20I,2,12,8,2,1,1,6.0,150.0
 O Stewart,"Sir Vivian Richards Stadium, North Sound, Antigua",T20I,1,0,1,1,0,0,0.0,0.0
+O Theekshana,Gelephu International Cricket Ground,T20I,1,1,3,1,0,0,1.0,33.33
 O Thomas,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,T20I,1,8,4,0,2,0,8.0,200.0
 O Thomas,Central Broward Regional Park Stadium Turf Ground,CPL,1,2,3,0,0,0,2.0,66.67
 O Thomas,Central Broward Regional Park Stadium Turf Ground,T20I,1,0,3,0,0,0,0.0,0.0
@@ -65064,6 +65096,7 @@ OU Ranasinghe,Zhejiang University of Technology Cricket Field,T20I,1,19,26,1,2,0
 OV Anderson,Stellenbosch University 1,ODI,1,46,89,0,4,0,46.0,51.69
 Olipa Gerald,"Gahanga B Ground, Rwanda",T20I,4,205,114,3,13,17,68.33,179.82
 Olipa Gerald,"Gahanga International Cricket Stadium, Rwanda",T20I,5,170,91,3,12,14,56.67,186.81
+Olipa Gerald,Mulpani Cricket Ground,ODI,1,24,50,1,2,0,24.0,48.0
 Olipa Gerald,"Nigeria Cricket Federation Oval 1, Abuja",T20I,2,100,64,2,7,7,50.0,156.25
 Olipa Gerald,"Nigeria Cricket Federation Oval 2, Abuja",T20I,1,20,11,1,1,2,20.0,181.82
 Omair Yousuf,"Gaddafi Stadium, Lahore",PSL,2,12,18,2,1,0,6.0,66.67
@@ -65233,6 +65266,7 @@ P Gheewala,Estonian National Cricket and Rugby Field,T20I,2,2,9,2,0,0,1.0,22.22
 P Gheewala,Happy Valley Ground,T20I,1,6,7,1,0,0,6.0,85.71
 P Gheewala,"King George V Sports Ground, Castel",T20I,1,7,3,0,0,1,7.0,233.33
 P Gopalkrishnan,"West End Park International Cricket Stadium, Doha",T20I,1,0,2,1,0,0,0.0,0.0
+P Gunathilake,Gelephu International Cricket Ground,T20I,1,1,3,1,0,0,1.0,33.33
 P Gundecha,Hong Kong Cricket Club,T20I,1,1,11,0,0,0,1.0,9.09
 P Haryanti,"Ground 1, Independence Park",T20I,1,0,2,1,0,0,0.0,0.0
 P Hatchman,Europa Sports Complex,T20I,2,15,23,2,1,0,7.5,65.22
@@ -65270,6 +65304,7 @@ P Jayeshbhai Patel,"St Albans Club, Buenos Aires",T20I,1,19,24,1,3,0,19.0,79.17
 P Jayeshbhai Patel,"St George's College Ground, Buenos Aires",T20I,1,0,2,1,0,0,0.0,0.0
 P Jayeshbhai Patel,"White Hill Field, Sandys Parish",T20I,3,73,79,3,10,1,24.33,92.41
 P Jirapatananukul,"Bayuemas Oval, Kuala Lumpur",T20I,3,60,54,3,5,2,20.0,111.11
+P Jirapatananukul,Gelephu International Cricket Ground,T20I,1,18,20,1,2,1,18.0,90.0
 P Jirapatananukul,"Selangor Turf Club, Kuala Lumpur",T20I,1,5,6,1,1,0,5.0,83.33
 P Jirapatananukul,Singapore National Cricket Ground,T20I,2,3,11,2,0,0,1.5,27.27
 P Jirapatananukul,"YSD-UKM Cricket Oval, Bangi",T20I,2,29,32,1,1,1,29.0,90.62
@@ -65774,6 +65809,7 @@ P Simran Singh,"Wankhede Stadium, Mumbai",IPL,2,106,56,1,12,4,106.0,189.29
 P Stroud,"Platinum Oval, Stanley",T20I,4,78,56,2,6,2,39.0,139.29
 P Sua,"Faleata Oval No 2, Apia",T20I,1,0,2,1,0,0,0.0,0.0
 P Suanchuai,"Bayuemas Oval, Kuala Lumpur",T20I,6,21,69,5,0,0,4.2,30.43
+P Suanchuai,Gelephu International Cricket Ground,T20I,1,19,24,1,3,0,19.0,79.17
 P Suanchuai,"Selangor Turf Club, Kuala Lumpur",T20I,1,11,7,1,2,0,11.0,157.14
 P Suanchuai,Singapore National Cricket Ground,T20I,3,41,39,3,6,0,13.67,105.13
 P Suanchuai,Terdthai Cricket Ground,T20I,4,18,36,3,0,1,6.0,50.0
@@ -65791,6 +65827,7 @@ P Suman Bhai Ahir,"St Albans Club, Buenos Aires",T20I,2,1,3,1,0,0,1.0,33.33
 P Suman Bhai Ahir,"White Hill Field, Sandys Parish",T20I,2,3,7,1,0,0,3.0,42.86
 P Taylor,"Scott Page Field, Vinor",T20I,1,5,7,1,0,0,5.0,71.43
 P Thongsa,"Bayuemas Oval, Kuala Lumpur",T20I,10,86,126,7,5,0,12.29,68.25
+P Thongsa,Gelephu International Cricket Ground,T20I,1,6,5,0,1,0,6.0,120.0
 P Thongsa,Sano International Cricket Ground,T20I,2,12,18,1,0,0,12.0,66.67
 P Thongsa,"Selangor Turf Club, Kuala Lumpur",T20I,1,23,16,1,3,1,23.0,143.75
 P Thongsa,Singapore National Cricket Ground,T20I,2,29,38,1,4,0,29.0,76.32
@@ -67826,6 +67863,7 @@ Parvez Hossain Emon,Rangiri Dambulla International Stadium,T20I,1,0,3,1,0,0,0.0,
 Parvez Hossain Emon,Sharjah Cricket Stadium,T20I,2,100,55,2,5,9,50.0,181.82
 Parvez Hossain Emon,"Shere Bangla National Stadium, Mirpur",T20I,3,69,54,2,4,6,34.5,127.78
 Parvez Hossain Emon,"Shrimant Madhavrao Scindia Cricket Stadium, Gwalior",T20I,1,8,9,1,0,1,8.0,88.89
+Parvez Hossain Emon,"St George's Park, Gqeberha",ODI,1,0,4,1,0,0,0.0,0.0
 Parvez Hossain Emon,Sylhet International Cricket Stadium,T20I,2,38,30,2,5,2,19.0,126.67
 Parvez Hossain Emon,"Zayed Cricket Stadium, Abu Dhabi",T20I,2,19,18,2,2,1,9.5,105.56
 Parvez Hossain Emon,Zhejiang University of Technology Cricket Field,T20I,2,23,40,2,0,2,11.5,57.5
@@ -68238,6 +68276,7 @@ Q de Kock,"Sophia Gardens, Cardiff",T20I,1,15,11,1,2,0,15.0,136.36
 Q de Kock,St George's Park,ODI,5,172,196,5,20,1,34.4,87.76
 Q de Kock,St George's Park,T20I,2,72,51,2,5,4,36.0,141.18
 Q de Kock,St George's Park,Test,5,309,508,9,36,0,34.33,60.83
+Q de Kock,"St George's Park, Gqeberha",ODI,1,27,15,1,3,2,27.0,180.0
 Q de Kock,"St George's Park, Port Elizabeth",Test,1,24,38,1,4,0,24.0,63.16
 Q de Kock,Stadium Australia,T20I,1,48,27,1,5,2,48.0,177.78
 Q de Kock,SuperSport Park,ODI,9,689,604,8,84,18,86.12,114.07
@@ -69203,6 +69242,7 @@ R Obuya,"Gahanga International Cricket Stadium, Rwanda",T20I,14,465,324,12,42,27
 R Obuya,"Gymkhana Club Ground, Nairobi",T20I,8,102,91,8,12,2,12.75,112.09
 R Obuya,Harare Sports Club,T20I,1,6,6,1,1,0,6.0,100.0
 R Obuya,Jinja Cricket Ground,T20I,2,48,56,1,4,0,48.0,85.71
+R Obuya,Mulpani Cricket Ground,ODI,1,4,17,1,0,0,4.0,23.53
 R Obuya,"Nigeria Cricket Federation Oval 1, Abuja",T20I,2,13,10,2,1,1,6.5,130.0
 R Obuya,"Nigeria Cricket Federation Oval 2, Abuja",T20I,3,36,10,1,1,5,36.0,360.0
 R Obuya,"Providence Stadium, Guyana",T20I,2,7,10,2,1,0,3.5,70.0
@@ -71425,7 +71465,7 @@ RK Paudel,"Titwood, Glasgow",ODI,2,44,47,1,7,0,44.0,93.62
 RK Paudel,"Titwood, Glasgow",T20I,4,95,80,5,7,3,19.0,118.75
 RK Paudel,Tribhuvan University International Cricket Ground,ODI,1,0,1,1,0,0,0.0,0.0
 RK Paudel,Tribhuvan University International Cricket Ground,T20I,3,31,27,2,1,0,15.5,114.81
-RK Paudel,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,26,863,1117,23,71,19,37.52,77.26
+RK Paudel,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,27,884,1152,24,72,19,36.83,76.74
 RK Paudel,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,15,432,316,13,38,14,33.23,136.71
 RK Paudel,"United Cricket Club Ground, Windhoek",ODI,4,118,176,3,7,2,39.33,67.05
 RK Paudel,"Wankhede Stadium, Mumbai",T20I,4,83,69,4,4,4,20.75,120.29
@@ -73435,6 +73475,7 @@ Raghav Dhawan,Entebbe Cricket Oval,T20I,6,228,216,6,9,8,38.0,105.56
 Raghav Dhawan,"Gahanga International Cricket Stadium, Rwanda",T20I,7,77,84,6,4,4,12.83,91.67
 Raghav Dhawan,Harare Sports Club,T20I,1,29,19,1,5,0,29.0,152.63
 Raghav Dhawan,Jinja Cricket Ground,T20I,2,48,38,2,7,0,24.0,126.32
+Raghav Dhawan,Mulpani Cricket Ground,ODI,1,3,8,1,0,0,3.0,37.5
 Raghav Dhawan,"Nigeria Cricket Federation Oval 1, Abuja",T20I,2,29,24,2,3,1,14.5,120.83
 Raghav Dhawan,"Nigeria Cricket Federation Oval 2, Abuja",T20I,2,17,10,1,2,1,17.0,170.0
 Raghav Dhawan,"Takashinga Sports Club, Highfield, Harare",T20I,4,157,142,2,16,3,78.5,110.56
@@ -73891,6 +73932,7 @@ Riazat Ali Shah,Integrated Polytechnic Regional Centre,T20I,4,35,35,3,3,1,11.67,
 Riazat Ali Shah,Jinja Cricket Ground,T20I,1,3,5,1,0,0,3.0,60.0
 Riazat Ali Shah,Kyambogo Cricket Oval,T20I,2,72,52,1,5,4,72.0,138.46
 Riazat Ali Shah,Lugogo Cricket Oval,T20I,2,68,56,1,3,4,68.0,121.43
+Riazat Ali Shah,Mulpani Cricket Ground,ODI,1,18,26,1,1,1,18.0,69.23
 Riazat Ali Shah,"Nigeria Cricket Federation Oval 1, Abuja",T20I,2,98,56,2,8,6,49.0,175.0
 Riazat Ali Shah,"Nigeria Cricket Federation Oval 2, Abuja",T20I,1,26,15,1,1,3,26.0,173.33
 Riazat Ali Shah,"Providence Stadium, Guyana",T20I,2,36,64,2,1,0,18.0,56.25
@@ -74991,6 +75033,7 @@ S Dhawan,Westpac Stadium,ODI,2,15,41,2,2,0,7.5,36.59
 S Dhawan,Westpac Stadium,T20I,1,29,18,1,2,3,29.0,161.11
 S Dhawan,"Zahur Ahmed Chowdhury Stadium, Chattogram",ODI,1,3,8,1,0,0,3.0,37.5
 S Dhawan,"Zayed Cricket Stadium, Abu Dhabi",IPL,1,8,8,1,1,0,8.0,100.0
+S Dinesh,Gelephu International Cricket Ground,T20I,1,14,24,1,1,0,14.0,58.33
 S Divya,Albertslund Cricket Club,T20I,1,1,2,1,0,0,1.0,50.0
 S Divya,Kerava National Cricket Ground,T20I,2,7,8,1,1,0,7.0,87.5
 S Diwangana,"Jimmy Powell Oval, Cayman Islands",T20I,3,27,23,3,2,1,9.0,117.39
@@ -75762,7 +75805,7 @@ S Lamichhane,Terdthai Cricket Ground,T20I,1,0,2,1,0,0,0.0,0.0
 S Lamichhane,"Titwood, Glasgow",ODI,1,22,27,1,3,0,22.0,81.48
 S Lamichhane,"Titwood, Glasgow",T20I,3,5,5,1,0,0,5.0,100.0
 S Lamichhane,Tribhuvan University International Cricket Ground,ODI,3,38,36,2,3,2,19.0,105.56
-S Lamichhane,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,8,53,49,7,4,2,7.57,108.16
+S Lamichhane,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,9,57,54,8,5,2,7.12,105.56
 S Lamichhane,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,3,5,10,1,0,0,5.0,50.0
 S Lamichhane,"Wankhede Stadium, Mumbai",T20I,1,5,7,1,0,0,5.0,71.43
 S Lamichhane,Zhejiang University of Technology Cricket Field,T20I,1,5,4,1,1,0,5.0,125.0
@@ -76595,6 +76638,7 @@ S Prasanna,Zahur Ahmed Chowdhury Stadium,T20I,1,4,4,1,0,0,4.0,100.0
 S Praveen,Entebbe Cricket Oval,T20I,4,64,104,4,3,0,16.0,61.54
 S Qeshile,"Buffalo Park, East London",ODI,1,18,29,1,1,0,18.0,62.07
 S Qeshile,"Iqbal Stadium, Faisalabad",ODI,1,22,23,1,3,0,22.0,95.65
+S Qeshile,"St George's Park, Gqeberha",ODI,1,20,13,1,5,0,20.0,153.85
 S Ramakrishnan,Kerava National Cricket Ground,T20I,1,15,21,1,0,0,15.0,71.43
 S Ramakrishnan,Marsa Sports Club,T20I,2,16,22,2,1,0,8.0,72.73
 S Ramakrishnan,"Moara Vlasiei Cricket Ground, Ilfov County",T20I,2,84,54,1,9,3,84.0,155.56
@@ -79915,6 +79959,7 @@ SL Stewart,Eden Park,ODI,1,4,9,1,0,0,4.0,44.44
 SL Stewart,Shere Bangla National Stadium,ODI,2,16,43,2,1,0,8.0,37.21
 SL Stewart,Westpac Stadium,ODI,1,6,7,1,1,0,6.0,85.71
 SL Verma,Harare Sports Club,T20I,1,45,32,1,1,4,45.0,140.62
+SL Verma,Mulpani Cricket Ground,ODI,1,27,49,1,3,0,27.0,55.1
 SL Verma,"Nigeria Cricket Federation Oval 1, Abuja",T20I,2,33,33,2,1,0,16.5,100.0
 SL Verma,"Nigeria Cricket Federation Oval 2, Abuja",T20I,1,20,22,0,0,1,20.0,90.91
 SL Verma,"Takashinga Sports Club, Highfield, Harare",T20I,4,161,102,3,6,12,53.67,157.84
@@ -85239,7 +85284,7 @@ Shanzeen Shahzad,"YSD-UKM Cricket Oval, Bangi",T20I,1,11,11,1,1,0,11.0,100.0
 Shanzeen Shahzad,Yeonhui Cricket Ground,T20I,2,11,19,1,0,0,11.0,57.89
 Shanzeen Shahzad,"Yeonhui Cricket Ground, Incheon",T20I,3,87,83,3,9,1,29.0,104.82
 Shanzeen Shahzad,Zhejiang University of Technology Cricket Field,T20I,4,22,40,4,4,0,5.5,55.0
-Shaof Hassan,Gelephu International Cricket Ground,T20I,3,45,45,1,6,0,45.0,100.0
+Shaof Hassan,Gelephu International Cricket Ground,T20I,4,61,60,2,8,0,30.5,101.67
 Shaof Hassan,"Terdthai Cricket Ground, Bangkok",T20I,6,66,48,5,4,4,13.2,137.5
 Shaof Hassan,"West End Park International Cricket Stadium, Doha",T20I,1,21,7,1,0,3,21.0,300.0
 Shariq Munir,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),T20I,3,25,25,3,5,0,8.33,100.0
@@ -87723,6 +87768,7 @@ T Shamsi,"Warner Park, Basseterre",CPL,1,5,5,0,0,0,5.0,100.0
 T Shamsi,"Zayed Cricket Stadium, Abu Dhabi",IPL,1,2,4,0,0,0,2.0,50.0
 T Shamsi,"Zayed Cricket Stadium, Abu Dhabi",T20I,1,0,1,0,0,0,0.0,0.0
 T Shanmugam,Integrated Polytechnic Regional Centre,T20I,1,8,10,0,0,0,8.0,80.0
+T Short,Mulpani Cricket Ground,ODI,1,6,6,1,1,0,6.0,100.0
 T Singye,Tribhuvan University International Cricket Ground,T20I,2,17,25,2,2,0,8.5,68.0
 T Skordili,"Marina Ground, Corfu",T20I,2,6,9,2,1,0,3.0,66.67
 T Smith,Bayer Uerdingen Cricket Ground,T20I,3,21,33,3,1,0,7.0,63.64
@@ -87783,6 +87829,7 @@ T Stubbs,"Shere Bangla National Stadium, Mirpur",Test,1,53,64,1,8,1,53.0,82.81
 T Stubbs,"Sir Vivian Richards Stadium, North Sound, Antigua",CPL,1,2,7,1,0,0,2.0,28.57
 T Stubbs,"Sir Vivian Richards Stadium, North Sound, Antigua",T20I,2,49,43,1,6,0,49.0,113.95
 T Stubbs,"Sophia Gardens, Cardiff",T20I,2,28,18,1,1,2,28.0,155.56
+T Stubbs,"St George's Park, Gqeberha",ODI,1,136,131,1,6,6,136.0,103.82
 T Stubbs,"St George's Park, Gqeberha",T20I,2,61,53,0,9,0,61.0,115.09
 T Stubbs,"St George's Park, Gqeberha",Test,1,51,130,1,2,0,51.0,39.23
 T Stubbs,"SuperSport Park, Centurion",T20I,1,12,12,1,2,0,12.0,100.0
@@ -90361,6 +90408,7 @@ Tanvir Islam,"R Premadasa Stadium, Colombo",ODI,2,9,24,2,2,0,4.5,37.5
 Tanvir Islam,Sharjah Cricket Stadium,T20I,1,1,4,0,0,0,1.0,25.0
 Tanvir Islam,"Shere Bangla National Stadium, Mirpur",ODI,2,14,11,1,1,1,14.0,127.27
 Tanvir Islam,"Shere Bangla National Stadium, Mirpur",T20I,1,3,5,0,0,0,3.0,60.0
+Tanvir Islam,"St George's Park, Gqeberha",ODI,1,2,10,1,0,0,2.0,20.0
 Tanwir Afzal,"Bready Cricket Club, Magheramason",T20I,1,6,5,0,1,0,6.0,120.0
 Tanwir Afzal,Bulawayo Athletic Club,ODI,1,7,30,1,0,0,7.0,23.33
 Tanwir Afzal,Dubai International Cricket Stadium,ODI,2,12,11,1,1,1,12.0,109.09
@@ -90412,6 +90460,7 @@ Tanzid Hasan,"Shere Bangla National Stadium, Mirpur",ODI,10,347,303,9,36,18,38.5
 Tanzid Hasan,"Shere Bangla National Stadium, Mirpur",T20I,5,61,58,5,7,1,12.2,105.17
 Tanzid Hasan,"Shere Bangla National Stadium, Mirpur",Test,1,7,25,2,0,0,3.5,28.0
 Tanzid Hasan,"Sir Vivian Richards Stadium, North Sound, Antigua",T20I,2,29,34,2,4,0,14.5,85.29
+Tanzid Hasan,"St George's Park, Gqeberha",ODI,1,23,14,1,2,2,23.0,164.29
 Tanzid Hasan,"SuperSport Park, Centurion",Test,1,32,57,2,4,0,16.0,56.14
 Tanzid Hasan,Sylhet International Cricket Stadium,T20I,2,83,64,1,6,2,83.0,129.69
 Tanzid Hasan,Sylhet International Cricket Stadium,Test,2,67,106,4,10,0,16.75,63.21
@@ -90790,6 +90839,7 @@ Towhid Hridoy,"Shere Bangla National Stadium, Mirpur",T20I,6,99,96,6,8,4,16.5,10
 Towhid Hridoy,"Shere Bangla National Stadium, Mirpur",Test,1,42,88,2,3,0,21.0,47.73
 Towhid Hridoy,"Shrimant Madhavrao Scindia Cricket Stadium, Gwalior",T20I,1,12,18,1,2,0,12.0,66.67
 Towhid Hridoy,"Sir Vivian Richards Stadium, North Sound, Antigua",T20I,2,44,34,2,2,2,22.0,129.41
+Towhid Hridoy,"St George's Park, Gqeberha",ODI,1,4,7,1,1,0,4.0,57.14
 Towhid Hridoy,"SuperSport Park, Centurion",Test,1,60,75,2,9,2,30.0,80.0
 Towhid Hridoy,Sylhet International Cricket Stadium,ODI,2,141,119,2,12,3,70.5,118.49
 Towhid Hridoy,Sylhet International Cricket Stadium,T20I,4,49,45,3,2,2,16.33,108.89
@@ -91247,7 +91297,7 @@ Umair Tariq,Tikkurila Cricket Ground,T20I,1,12,6,0,1,1,12.0,200.0
 Umair Tariq,"Velden Cricket Ground, Latschach",T20I,1,25,16,0,4,0,25.0,156.25
 Umar Adam,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),T20I,1,1,3,1,0,0,1.0,33.33
 Umar Adam,"Bayuemas Oval, Kuala Lumpur",T20I,4,98,56,4,7,9,24.5,175.0
-Umar Adam,Gelephu International Cricket Ground,T20I,2,22,27,2,1,1,11.0,81.48
+Umar Adam,Gelephu International Cricket Ground,T20I,3,23,30,3,1,1,7.67,76.67
 Umar Adam,Kinrara Academy Oval,T20I,2,68,52,2,10,1,34.0,130.77
 Umar Adam,"Selangor Turf Club, Kuala Lumpur",T20I,1,23,12,1,1,2,23.0,191.67
 Umar Adam,"Terdthai Cricket Ground, Bangkok",T20I,8,172,118,8,16,11,21.5,145.76
@@ -93743,6 +93793,7 @@ WJ Cope,"Scott Page Field, Vinor",T20I,9,129,88,5,19,2,25.8,146.59
 WJ Cope,"Simar Cricket Ground, Rome",T20I,1,1,2,1,0,0,1.0,50.0
 WJ Cope,Tikkurila Cricket Ground,T20I,5,52,50,5,7,0,10.4,104.0
 WJ Lubbe,"The Wanderers Stadium, Johannesburg",T20I,2,16,10,2,4,0,8.0,160.0
+WJ Malinda,Gelephu International Cricket Ground,T20I,1,1,1,0,0,0,1.0,100.0
 WJ Malinda,Kinrara Academy Oval,T20I,2,11,9,1,0,1,11.0,122.22
 WJ Malinda,"West End Park International Cricket Stadium, Doha",T20I,5,13,23,3,0,0,4.33,56.52
 WJ Pucovski,Sydney Cricket Ground,Test,1,72,126,2,6,0,36.0,57.14
@@ -93843,6 +93894,7 @@ WL Madsen,Dubai International Cricket Stadium,PSL,1,5,16,1,0,0,5.0,31.25
 WL Madsen,"Goldenacre, Edinburgh",T20I,1,52,30,1,4,3,52.0,173.33
 WL Madsen,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",T20I,3,43,37,3,3,2,14.33,116.22
 WL Madsen,Sharjah Cricket Stadium,PSL,1,0,3,1,0,0,0.0,0.0
+WL Madsen,"Tribhuvan University International Cricket Ground, Kirtipur",ODI,1,57,74,0,3,1,57.0,77.03
 WM Delgado,Las Caballerizas,T20I,1,1,3,1,0,0,1.0,33.33
 WM Delgado,"Reforma Athletic Club, Naucalpan",T20I,1,4,5,1,1,0,4.0,80.0
 WNA Bucuane,"Botswana Cricket Association Oval 1, Gaborone",T20I,8,17,60,8,1,0,2.12,28.33
@@ -95222,6 +95274,7 @@ Yasir Ali Chowdhury,"Hagley Oval, Christchurch",Test,1,57,104,2,7,0,28.5,54.81
 Yasir Ali Chowdhury,"Kingsmead, Durban",Test,1,27,44,1,3,0,27.0,61.36
 Yasir Ali Chowdhury,"Korogi Sports Park, Nisshin",T20I,1,21,16,1,2,1,21.0,131.25
 Yasir Ali Chowdhury,"Queens Sports Club, Bulawayo",T20I,3,86,59,2,6,4,43.0,145.76
+Yasir Ali Chowdhury,"St George's Park, Gqeberha",ODI,1,39,39,1,4,2,39.0,100.0
 Yasir Ali Chowdhury,"St George's Park, Port Elizabeth",Test,1,46,91,2,7,0,23.0,50.55
 Yasir Ali Chowdhury,"SuperSport Park, Centurion",ODI,1,50,44,1,4,2,50.0,113.64
 Yasir Ali Chowdhury,Sylhet International Cricket Stadium,ODI,2,24,17,2,2,1,12.0,141.18
@@ -96040,6 +96093,7 @@ ZE Green,"Kensington Oval, Bridgetown, Barbados",T20I,2,28,29,2,1,1,14.0,96.55
 ZE Green,Kyambogo Cricket Oval,T20I,1,3,6,1,0,0,3.0,50.0
 ZE Green,"MA Chidambaram Stadium, Chepauk, Chennai",T20I,1,18,13,1,2,0,18.0,138.46
 ZE Green,"Maple Leaf North-West Ground, King City",ODI,2,29,36,2,2,0,14.5,80.56
+ZE Green,Mulpani Cricket Ground,ODI,1,1,2,1,0,0,1.0,50.0
 ZE Green,"Namibia Cricket Ground, Windhoek",ODI,7,211,249,6,21,3,35.17,84.74
 ZE Green,"Namibia Cricket Ground, Windhoek",T20I,7,137,82,4,14,5,34.25,167.07
 ZE Green,"Queens Sports Club, Bulawayo",T20I,7,107,92,5,9,0,21.4,116.3
