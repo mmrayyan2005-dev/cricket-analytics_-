@@ -760,12 +760,13 @@ A Dercksen,BMSM Kumari,ODI,18,19,0,1,1,8,105.56,19.0
 A Dercksen,CE Dean,ODI,30,33,2,6,0,15,110.0,16.5
 A Dercksen,D Vihanga,ODI,30,38,0,2,2,11,126.67,38.0
 A Dercksen,DB Sharma,ODI,29,26,1,2,0,11,89.66,26.0
-A Dercksen,DB Sharma,Test,14,1,1,0,0,13,7.14,1.0
+A Dercksen,DB Sharma,Test,107,26,2,1,2,95,24.3,13.0
 A Dercksen,Diana Baig,ODI,17,19,0,2,0,5,111.76,19.0
 A Dercksen,Fatima Sana,ODI,27,44,1,3,4,13,162.96,44.0
 A Dercksen,Fatima Sana,T20I,19,22,0,4,0,9,115.79,22.0
 A Dercksen,JM Kerr,ODI,31,17,0,1,0,18,54.84,17.0
 A Dercksen,JM Kerr,T20I,23,16,1,2,0,14,69.57,16.0
+A Dercksen,JN Kalita,Test,38,22,1,3,0,26,57.89,22.0
 A Dercksen,K Ramharack,ODI,10,8,0,1,0,5,80.0,8.0
 A Dercksen,KA Knight,ODI,10,18,0,2,1,4,180.0,18.0
 A Dercksen,L Filer,Test,24,7,1,1,0,20,29.17,7.0
@@ -791,7 +792,9 @@ A Dercksen,S Ecclestone,ODI,22,5,1,0,0,17,22.73,5.0
 A Dercksen,S Ecclestone,T20I,12,6,0,0,0,7,50.0,6.0
 A Dercksen,S Glenn,T20I,11,7,1,1,0,7,63.64,7.0
 A Dercksen,S Rana,ODI,16,24,1,2,1,4,150.0,24.0
+A Dercksen,S Rana,Test,82,26,0,2,0,65,31.71,26.0
 A Dercksen,SFM Devine,T20I,11,27,1,4,1,1,245.45,27.0
+A Dercksen,SG Satghare,Test,28,12,0,0,0,19,42.86,12.0
 A Dercksen,SIP Fernando,ODI,21,12,0,1,0,12,57.14,12.0
 A Dercksen,SR Patil,T20I,12,6,0,0,0,6,50.0,6.0
 A Dercksen,SS Upadhyay,ODI,19,18,0,0,1,8,94.74,18.0
@@ -4141,6 +4144,11 @@ AC Botha,SI Mahmood,ODI,17,11,0,1,0,9,64.71,11.0
 AC Botha,SJ Harmison,ODI,19,8,0,1,0,12,42.11,8.0
 AC Brodin,EC Bargna,T20I,17,4,0,0,0,13,23.53,4.0
 AC Brodin,IK Cheema,T20I,10,10,1,2,0,6,100.0,10.0
+AC Candler,DB Sharma,Test,55,21,0,3,0,44,38.18,21.0
+AC Candler,JN Kalita,Test,34,17,0,2,0,25,50.0,17.0
+AC Candler,K Goud,Test,53,12,0,1,0,45,22.64,12.0
+AC Candler,S Rana,Test,68,24,1,3,0,55,35.29,24.0
+AC Candler,SG Satghare,Test,37,21,1,4,0,28,56.76,21.0
 AC Cummins,PJ Ongondo,ODI,11,8,1,1,0,8,72.73,8.0
 AC Dawson,Shoaib Malik,ODI,11,6,0,1,0,8,54.55,6.0
 AC Douglas,A Morris,T20I,14,11,0,1,0,7,78.57,11.0
@@ -4619,6 +4627,7 @@ AC Kerr,DB Sharma,T20I,14,14,0,1,0,4,100.0,14.0
 AC Kerr,DB Sharma,WPL,19,29,1,3,0,2,152.63,29.0
 AC Kerr,DR Gibson,ODI,10,6,0,0,0,4,60.0,6.0
 AC Kerr,DR Gibson,T20I,30,35,3,5,0,13,116.67,11.67
+AC Kerr,Disha Biswas,T20I,17,33,0,7,0,6,194.12,33.0
 AC Kerr,E Bisht,ODI,27,17,1,1,0,15,62.96,17.0
 AC Kerr,EA Perry,ODI,16,14,0,1,0,7,87.5,14.0
 AC Kerr,EA Perry,WPL,14,12,1,1,0,5,85.71,12.0
@@ -4698,11 +4707,11 @@ AC Kerr,Poonam Yadav,ODI,83,67,2,6,0,41,80.72,33.5
 AC Kerr,RP Yadav,WPL,11,10,0,2,0,7,90.91,10.0
 AC Kerr,RS Gayakwad,ODI,69,54,1,6,0,37,78.26,54.0
 AC Kerr,RS Gayakwad,WPL,21,26,1,2,1,6,123.81,26.0
-AC Kerr,Rabeya Khan,T20I,22,25,0,3,0,8,113.64,25.0
+AC Kerr,Rabeya Khan,T20I,24,26,1,3,0,9,108.33,26.0
 AC Kerr,Rachel Delaney,ODI,12,12,0,2,0,6,100.0,12.0
 AC Kerr,Renuka Singh,ODI,43,36,0,4,0,20,83.72,36.0
 AC Kerr,Ritu Moni,ODI,21,18,0,1,0,7,85.71,18.0
-AC Kerr,Ritu Moni,T20I,20,23,2,2,0,5,115.0,11.5
+AC Kerr,Ritu Moni,T20I,22,24,2,2,0,6,109.09,12.0
 AC Kerr,Rumana Ahmed,T20I,12,13,0,0,0,2,108.33,13.0
 AC Kerr,S Asha,WPL,21,27,0,4,0,6,128.57,27.0
 AC Kerr,S Ecclestone,ODI,93,41,3,3,0,63,44.09,13.67
@@ -4729,7 +4738,7 @@ AC Kerr,Sadia Iqbal,ODI,16,6,1,0,0,12,37.5,6.0
 AC Kerr,Sadia Yousuf,ODI,18,12,1,1,0,11,66.67,12.0
 AC Kerr,Salma Khatun,ODI,12,11,0,1,0,5,91.67,11.0
 AC Kerr,Sana Mir,ODI,10,6,0,0,0,5,60.0,6.0
-AC Kerr,Sanjida Akter Meghla,T20I,18,21,0,3,0,7,116.67,21.0
+AC Kerr,Sanjida Akter Meghla,T20I,29,33,0,4,0,10,113.79,33.0
 AC Kerr,T Makusha,ODI,21,20,0,4,0,13,95.24,20.0
 AC Kerr,T Makusha,T20I,14,14,0,2,0,7,100.0,14.0
 AC Kerr,TJ Vlaeminck,ODI,20,19,0,3,0,10,95.0,19.0
@@ -7698,11 +7707,11 @@ AJ Strauss,Yuvraj Singh,Test,19,14,0,1,0,8,73.68,14.0
 AJ Strauss,Z Khan,ODI,23,19,1,2,0,12,82.61,19.0
 AJ Strauss,Z Khan,Test,324,106,6,14,0,273,32.72,17.67
 AJ Turner,A Zampa,BBL,32,55,1,4,4,9,171.88,55.0
-AJ Turner,B Doggett,BBL,21,34,2,2,2,6,161.9,17.0
+AJ Turner,B Doggett,BBL,32,53,2,4,3,10,165.62,26.5
 AJ Turner,B Kumar,ODI,12,36,0,2,3,0,300.0,36.0
 AJ Turner,B Laughlin,BBL,27,36,1,3,1,10,133.33,36.0
 AJ Turner,B Stanlake,BBL,18,18,1,1,0,6,100.0,18.0
-AJ Turner,BAD Manenti,BBL,16,22,0,2,1,5,137.5,22.0
+AJ Turner,BAD Manenti,BBL,19,25,0,2,1,5,131.58,25.0
 AJ Turner,BCJ Cutting,BBL,33,54,2,6,1,8,163.64,27.0
 AJ Turner,BJ Dwarshuis,BBL,53,81,2,6,3,16,152.83,40.5
 AJ Turner,BL Couch,BBL,11,17,0,1,0,1,154.55,17.0
@@ -7760,7 +7769,7 @@ AJ Turner,Shadab Khan,BBL,15,22,0,1,1,2,146.67,22.0
 AJ Turner,Shoriful Islam,T20I,10,5,1,0,0,5,50.0,5.0
 AJ Turner,T Sangha,BBL,17,29,0,2,2,6,170.59,29.0
 AJ Turner,TK Curran,BBL,22,19,0,0,0,6,86.36,19.0
-AJ Turner,TS Rogers,BBL,14,10,3,1,0,8,71.43,3.33
+AJ Turner,TS Rogers,BBL,20,15,3,2,0,12,75.0,5.0
 AJ Turner,Usman Qadir,BBL,13,23,0,1,1,2,176.92,23.0
 AJ Turner,WER Somerville,BBL,11,12,0,1,0,4,109.09,12.0
 AJ Turner,YS Chahal,ODI,11,15,0,0,1,3,136.36,15.0
@@ -8234,6 +8243,7 @@ AM Hardie,Akif Javed,PSL,14,17,0,3,0,7,121.43,17.0
 AM Hardie,BAD Manenti,BBL,10,21,0,3,0,1,210.0,21.0
 AM Hardie,BJ Dwarshuis,BBL,20,26,2,0,2,8,130.0,13.0
 AM Hardie,BJ Webster,BBL,11,8,0,0,0,3,72.73,8.0
+AM Hardie,C Stow,BBL,11,19,0,1,1,1,172.73,19.0
 AM Hardie,CJ Boyce,BBL,32,42,1,1,3,10,131.25,42.0
 AM Hardie,CJ Jordan,BBL,19,32,0,4,1,6,168.42,32.0
 AM Hardie,DN Wellalage,ODI,12,10,0,1,0,6,83.33,10.0
@@ -8284,7 +8294,7 @@ AM Hardie,Shaheen Shah Afridi,ODI,20,0,1,0,0,20,0.0,0.0
 AM Hardie,T Sangha,BBL,11,10,1,1,0,4,90.91,10.0
 AM Hardie,TD Andrews,BBL,16,20,1,3,0,5,125.0,20.0
 AM Hardie,TK Curran,BBL,12,9,0,1,0,7,75.0,9.0
-AM Hardie,TS Rogers,BBL,21,18,1,2,0,11,85.71,18.0
+AM Hardie,TS Rogers,BBL,24,19,1,2,0,13,79.17,19.0
 AM Hardie,W Sutherland,BBL,31,24,0,1,1,15,77.42,24.0
 AM Hardie,XC Bartlett,BBL,23,33,0,4,1,10,143.48,33.0
 AM Healey,A Canning,T20I,14,0,0,0,0,14,0.0,0.0
@@ -11893,6 +11903,7 @@ Adri van der Merwe,J Kowa,T20I,28,28,0,4,0,15,100.0,28.0
 Adri van der Merwe,M Ramafifi,T20I,19,21,1,3,0,8,110.53,21.0
 Adri van der Merwe,T Legaabile,T20I,25,29,0,3,0,9,116.0,29.0
 Adri van der Merwe,T Shadrack,T20I,11,7,0,0,0,4,63.64,7.0
+Afia Ashima,RA Mair,T20I,13,15,0,2,0,4,115.38,15.0
 Afif Hossain,A Zampa,T20I,11,3,1,0,0,9,27.27,3.0
 Afif Hossain,AC Agar,T20I,22,31,1,0,2,7,140.91,31.0
 Afif Hossain,AJ Hosein,T20I,22,24,0,2,1,12,109.09,24.0
@@ -12812,15 +12823,18 @@ Ali Masood,Vinay Ravi,T20I,10,13,0,2,0,5,130.0,13.0
 Ali Nadeem,A Wright,T20I,23,32,0,4,0,6,139.13,32.0
 Ali Nadeem,Aayan Afzal Khan,ODI,24,17,0,2,0,14,70.83,17.0
 Ali Nadeem,Ali Naseer,ODI,19,24,0,2,1,8,126.32,24.0
-Ali Nadeem,BM Scholtz,ODI,13,8,1,1,0,8,61.54,8.0
+Ali Nadeem,BM Scholtz,ODI,40,32,1,3,0,21,80.0,32.0
 Ali Nadeem,C Wright,T20I,14,19,0,3,0,5,135.71,19.0
 Ali Nadeem,D Johnson,T20I,13,27,0,1,2,1,207.69,27.0
 Ali Nadeem,Ehsan Adil,ODI,36,12,2,1,0,29,33.33,6.0
 Ali Nadeem,G Stewart,ODI,15,10,0,1,0,10,66.67,10.0
 Ali Nadeem,Harmeet Singh,ODI,14,10,0,1,0,8,71.43,10.0
 Ali Nadeem,J Buchanan,T20I,24,32,0,1,2,8,133.33,32.0
-Ali Nadeem,JJ Smit,ODI,43,25,1,3,0,32,58.14,25.0
+Ali Nadeem,JJ Smit,ODI,62,36,1,5,0,46,58.06,36.0
+Ali Nadeem,JT Brassell,ODI,24,32,0,7,0,14,133.33,32.0
 Ali Nadeem,Khuzaima Tanveer,ODI,15,9,1,2,0,12,60.0,9.0
+Ali Nadeem,M Heingo,ODI,28,13,0,0,0,17,46.43,13.0
+Ali Nadeem,MG Erasmus,ODI,12,9,1,1,0,7,75.0,9.0
 Ali Nadeem,Muhammad Rohid,ODI,18,7,0,1,0,14,38.89,7.0
 Ali Nadeem,R Trumpelmann,ODI,24,24,0,2,2,16,100.0,24.0
 Ali Nadeem,ROC Dunka,T20I,16,24,0,4,0,5,150.0,24.0
@@ -16334,6 +16348,8 @@ BA Stokes,ZGF Foulkes,Test,20,21,2,2,1,10,105.0,10.5
 BA Stokes,Zulfiqar Babar,Test,59,20,0,2,0,45,33.9,20.0
 BA Viraliliu,D Visser,T20I,12,17,0,2,0,3,141.67,17.0
 BAD Manenti,AJ Tye,BBL,12,15,0,1,0,3,125.0,15.0
+BAD Manenti,JA Richardson,BBL,14,15,0,0,1,5,107.14,15.0
+BAD Manenti,LR Morris,BBL,12,12,1,1,0,4,100.0,12.0
 BAD Manenti,MRJ Watt,T20I,16,25,0,4,0,5,156.25,25.0
 BAD Manenti,Surya Anand,T20I,11,11,1,1,1,8,100.0,11.0
 BAM Heath,AK Maguire,ODI,14,13,0,0,0,2,92.86,13.0
@@ -20438,12 +20454,15 @@ Basir Ahamad,AR Ramjani,ODI,10,3,0,0,0,7,30.0,3.0
 Basir Ahamad,Ajay Kumar,ODI,14,6,0,1,0,11,42.86,6.0
 Basir Ahamad,Akhil Kumar,ODI,12,10,0,1,0,6,83.33,10.0
 Basir Ahamad,Awais Ali Shah,ODI,10,1,1,0,0,9,10.0,1.0
+Basir Ahamad,B Ward,ODI,27,24,0,0,1,13,88.89,24.0
 Basir Ahamad,Basil Hameed,ODI,12,4,0,0,0,8,33.33,4.0
 Basir Ahamad,Bukhar Illikkal,T20I,12,7,0,0,0,5,58.33,7.0
+Basir Ahamad,H Carlyon,ODI,12,3,0,0,0,9,25.0,3.0
 Basir Ahamad,H Thaker,ODI,37,17,0,1,0,25,45.95,17.0
 Basir Ahamad,Haider Ali,ODI,14,7,1,1,0,10,50.0,7.0
 Basir Ahamad,Hassnain Shah,ODI,23,16,0,2,0,14,69.57,16.0
 Basir Ahamad,J Baguma,ODI,12,8,0,1,0,7,66.67,8.0
+Basir Ahamad,JAD Lawrenson,ODI,12,4,1,0,0,8,33.33,4.0
 Basir Ahamad,Jay Odedra,ODI,29,19,0,1,0,14,65.52,19.0
 Basir Ahamad,Junaid Siddique,ODI,15,7,0,1,0,11,46.67,7.0
 Basir Ahamad,K Sonavale,ODI,35,21,1,2,0,21,60.0,21.0
@@ -20816,6 +20835,8 @@ C Brennan,MWR Stokes,T20I,18,16,0,0,1,7,88.89,16.0
 C Brennan,Meet Bhavsar,ODI,10,5,1,0,0,6,50.0,5.0
 C Brennan,Mohamed Shafeeq,ODI,13,20,0,1,2,7,153.85,20.0
 C Brennan,Nimish Lathief,ODI,14,4,0,0,0,10,28.57,4.0
+C Brennan,RK Paudel,ODI,14,10,0,0,0,4,71.43,10.0
+C Brennan,S Lamichhane,ODI,11,5,1,0,0,6,45.45,5.0
 C Brennan,SA Ahmad,T20I,14,10,0,0,1,9,71.43,10.0
 C Brits,A Mohammed,ODI,17,12,0,2,0,12,70.59,12.0
 C Brits,A Mohammed,T20I,13,17,0,1,1,4,130.77,17.0
@@ -21036,6 +21057,7 @@ C Connolly,A Zampa,BBL,12,19,1,0,2,4,158.33,19.0
 C Connolly,AAP Atkinson,ODI,22,10,1,0,1,17,45.45,10.0
 C Connolly,AF Milne,BBL,15,20,0,2,1,8,133.33,20.0
 C Connolly,AR Patel,ODI,20,17,0,2,0,10,85.0,17.0
+C Connolly,B Doggett,BBL,12,18,1,1,2,7,150.0,18.0
 C Connolly,B Evans,ODI,32,27,1,4,0,19,84.38,27.0
 C Connolly,B Muzarabani,ODI,35,20,0,3,0,24,57.14,20.0
 C Connolly,BC Fortuin,ODI,32,26,1,3,0,17,81.25,26.0
@@ -21118,6 +21140,7 @@ C Esterhuizen,JT Brassell,ODI,38,26,0,3,0,24,68.42,26.0
 C Esterhuizen,JT Brassell,T20I,10,37,0,3,4,2,370.0,37.0
 C Esterhuizen,M Heingo,ODI,19,23,0,1,1,8,121.05,23.0
 C Esterhuizen,MG Erasmus,ODI,17,30,0,2,2,4,176.47,30.0
+C Esterhuizen,Nasum Ahmed,T20I,11,6,2,1,0,8,54.55,3.0
 C Esterhuizen,R Trumpelmann,ODI,37,27,2,2,1,25,72.97,13.5
 C Esterhuizen,W Smith,ODI,35,31,0,1,1,17,88.57,31.0
 C Forbes,P Aho,T20I,10,5,0,1,0,8,50.0,5.0
@@ -22050,6 +22073,7 @@ C Wright,D Heyliger,T20I,10,10,0,0,0,3,100.0,10.0
 C Wright,DL Brangman,T20I,17,7,1,0,0,11,41.18,7.0
 C Wright,H Thaker,T20I,11,4,0,0,0,7,36.36,4.0
 C Wright,Saad Bin Zafar,T20I,11,5,2,0,0,7,45.45,2.5
+C Wyngaard,DB Sharma,Test,11,2,0,0,0,10,18.18,2.0
 C Zhou,A Bidari,T20I,13,4,0,0,0,9,30.77,4.0
 C Zhou,CR Seneviratna,T20I,15,12,0,2,0,10,80.0,12.0
 C Zhou,Chan Ka Man,T20I,10,9,0,1,0,6,90.0,9.0
@@ -22392,6 +22416,7 @@ CA Lynn,BB Sran,IPL,15,38,0,4,3,5,253.33,38.0
 CA Lynn,BJ Dwarshuis,BBL,34,52,1,1,5,14,152.94,52.0
 CA Lynn,BL Couch,BBL,10,24,0,3,1,1,240.0,24.0
 CA Lynn,BW Hilfenhaus,BBL,12,45,0,0,7,2,375.0,45.0
+CA Lynn,C Connolly,BBL,17,13,1,2,0,10,76.47,13.0
 CA Lynn,CA Rose,BBL,31,33,0,3,1,14,106.45,33.0
 CA Lynn,CD Hinchliffe,BBL,15,19,0,0,1,3,126.67,19.0
 CA Lynn,CH Morris,IPL,12,15,0,2,1,8,125.0,15.0
@@ -22437,7 +22462,7 @@ CA Lynn,Imran Tahir,ODI,11,5,0,0,0,7,45.45,5.0
 CA Lynn,Izharulhaq Naveed,BBL,10,9,1,1,0,5,90.0,9.0
 CA Lynn,J Botha,BBL,19,21,2,0,2,8,110.53,10.5
 CA Lynn,JA Prestwidge,BBL,11,13,0,0,1,3,118.18,13.0
-CA Lynn,JA Richardson,BBL,63,97,1,11,5,27,153.97,97.0
+CA Lynn,JA Richardson,BBL,66,100,1,11,5,28,151.52,100.0
 CA Lynn,JC Archer,BBL,14,9,1,2,0,11,64.29,9.0
 CA Lynn,JC Archer,IPL,20,32,0,4,2,10,160.0,32.0
 CA Lynn,JD Cook,BBL,22,21,1,0,2,11,95.45,21.0
@@ -22464,7 +22489,7 @@ CA Lynn,KK Ahmed,T20I,17,34,1,2,3,6,200.0,34.0
 CA Lynn,KK Cooper,CPL,21,42,1,4,3,6,200.0,42.0
 CA Lynn,KW Richardson,BBL,40,64,2,5,3,14,160.0,32.0
 CA Lynn,L Pope,BBL,13,24,0,0,3,4,184.62,24.0
-CA Lynn,LR Morris,BBL,14,17,1,1,1,5,121.43,17.0
+CA Lynn,LR Morris,BBL,16,17,2,1,1,7,106.25,8.5
 CA Lynn,M Ashwin,IPL,10,11,0,1,0,3,110.0,11.0
 CA Lynn,M de Lange,CPL,11,14,1,3,0,6,127.27,14.0
 CA Lynn,MA Beer,BBL,53,51,1,6,0,22,96.23,51.0
@@ -26871,13 +26896,17 @@ D Brevis,M Prasidh Krishna,ODI,12,15,0,0,1,3,125.0,15.0
 D Brevis,MJ Henry,T20I,16,19,2,0,2,10,118.75,9.5
 D Brevis,MJ Santner,T20I,19,29,0,0,2,5,152.63,29.0
 D Brevis,Mohammad Nawaz,T20I,12,22,1,0,3,6,183.33,22.0
+D Brevis,Mustafizur Rahman,T20I,12,14,0,2,0,4,116.67,14.0
+D Brevis,Nasum Ahmed,T20I,15,24,0,1,2,5,160.0,24.0
 D Brevis,Nauman Ali,Test,29,36,1,4,2,16,124.14,36.0
 D Brevis,PHKD Mendis,IPL,10,22,0,0,3,3,220.0,22.0
 D Brevis,PJ Cummins,IPL,11,22,0,1,2,2,200.0,22.0
+D Brevis,R Mondol,T20I,15,38,0,3,3,3,253.33,38.0
 D Brevis,R Sai Kishore,IPL,14,13,0,0,1,6,92.86,13.0
 D Brevis,R Trumpelmann,ODI,11,18,2,0,2,4,163.64,9.0
 D Brevis,R Trumpelmann,T20I,10,10,1,1,0,4,100.0,10.0
 D Brevis,Rashid Khan,IPL,15,19,1,0,2,6,126.67,19.0
+D Brevis,Rishad Hossain,T20I,20,28,0,1,2,6,140.0,28.0
 D Brevis,S Dube,T20I,16,32,1,2,3,6,200.0,32.0
 D Brevis,SA Abbott,T20I,17,26,0,1,1,2,152.94,26.0
 D Brevis,SP Narine,IPL,21,34,0,2,2,5,161.9,34.0
@@ -27121,10 +27150,13 @@ D Ferreira,Abrar Ahmed,ODI,10,5,2,1,0,8,50.0,2.5
 D Ferreira,CV Varun,T20I,10,5,3,1,0,8,50.0,1.67
 D Ferreira,Mohammad Nawaz,ODI,12,5,0,0,0,7,41.67,5.0
 D Ferreira,Mohammad Nawaz,T20I,20,30,1,2,2,7,150.0,30.0
+D Ferreira,Mustafizur Rahman,T20I,14,36,0,2,4,5,257.14,36.0
 D Ferreira,Nithish Kumar Reddy,IPL,10,14,0,2,0,3,140.0,14.0
 D Ferreira,PP Hinge,IPL,13,19,0,1,2,8,146.15,19.0
+D Ferreira,Rishad Hossain,T20I,10,11,0,1,0,2,110.0,11.0
 D Ferreira,Sakib Hussain,IPL,14,29,1,3,2,5,207.14,29.0
 D Ferreira,Shivang Kumar,IPL,12,24,0,3,1,3,200.0,24.0
+D Ferreira,Taskin Ahmed,T20I,14,36,0,2,4,5,257.14,36.0
 D Foerster,C Aweko,T20I,13,11,0,2,0,8,84.62,11.0
 D Forrester,Mohammad Wasim,PSL,10,19,0,2,1,3,190.0,19.0
 D Forrester,PM Siddle,PSL,11,24,1,2,2,4,218.18,24.0
@@ -29566,6 +29598,7 @@ DB Sharma,Meghna Singh,WPL,20,28,1,1,2,7,140.0,28.0
 DB Sharma,N Gwanzura,ODI,15,22,0,3,0,3,146.67,22.0
 DB Sharma,N Mlaba,ODI,31,23,1,1,0,11,74.19,23.0
 DB Sharma,N Mlaba,T20I,28,30,1,3,0,9,107.14,30.0
+DB Sharma,N Mlaba,Test,14,3,1,0,0,11,21.43,3.0
 DB Sharma,N Shangase,ODI,22,29,0,4,0,6,131.82,29.0
 DB Sharma,N de Klerk,ODI,43,51,2,5,2,19,118.6,25.5
 DB Sharma,N de Klerk,T20I,34,33,3,4,0,14,97.06,11.0
@@ -34560,6 +34593,7 @@ Diana Baig,S Ismail,ODI,24,17,2,1,0,12,70.83,8.5
 Diana Baig,S Rana,ODI,16,8,0,0,0,8,50.0,8.0
 Diana Baig,SW Bates,ODI,10,2,1,0,0,8,20.0,2.0
 Dilara Akter,AC Jayangani,T20I,13,10,1,1,0,7,76.92,10.0
+Dilara Akter,BG Illing,T20I,13,14,0,3,0,8,107.69,14.0
 Dilara Akter,BMSM Kumari,T20I,20,22,0,4,0,11,110.0,22.0
 Dilara Akter,CS Fraser,T20I,13,20,1,3,0,5,153.85,20.0
 Dilara Akter,DAL Paramitha,T20I,11,10,0,2,0,7,90.91,10.0
@@ -40787,6 +40821,7 @@ GE Plimmer,Nashra Sandhu,T20I,14,12,1,0,1,7,85.71,12.0
 GE Plimmer,Nida Dar,T20I,13,12,1,1,0,4,92.31,12.0
 GE Plimmer,Priya Mishra,ODI,23,21,1,3,0,12,91.3,21.0
 GE Plimmer,RP Yadav,ODI,15,18,0,1,1,6,120.0,18.0
+GE Plimmer,Rabeya Khan,T20I,11,22,0,1,2,3,200.0,22.0
 GE Plimmer,Renuka Singh,ODI,41,29,1,6,0,31,70.73,29.0
 GE Plimmer,S Ecclestone,ODI,11,4,0,0,0,8,36.36,4.0
 GE Plimmer,S Molineux,T20I,30,28,0,2,0,11,93.33,28.0
@@ -40794,6 +40829,7 @@ GE Plimmer,S Nisansala,ODI,15,10,0,0,0,6,66.67,10.0
 GE Plimmer,S Nisansala,T20I,10,12,0,1,0,1,120.0,12.0
 GE Plimmer,SIP Fernando,T20I,25,27,2,3,0,12,108.0,13.5
 GE Plimmer,SZ Thakor,ODI,33,24,0,5,0,24,72.73,24.0
+GE Plimmer,Sanjida Akter Meghla,T20I,14,15,0,1,0,3,107.14,15.0
 GE Plimmer,TJ Vlaeminck,T20I,11,10,1,1,0,5,90.91,10.0
 GE Plimmer,TS Sekhukhune,ODI,11,13,0,2,0,5,118.18,13.0
 GE Plimmer,WGAKK Kulasuriya,ODI,36,30,0,3,1,24,83.33,30.0
@@ -42514,6 +42550,7 @@ Gulsan Jha,Ansh Patel,ODI,10,8,0,1,0,6,80.0,8.0
 Gulsan Jha,Aqib Ilyas,ODI,13,32,0,2,3,3,246.15,32.0
 Gulsan Jha,Aqib Ilyas,T20I,12,24,1,0,3,3,200.0,24.0
 Gulsan Jha,B Siddharth,ODI,15,17,0,3,0,7,113.33,17.0
+Gulsan Jha,B Ward,ODI,10,15,0,2,0,4,150.0,15.0
 Gulsan Jha,BFW de Leede,ODI,13,13,1,0,1,6,100.0,13.0
 Gulsan Jha,BJ Currie,ODI,13,22,0,0,2,5,169.23,22.0
 Gulsan Jha,BJ McCarthy,ODI,20,37,0,3,2,7,185.0,37.0
@@ -42523,6 +42560,7 @@ Gulsan Jha,Basil Hameed,ODI,44,38,0,1,4,30,86.36,38.0
 Gulsan Jha,D Heyliger,ODI,10,6,1,1,0,7,60.0,6.0
 Gulsan Jha,Fayyaz Butt,T20I,15,25,1,3,1,5,166.67,25.0
 Gulsan Jha,G Stewart,ODI,16,12,1,2,0,10,75.0,12.0
+Gulsan Jha,H Carlyon,ODI,11,1,0,0,0,10,9.09,1.0
 Gulsan Jha,H Thaker,ODI,18,13,1,0,1,10,72.22,13.0
 Gulsan Jha,Haider Ali,ODI,16,24,0,3,1,8,150.0,24.0
 Gulsan Jha,Harmeet Singh,ODI,12,10,1,0,0,5,83.33,10.0
@@ -42603,6 +42641,7 @@ H Bosnic,N Nojic,T20I,10,1,0,0,0,9,10.0,1.0
 H Carlyon,A Martel,T20I,10,13,1,2,0,4,130.0,13.0
 H Carlyon,Aayan Afzal Khan,ODI,32,21,1,2,0,19,65.62,21.0
 H Carlyon,B Shikongo,ODI,14,12,1,3,0,11,85.71,12.0
+H Carlyon,Basir Ahamad,ODI,20,5,1,0,0,15,25.0,5.0
 H Carlyon,CM Carroll,T20I,11,28,0,2,2,2,254.55,28.0
 H Carlyon,D Klein,T20I,22,21,0,3,0,13,95.45,21.0
 H Carlyon,G Stewart,T20I,11,12,0,1,0,3,109.09,12.0
@@ -42612,6 +42651,7 @@ H Carlyon,Harry Johnson,T20I,10,13,1,2,0,4,130.0,13.0
 H Carlyon,JR Newton,T20I,13,19,1,1,2,7,146.15,19.0
 H Carlyon,JW Dernbach,T20I,13,14,0,2,0,7,107.69,14.0
 H Carlyon,Junaid Siddique,ODI,17,17,0,1,2,13,100.0,17.0
+H Carlyon,K Bhurtel,ODI,10,14,0,1,1,4,140.0,14.0
 H Carlyon,KV Morea,ODI,10,14,0,2,0,4,140.0,14.0
 H Carlyon,LT Bichard,T20I,16,15,1,2,0,7,93.75,15.0
 H Carlyon,Luka Woods,T20I,11,13,0,0,1,5,118.18,13.0
@@ -42937,7 +42977,7 @@ H Kaur,A Brindle,ODI,19,18,0,1,0,5,94.74,18.0
 H Kaur,A Brindle,T20I,19,16,1,0,0,5,84.21,16.0
 H Kaur,A Capsey,WPL,15,25,1,5,0,5,166.67,25.0
 H Kaur,A Dercksen,ODI,15,17,2,3,0,7,113.33,8.5
-H Kaur,A Dercksen,Test,22,12,0,1,0,13,54.55,12.0
+H Kaur,A Dercksen,Test,33,25,0,3,0,18,75.76,25.0
 H Kaur,A Gardner,ODI,109,95,3,5,4,51,87.16,31.67
 H Kaur,A Gardner,T20I,66,100,3,12,4,22,151.52,33.33
 H Kaur,A Gardner,WPL,50,91,1,10,4,10,182.0,91.0
@@ -42957,6 +42997,7 @@ H Kaur,A Sutherland,T20I,53,44,3,4,0,23,83.02,14.67
 H Kaur,A Sutherland,Test,26,25,1,5,0,18,96.15,25.0
 H Kaur,A Sutherland,WPL,50,99,2,12,5,16,198.0,49.5
 H Kaur,AA Alleyne,ODI,25,25,2,3,0,11,100.0,12.5
+H Kaur,AC Candler,Test,16,12,0,2,0,10,75.0,12.0
 H Kaur,AC Jayangani,ODI,41,28,1,3,0,22,68.29,28.0
 H Kaur,AC Jayangani,T20I,63,78,1,8,1,17,123.81,78.0
 H Kaur,AC Kerr,ODI,90,77,1,5,0,35,85.56,77.0
@@ -42970,6 +43011,7 @@ H Kaur,B Biza,ODI,15,16,0,1,0,5,106.67,16.0
 H Kaur,B Biza,T20I,11,29,0,1,3,2,263.64,29.0
 H Kaur,BMSM Kumari,T20I,36,46,0,6,1,16,127.78,46.0
 H Kaur,Bismah Maroof,T20I,16,14,0,1,0,6,87.5,14.0
+H Kaur,C Wyngaard,Test,33,16,1,2,0,24,48.48,16.0
 H Kaur,CE Dean,ODI,80,62,2,4,1,40,77.5,31.0
 H Kaur,CE Dean,T20I,26,30,2,3,1,10,115.38,15.0
 H Kaur,CE Dean,Test,55,27,0,2,0,37,49.09,27.0
@@ -43063,6 +43105,7 @@ H Kaur,LMM Tahuhu,ODI,53,35,0,2,1,31,66.04,35.0
 H Kaur,LN McCarthy,ODI,10,13,0,2,0,3,130.0,13.0
 H Kaur,M Daniels,ODI,22,8,0,1,0,18,36.36,8.0
 H Kaur,M Kapp,ODI,75,64,3,8,0,38,85.33,21.33
+H Kaur,M Kapp,Test,34,14,0,2,0,27,41.18,14.0
 H Kaur,M Kapp,WPL,36,34,1,3,1,16,94.44,34.0
 H Kaur,M Klaas,ODI,63,65,0,9,1,31,103.17,65.0
 H Kaur,M Klaas,Test,18,13,0,1,0,11,72.22,13.0
@@ -43082,7 +43125,7 @@ H Kaur,N Boochatham,T20I,10,17,0,4,0,5,170.0,17.0
 H Kaur,N Gwanzura,ODI,20,18,0,2,0,8,90.0,18.0
 H Kaur,N Mlaba,ODI,71,78,1,9,1,31,109.86,78.0
 H Kaur,N Mlaba,T20I,71,97,2,11,2,22,136.62,48.5
-H Kaur,N Mlaba,Test,18,12,0,0,0,10,66.67,12.0
+H Kaur,N Mlaba,Test,104,56,0,4,1,74,53.85,56.0
 H Kaur,N Shangase,ODI,47,34,0,2,0,23,72.34,34.0
 H Kaur,N Shree Charani,WPL,27,46,1,7,0,4,170.37,46.0
 H Kaur,N de Klerk,ODI,60,63,0,6,1,26,105.0,63.0
@@ -43101,6 +43144,7 @@ H Kaur,Nashra Sandhu,T20I,40,39,1,3,1,20,97.5,39.0
 H Kaur,Nida Dar,T20I,31,13,2,0,0,20,41.94,6.5
 H Kaur,O Chare,ODI,21,22,0,2,0,7,104.76,22.0
 H Kaur,O Kamchomphu,T20I,12,11,0,1,0,5,91.67,11.0
+H Kaur,O Siyo,Test,32,17,0,2,0,22,53.12,17.0
 H Kaur,OU Ranasinghe,ODI,25,19,0,1,1,14,76.0,19.0
 H Kaur,OU Ranasinghe,T20I,32,45,2,2,3,12,140.62,22.5
 H Kaur,PG Chopra,WPL,15,20,0,2,0,4,133.33,20.0
@@ -43127,7 +43171,7 @@ H Kaur,S Ismail,ODI,62,40,1,5,0,37,64.52,40.0
 H Kaur,S Ismail,T20I,10,5,1,0,0,5,50.0,5.0
 H Kaur,S Luus,ODI,39,32,1,2,0,13,82.05,32.0
 H Kaur,S Luus,T20I,10,13,1,0,1,2,130.0,13.0
-H Kaur,S Luus,Test,11,9,0,1,0,6,81.82,9.0
+H Kaur,S Luus,Test,39,27,0,3,0,23,69.23,27.0
 H Kaur,S Molineux,ODI,38,25,0,2,0,21,65.79,25.0
 H Kaur,S Molineux,T20I,50,81,2,5,5,14,162.0,40.5
 H Kaur,S Nitschke,T20I,14,12,0,1,0,6,85.71,12.0
@@ -43859,7 +43903,7 @@ H Thaker,Ansal Nazar,ODI,25,9,0,0,0,17,36.0,9.0
 H Thaker,Aqib Ilyas,T20I,13,12,2,0,1,6,92.31,6.0
 H Thaker,BJ Currie,ODI,27,16,0,0,1,18,59.26,16.0
 H Thaker,BJ McMullen,ODI,12,7,1,1,0,8,58.33,7.0
-H Thaker,BM Scholtz,ODI,36,12,1,0,0,25,33.33,12.0
+H Thaker,BM Scholtz,ODI,52,19,1,0,0,35,36.54,19.0
 H Thaker,BTJ Wheal,ODI,28,24,0,3,0,15,85.71,24.0
 H Thaker,Basil Hameed,ODI,35,26,0,1,1,20,74.29,26.0
 H Thaker,D Sabir,T20I,16,22,0,2,0,4,137.5,22.0
@@ -43884,6 +43928,7 @@ H Thaker,Kaleemullah,ODI,10,2,0,0,0,8,20.0,2.0
 H Thaker,Kushal Malla,ODI,29,10,2,0,0,19,34.48,5.0
 H Thaker,LN Rajbanshi,ODI,54,17,2,0,0,37,31.48,8.5
 H Thaker,LV van Beek,ODI,19,14,0,1,0,11,73.68,14.0
+H Thaker,M Heingo,ODI,10,5,0,0,0,5,50.0,5.0
 H Thaker,M Levitt,ODI,19,10,1,1,0,14,52.63,10.0
 H Thaker,MA Leask,ODI,23,7,0,0,0,16,30.43,7.0
 H Thaker,MG Erasmus,ODI,20,15,0,1,0,10,75.0,15.0
@@ -48730,8 +48775,10 @@ I Niyomugabo,VD Adewoye,T20I,25,24,0,2,0,9,96.0,24.0
 I Ntirenganya,DM Nakrani,T20I,11,15,0,2,0,3,136.36,15.0
 I Pandey,A Dutt,ODI,15,8,0,1,0,10,53.33,8.0
 I Pandey,BJ McMullen,ODI,11,4,0,0,0,9,36.36,4.0
+I Pandey,H Carlyon,ODI,17,12,0,2,0,12,70.59,12.0
 I Pandey,Harmeet Singh,ODI,15,16,0,2,0,5,106.67,16.0
 I Pandey,Hassnain Shah,ODI,25,18,0,2,0,15,72.0,18.0
+I Pandey,J Sumerauer,ODI,13,5,0,1,0,11,38.46,5.0
 I Pandey,JJ Smit,ODI,16,5,1,0,0,13,31.25,5.0
 I Pandey,JT Brassell,ODI,17,8,1,1,0,13,47.06,8.0
 I Pandey,Jay Odedra,ODI,44,28,1,2,0,25,63.64,28.0
@@ -49176,6 +49223,7 @@ IG Sharp,KL Gordon,T20I,13,19,0,3,0,4,146.15,19.0
 IG Sharp,LA McBride,T20I,10,13,0,2,0,3,130.0,13.0
 IG Sharp,N Mlaba,T20I,10,7,0,0,0,4,70.0,7.0
 IG Sharp,N de Klerk,ODI,12,16,0,0,1,3,133.33,16.0
+IG Sharp,Nahida Akter,T20I,15,13,0,1,0,5,86.67,13.0
 IH Romaine,H Osinde,ODI,26,18,0,3,0,17,69.23,18.0
 IH Romaine,HA Varaiya,ODI,31,9,0,0,0,22,29.03,9.0
 IH Romaine,JK Kamande,ODI,21,17,0,2,0,10,80.95,17.0
@@ -52186,12 +52234,13 @@ J Fraser-McGurk,AS Joseph,ODI,18,28,2,5,1,10,155.56,14.0
 J Fraser-McGurk,BAD Manenti,BBL,11,11,0,0,0,2,100.0,11.0
 J Fraser-McGurk,BJ Dwarshuis,BBL,15,25,1,3,0,3,166.67,25.0
 J Fraser-McGurk,BJ McMullen,T20I,18,11,1,2,0,14,61.11,11.0
-J Fraser-McGurk,C Connolly,BBL,11,5,0,0,0,6,45.45,5.0
+J Fraser-McGurk,C Connolly,BBL,12,6,0,0,0,6,50.0,6.0
 J Fraser-McGurk,DA Payne,BBL,13,30,0,2,2,3,230.77,30.0
 J Fraser-McGurk,Fazalhaq Farooqi,BBL,12,8,0,2,0,10,66.67,8.0
 J Fraser-McGurk,Haris Rauf,BBL,11,10,1,1,0,4,90.91,10.0
 J Fraser-McGurk,Imad Wasim,BBL,11,10,0,1,0,5,90.91,10.0
 J Fraser-McGurk,J Edwards,BBL,10,22,0,1,2,3,220.0,22.0
+J Fraser-McGurk,JA Richardson,BBL,11,20,1,0,3,6,181.82,20.0
 J Fraser-McGurk,JJ Bazley,BBL,17,19,1,1,0,4,111.76,19.0
 J Fraser-McGurk,JM Bird,BBL,11,24,1,4,1,5,218.18,24.0
 J Fraser-McGurk,JS Paris,BBL,17,17,0,3,0,10,100.0,17.0
@@ -52366,6 +52415,7 @@ J Hermann,Khaled Ahmed,T20I,10,21,0,3,1,3,210.0,21.0
 J Hermann,M Heingo,ODI,25,28,0,3,1,12,112.0,28.0
 J Hermann,MG Erasmus,ODI,28,32,0,4,0,11,114.29,32.0
 J Hermann,NT Nyamhuri,T20I,11,21,1,2,1,2,190.91,21.0
+J Hermann,R Mondol,T20I,12,12,0,1,0,6,100.0,12.0
 J Hermann,R Trumpelmann,ODI,54,58,1,8,2,35,107.41,58.0
 J Hermann,Rishad Hossain,T20I,11,27,0,1,3,3,245.45,27.0
 J Hermann,Sikandar Raza,T20I,15,18,0,2,0,4,120.0,18.0
@@ -52809,6 +52859,7 @@ J Sumerauer,AR Ramjani,ODI,12,20,0,0,2,5,166.67,20.0
 J Sumerauer,Ansal Nazar,ODI,10,15,0,1,1,5,150.0,15.0
 J Sumerauer,J Miyaji,ODI,15,19,0,2,1,9,126.67,19.0
 J Sumerauer,KP Meiyappan,ODI,10,11,0,1,0,3,110.0,11.0
+J Sumerauer,LN Rajbanshi,ODI,10,1,1,0,0,9,10.0,1.0
 J Sumerauer,LT Bichard,T20I,15,26,0,2,0,2,173.33,26.0
 J Sumerauer,MWR Stokes,T20I,19,22,2,1,1,9,115.79,11.0
 J Taanyanda,Abdullahi Ismail,T20I,10,3,1,0,0,8,30.0,3.0
@@ -53389,16 +53440,22 @@ JA Warrican,Taijul Islam,Test,38,23,1,2,1,29,60.53,23.0
 JAD Lawrenson,A Vala,ODI,14,13,0,1,0,4,92.86,13.0
 JAD Lawrenson,AR Ramjani,ODI,14,5,0,0,0,9,35.71,5.0
 JAD Lawrenson,Aayan Afzal Khan,ODI,14,7,0,0,0,8,50.0,7.0
+JAD Lawrenson,Abhishesh Gautam,ODI,20,6,0,0,0,14,30.0,6.0
+JAD Lawrenson,Basir Ahamad,ODI,19,10,0,0,0,10,52.63,10.0
 JAD Lawrenson,CA Soper,ODI,21,25,0,3,1,10,119.05,25.0
 JAD Lawrenson,DM Nakrani,ODI,17,5,0,0,0,12,29.41,5.0
 JAD Lawrenson,HN Ya France,ODI,11,3,0,0,0,8,27.27,3.0
 JAD Lawrenson,J Baguma,ODI,13,10,0,1,0,7,76.92,10.0
+JAD Lawrenson,K Bhurtel,ODI,14,5,0,0,0,9,35.71,5.0
 JAD Lawrenson,KV Morea,ODI,21,24,0,4,0,9,114.29,24.0
 JAD Lawrenson,Khuzaima Tanveer,ODI,14,10,0,1,0,10,71.43,10.0
+JAD Lawrenson,LN Rajbanshi,ODI,18,8,0,0,0,11,44.44,8.0
 JAD Lawrenson,M Musinguzi,ODI,12,8,1,1,0,7,66.67,8.0
 JAD Lawrenson,Meet Bhavsar,ODI,20,7,1,0,0,14,35.0,7.0
 JAD Lawrenson,N Vanua,ODI,20,13,0,0,0,7,65.0,13.0
 JAD Lawrenson,R Hekure,ODI,17,27,0,2,1,2,158.82,27.0
+JAD Lawrenson,RK Paudel,ODI,17,11,0,0,0,7,64.71,11.0
+JAD Lawrenson,S Lamichhane,ODI,29,12,0,0,0,18,41.38,12.0
 JAD Lawrenson,SI Kamea,ODI,11,11,1,1,0,4,100.0,11.0
 JAD Lawrenson,SN Netravalkar,ODI,12,7,0,1,0,9,58.33,7.0
 JAH Marshall,HH Streak,Test,29,9,1,2,0,25,31.03,9.0
@@ -55774,7 +55831,7 @@ JI Rodrigues,Marufa Akter,ODI,22,19,0,2,0,10,86.36,19.0
 JI Rodrigues,Marufa Akter,T20I,21,16,0,3,0,14,76.19,16.0
 JI Rodrigues,N Mlaba,ODI,45,61,0,8,0,12,135.56,61.0
 JI Rodrigues,N Mlaba,T20I,50,63,3,6,2,17,126.0,21.0
-JI Rodrigues,N Mlaba,Test,39,23,0,5,0,31,58.97,23.0
+JI Rodrigues,N Mlaba,Test,40,24,0,5,0,31,60.0,24.0
 JI Rodrigues,N Shangase,ODI,27,34,2,3,1,9,125.93,17.0
 JI Rodrigues,N de Klerk,ODI,32,28,0,3,0,15,87.5,28.0
 JI Rodrigues,N de Klerk,T20I,32,33,2,3,0,9,103.12,16.5
@@ -56250,7 +56307,7 @@ JJ Smit,K Gore,ODI,11,2,0,0,0,9,18.18,2.0
 JJ Smit,K Phillip,ODI,11,10,0,0,0,4,90.91,10.0
 JJ Smit,K Waiswa,T20I,24,41,0,2,3,5,170.83,41.0
 JJ Smit,KP Meiyappan,ODI,18,10,1,1,0,11,55.56,10.0
-JJ Smit,Kaleem Sana,ODI,10,5,1,0,0,5,50.0,5.0
+JJ Smit,Kaleem Sana,ODI,16,14,1,1,0,6,87.5,14.0
 JJ Smit,Kaleemullah,ODI,19,22,0,3,0,6,115.79,22.0
 JJ Smit,Kashif Daud,ODI,14,17,0,1,1,5,121.43,17.0
 JJ Smit,Khawar Ali,ODI,52,45,0,1,2,23,86.54,45.0
@@ -56284,11 +56341,14 @@ JJ Smit,SM Sharif,T20I,13,30,0,1,3,3,230.77,30.0
 JJ Smit,SN Netravalkar,ODI,27,26,1,3,1,15,96.3,26.0
 JJ Smit,Saad Bin Zafar,ODI,17,6,1,0,0,11,35.29,6.0
 JJ Smit,Shakeel Ahmed,ODI,12,4,2,0,0,8,33.33,2.0
+JJ Smit,Sheel Patel,ODI,23,15,0,0,1,13,65.22,15.0
 JJ Smit,Sikandar Raza,T20I,11,23,0,0,3,3,209.09,23.0
 JJ Smit,Sompal Kami,ODI,16,6,0,0,0,11,37.5,6.0
+JJ Smit,Sukhjinder Singh,ODI,25,6,0,0,0,20,24.0,6.0
 JJ Smit,TK Patel,ODI,20,4,1,0,0,17,20.0,4.0
 JJ Smit,Vraj Patel,T20I,11,13,0,1,0,3,118.18,13.0
 JJ Smit,Yasir Mohammad,ODI,15,20,0,2,1,6,133.33,20.0
+JJ Smit,Zahid Shirzad,ODI,14,26,0,1,2,5,185.71,26.0
 JJ Smit,Zahoor Khan,ODI,11,7,0,0,0,7,63.64,7.0
 JJ Smit,Zeeshan Maqsood,ODI,75,39,0,0,2,49,52.0,39.0
 JJ Tucker,DJ Reekers,ODI,12,13,0,2,0,6,108.33,13.0
@@ -57739,7 +57799,7 @@ JN Frylinck,G Stewart,ODI,14,23,0,2,1,4,164.29,23.0
 JN Frylinck,GH Dockrell,ODI,26,20,0,2,0,12,76.92,20.0
 JN Frylinck,GT Main,ODI,13,14,0,1,0,5,107.69,14.0
 JN Frylinck,Gulsan Jha,ODI,19,16,0,2,0,12,84.21,16.0
-JN Frylinck,H Thaker,ODI,28,19,1,1,0,15,67.86,19.0
+JN Frylinck,H Thaker,ODI,33,24,1,2,0,18,72.73,24.0
 JN Frylinck,HJ Manenti,ODI,12,19,0,1,2,6,158.33,19.0
 JN Frylinck,Hamza Tahir,ODI,13,12,0,1,0,5,92.31,12.0
 JN Frylinck,Harmeet Singh,ODI,24,31,0,5,0,8,129.17,31.0
@@ -57763,7 +57823,7 @@ JN Frylinck,Junaid Siddique (2),ODI,11,11,1,1,0,4,100.0,11.0
 JN Frylinck,K Klein,ODI,20,8,1,1,0,15,40.0,8.0
 JN Frylinck,KP Meiyappan,ODI,11,3,0,0,0,8,27.27,3.0
 JN Frylinck,KT Maphaka,ODI,14,4,2,0,0,10,28.57,2.0
-JN Frylinck,Kaleem Sana,ODI,28,38,0,5,2,15,135.71,38.0
+JN Frylinck,Kaleem Sana,ODI,38,41,0,5,2,23,107.89,41.0
 JN Frylinck,Kaleemullah,ODI,31,36,0,3,2,17,116.13,36.0
 JN Frylinck,Karan KC,ODI,32,21,1,1,0,20,65.62,21.0
 JN Frylinck,Khuzaima Tanveer,ODI,11,3,0,0,0,8,27.27,3.0
@@ -57808,7 +57868,7 @@ JN Frylinck,Saad Bin Zafar,ODI,59,40,0,2,0,32,67.8,40.0
 JN Frylinck,Shahid Ahmadzai,ODI,24,19,0,2,0,13,79.17,19.0
 JN Frylinck,Shakeel Ahmed,ODI,30,21,1,2,0,18,70.0,21.0
 JN Frylinck,Shariz Ahmad,ODI,15,7,1,0,0,8,46.67,7.0
-JN Frylinck,Shivam Sharma,ODI,40,28,0,1,1,23,70.0,28.0
+JN Frylinck,Shivam Sharma,ODI,60,36,1,2,1,38,60.0,36.0
 JN Frylinck,Sikandar Raza,T20I,64,55,2,2,1,27,85.94,27.5
 JN Frylinck,Sompal Kami,ODI,35,36,1,3,0,12,102.86,36.0
 JN Frylinck,Sufyan Mehmood,ODI,18,6,0,1,0,15,33.33,6.0
@@ -57859,6 +57919,8 @@ JN Hamilton,I Sharma,Test,16,3,1,0,0,14,18.75,3.0
 JN Hamilton,JJ Bumrah,Test,13,0,0,0,0,13,0.0,0.0
 JN Hamilton,RA Jadeja,Test,24,2,1,0,0,23,8.33,2.0
 JN Hamilton,RL Chase,CPL,10,4,0,0,0,6,40.0,4.0
+JN Kalita,C Wyngaard,Test,10,1,0,0,0,9,10.0,1.0
+JN Kalita,O Siyo,Test,13,5,0,1,0,11,38.46,5.0
 JN Loftie-Eaton,A Bohara,T20I,10,23,1,2,2,4,230.0,23.0
 JN Loftie-Eaton,A Dutt,ODI,51,28,4,5,0,38,54.9,7.0
 JN Loftie-Eaton,A Dutt,T20I,11,6,0,0,0,5,54.55,6.0
@@ -59524,6 +59586,7 @@ JW Jenner,Harry Johnson,T20I,11,26,0,3,1,1,236.36,26.0
 JW Jenner,Junaid Siddique,ODI,12,7,0,0,0,6,58.33,7.0
 JW Jenner,K Birkenstock,ODI,12,12,1,1,0,4,100.0,12.0
 JW Jenner,KP Meiyappan,ODI,10,10,1,0,1,5,100.0,10.0
+JW Jenner,LN Rajbanshi,ODI,15,14,0,2,1,12,93.33,14.0
 JW Jenner,LT Bichard,T20I,21,31,1,3,1,5,147.62,31.0
 JW Jenner,Lucky Ali,T20I,11,15,0,2,0,3,136.36,15.0
 JW Jenner,M Dale-Bradley,T20I,32,33,2,1,1,11,103.12,16.5
@@ -59531,6 +59594,7 @@ JW Jenner,MG Erasmus,ODI,17,11,0,1,0,9,64.71,11.0
 JW Jenner,MWR Stokes,T20I,13,17,2,0,1,4,130.77,8.5
 JW Jenner,Muslim Yar,T20I,20,20,0,3,0,9,100.0,20.0
 JW Jenner,Rakibul Hasan,T20I,11,13,1,1,0,2,118.18,13.0
+JW Jenner,S Lamichhane,ODI,11,4,0,0,0,8,36.36,4.0
 JW Jenner,SA Ahmad,T20I,23,29,1,1,1,8,126.09,29.0
 JW Jenner,SN Netravalkar,ODI,10,5,0,1,0,8,50.0,5.0
 JW Jenner,SVE Bharathi,T20I,12,21,0,1,2,5,175.0,21.0
@@ -60918,12 +60982,16 @@ K McGill,L Paul,T20I,12,7,1,0,0,5,58.33,7.0
 K Mendon,Murid Ekrami,T20I,10,2,0,0,0,8,20.0,2.0
 K Meso,AK Maguire,ODI,10,6,1,0,0,4,60.0,6.0
 K Meso,B Biza,T20I,10,8,0,1,0,5,80.0,8.0
+K Meso,DB Sharma,Test,21,7,0,1,0,17,33.33,7.0
 K Meso,I Ranaweera,ODI,11,4,1,1,0,10,36.36,4.0
+K Meso,JN Kalita,Test,14,6,0,0,0,8,42.86,6.0
 K Meso,K Ramharack,T20I,10,8,0,0,0,4,80.0,8.0
 K Meso,L Tshuma,T20I,13,13,0,0,1,7,100.0,13.0
 K Meso,M Mavunga,T20I,15,13,0,2,0,9,86.67,13.0
 K Meso,N Gwanzura,T20I,19,13,1,1,0,9,68.42,13.0
 K Meso,Rameen Shamim,ODI,17,11,0,1,0,10,64.71,11.0
+K Meso,S Rana,Test,46,22,0,4,0,38,47.83,22.0
+K Meso,SG Satghare,Test,18,9,1,2,0,15,50.0,9.0
 K Mirpuri,Ilyas Ataullah,T20I,10,21,0,4,0,2,210.0,21.0
 K Mirpuri,Imran Ameer,T20I,14,11,0,2,0,9,78.57,11.0
 K Mirpuri,P Pushparajan,T20I,20,14,0,1,0,9,70.0,14.0
@@ -69213,6 +69281,7 @@ L Steenkamp,J Neill,ODI,35,32,0,5,1,26,91.43,32.0
 L Steenkamp,J Ramanandi,ODI,11,7,0,0,0,5,63.64,7.0
 L Steenkamp,JJ Davidson,ODI,29,29,1,3,1,17,100.0,29.0
 L Steenkamp,Jasdeep Singh,ODI,24,24,1,1,2,13,100.0,24.0
+L Steenkamp,Kaleem Sana,ODI,13,12,0,2,0,8,92.31,12.0
 L Steenkamp,Khuzaima Tanveer,ODI,14,14,0,3,0,9,100.0,14.0
 L Steenkamp,L McCarthy,ODI,22,13,0,1,1,18,59.09,13.0
 L Steenkamp,LV van Beek,ODI,15,15,0,0,2,10,100.0,15.0
@@ -69233,9 +69302,11 @@ L Steenkamp,S Lamichhane,ODI,23,17,0,1,0,12,73.91,17.0
 L Steenkamp,SM Sharif,ODI,22,27,0,4,1,12,122.73,27.0
 L Steenkamp,SM Sharif,T20I,12,23,0,3,0,1,191.67,23.0
 L Steenkamp,Shiraz Khan,ODI,17,28,0,0,3,6,164.71,28.0
+L Steenkamp,Shivam Sharma,ODI,13,6,1,0,0,7,46.15,6.0
 L Steenkamp,Shubham Ranjane,ODI,36,27,0,3,0,21,75.0,27.0
 L Steenkamp,Yasin Patel,ODI,15,15,0,2,0,6,100.0,15.0
 L Steenkamp,ZB Lion-Cachet,ODI,14,9,0,0,0,8,64.29,9.0
+L Steenkamp,Zahid Shirzad,ODI,13,8,0,1,0,9,61.54,8.0
 L Stubbs,V Zimonjic,T20I,13,1,0,0,0,12,7.69,1.0
 L Tastuki,V Araa,T20I,10,7,0,0,0,5,70.0,7.0
 L Taylor,AI Chudasama,T20I,15,9,0,1,0,10,60.0,9.0
@@ -69585,7 +69656,7 @@ L Wolvaardt,D Brown,T20I,23,30,1,4,1,10,130.43,30.0
 L Wolvaardt,D Brown,Test,16,8,2,1,0,12,50.0,4.0
 L Wolvaardt,DB Sharma,ODI,169,102,4,6,1,96,60.36,25.5
 L Wolvaardt,DB Sharma,T20I,57,88,2,8,5,19,154.39,44.0
-L Wolvaardt,DB Sharma,Test,74,30,0,4,0,58,40.54,30.0
+L Wolvaardt,DB Sharma,Test,106,39,1,5,0,84,36.79,39.0
 L Wolvaardt,DB Sharma,WPL,27,27,1,1,1,11,100.0,27.0
 L Wolvaardt,DJS Dottin,ODI,53,45,0,6,0,28,84.91,45.0
 L Wolvaardt,Diana Baig,ODI,116,124,3,19,1,59,106.9,41.33
@@ -69641,11 +69712,13 @@ L Wolvaardt,JL Jonassen,T20I,12,23,0,1,2,3,191.67,23.0
 L Wolvaardt,JL Jonassen,WPL,11,23,0,3,1,2,209.09,23.0
 L Wolvaardt,JM Kerr,ODI,105,87,1,12,0,59,82.86,87.0
 L Wolvaardt,JM Kerr,T20I,31,29,2,4,0,14,93.55,14.5
+L Wolvaardt,JN Kalita,Test,13,2,0,0,0,11,15.38,2.0
 L Wolvaardt,Jahanara Alam,ODI,85,74,0,13,0,54,87.06,74.0
 L Wolvaardt,Jahanara Alam,T20I,11,18,0,3,0,3,163.64,18.0
 L Wolvaardt,K Anjali Sarvani,WPL,13,24,1,6,0,7,184.62,24.0
 L Wolvaardt,K Goud,ODI,32,27,1,4,0,19,84.38,27.0
 L Wolvaardt,K Goud,T20I,29,44,1,7,0,10,151.72,44.0
+L Wolvaardt,K Goud,Test,39,33,0,8,0,30,84.62,33.0
 L Wolvaardt,K Kavindi,ODI,28,45,0,7,1,13,160.71,45.0
 L Wolvaardt,K Ramharack,ODI,32,36,0,3,0,10,112.5,36.0
 L Wolvaardt,K Ramharack,T20I,27,25,1,2,0,10,92.59,25.0
@@ -69757,12 +69830,13 @@ L Wolvaardt,S Pandey,ODI,86,55,4,10,0,64,63.95,13.75
 L Wolvaardt,S Pandey,T20I,12,15,0,3,0,6,125.0,15.0
 L Wolvaardt,S Pandey,WPL,25,21,1,3,0,15,84.0,21.0
 L Wolvaardt,S Rana,ODI,57,38,0,4,0,33,66.67,38.0
-L Wolvaardt,S Rana,Test,106,44,1,6,0,87,41.51,44.0
+L Wolvaardt,S Rana,Test,149,56,2,7,0,123,37.58,28.0
 L Wolvaardt,SC Selman,ODI,113,65,0,5,0,68,57.52,65.0
 L Wolvaardt,SC Selman,T20I,23,24,1,0,2,12,104.35,24.0
 L Wolvaardt,SFM Devine,ODI,83,66,3,11,0,50,79.52,22.0
 L Wolvaardt,SFM Devine,T20I,38,42,3,6,0,14,110.53,14.0
 L Wolvaardt,SFM Devine,WPL,21,24,1,3,0,7,114.29,24.0
+L Wolvaardt,SG Satghare,Test,39,29,0,6,0,29,74.36,29.0
 L Wolvaardt,SG Satghare,WPL,12,12,0,2,0,6,100.0,12.0
 L Wolvaardt,SIP Fernando,ODI,11,10,0,1,0,5,90.91,10.0
 L Wolvaardt,SIP Fernando,T20I,18,13,0,1,0,10,72.22,13.0
@@ -73027,7 +73101,7 @@ M Kapp,D Brown,T20I,14,21,2,5,0,8,150.0,10.5
 M Kapp,D Hazell,ODI,10,11,1,1,0,2,110.0,11.0
 M Kapp,DB Sharma,ODI,111,93,3,6,2,54,83.78,31.0
 M Kapp,DB Sharma,T20I,24,38,1,2,2,5,158.33,38.0
-M Kapp,DB Sharma,Test,66,25,1,2,0,52,37.88,25.0
+M Kapp,DB Sharma,Test,83,38,1,4,0,63,45.78,38.0
 M Kapp,DB Sharma,WPL,21,38,0,4,1,2,180.95,38.0
 M Kapp,DJS Dottin,ODI,42,25,0,0,1,23,59.52,25.0
 M Kapp,DJS Dottin,T20I,15,17,0,1,1,6,113.33,17.0
@@ -73065,7 +73139,9 @@ M Kapp,IECM Wong,WPL,11,6,1,0,0,6,54.55,6.0
 M Kapp,J Goswami,ODI,33,29,3,4,0,17,87.88,9.67
 M Kapp,JL Jonassen,ODI,26,38,0,5,0,7,146.15,38.0
 M Kapp,JM Kerr,ODI,25,21,0,4,0,16,84.0,21.0
+M Kapp,JN Kalita,Test,33,13,0,2,0,26,39.39,13.0
 M Kapp,Jahanara Alam,ODI,22,7,3,0,0,16,31.82,2.33
+M Kapp,K Goud,Test,42,29,0,4,1,31,69.05,29.0
 M Kapp,K Ramharack,ODI,17,11,1,1,0,9,64.71,11.0
 M Kapp,KDU Prabodhani,T20I,20,12,1,1,0,11,60.0,12.0
 M Kapp,KH Brunt,ODI,20,18,0,1,1,11,90.0,18.0
@@ -73126,11 +73202,12 @@ M Kapp,S Ismail,WPL,11,10,0,2,0,7,90.91,10.0
 M Kapp,S Molineux,WPL,11,18,0,0,2,4,163.64,18.0
 M Kapp,S Pandey,ODI,45,25,1,2,0,28,55.56,25.0
 M Kapp,S Rana,ODI,18,12,1,1,0,10,66.67,12.0
-M Kapp,S Rana,Test,56,28,1,3,0,42,50.0,28.0
+M Kapp,S Rana,Test,121,49,1,5,0,93,40.5,49.0
 M Kapp,SC Selman,ODI,10,12,0,1,0,3,120.0,12.0
 M Kapp,SC Selman,T20I,26,25,0,1,0,8,96.15,25.0
 M Kapp,SFM Devine,ODI,23,24,0,2,0,7,104.35,24.0
 M Kapp,SFM Devine,T20I,18,20,2,2,0,9,111.11,10.0
+M Kapp,SG Satghare,Test,10,4,2,0,0,7,40.0,2.0
 M Kapp,SIP Fernando,T20I,23,33,1,4,1,11,143.48,33.0
 M Kapp,SL Quintyne,ODI,20,10,1,0,0,10,50.0,10.0
 M Kapp,SL Quintyne,T20I,19,14,1,0,0,5,73.68,14.0
@@ -74988,6 +75065,7 @@ M van Lingen,Junaid Siddique,ODI,67,82,0,14,1,35,122.39,82.0
 M van Lingen,K Klein,ODI,24,25,0,4,0,15,104.17,25.0
 M van Lingen,KP Meiyappan,ODI,12,21,0,2,1,4,175.0,21.0
 M van Lingen,KV Morea,ODI,10,14,0,3,0,5,140.0,14.0
+M van Lingen,Kaleem Sana,ODI,13,13,0,3,0,9,100.0,13.0
 M van Lingen,Kaleemullah,ODI,58,41,1,3,0,35,70.69,41.0
 M van Lingen,Karan KC,ODI,60,53,1,6,1,35,88.33,53.0
 M van Lingen,Karan KC,T20I,11,12,2,1,1,7,109.09,6.0
@@ -75014,6 +75092,7 @@ M van Lingen,SM Sharma,ODI,11,9,0,1,0,7,81.82,9.0
 M van Lingen,SN Netravalkar,ODI,69,47,0,6,0,46,68.12,47.0
 M van Lingen,SR Taylor,ODI,28,15,2,2,0,19,53.57,7.5
 M van Lingen,Shiraz Khan,ODI,19,21,0,2,0,7,110.53,21.0
+M van Lingen,Shivam Sharma,ODI,11,12,0,0,1,5,109.09,12.0
 M van Lingen,Shubham Ranjane,ODI,17,18,0,1,0,4,105.88,18.0
 M van Lingen,Sikandar Raza,T20I,26,35,1,2,2,9,134.62,35.0
 M van Lingen,Sompal Kami,ODI,78,73,2,9,1,42,93.59,36.5
@@ -75022,6 +75101,7 @@ M van Lingen,TL Chatara,T20I,20,27,0,4,1,10,135.0,27.0
 M van Lingen,VJ Kingma,ODI,16,8,1,2,0,14,50.0,8.0
 M van Lingen,Yasin Patel,ODI,15,26,0,1,2,3,173.33,26.0
 M van Lingen,Yasir Mohammad,ODI,14,18,0,1,0,2,128.57,18.0
+M van Lingen,Zahid Shirzad,ODI,19,1,1,0,0,18,5.26,1.0
 M van Lingen,Zahoor Khan,ODI,42,20,2,2,0,29,47.62,10.0
 M van Schoor,A Flintoff,ODI,10,1,0,0,0,9,10.0,1.0
 M van Schoor,D Mongia,ODI,23,9,0,0,0,17,39.13,9.0
@@ -75764,7 +75844,7 @@ MB Kruger,Saad Bin Zafar,ODI,39,14,0,0,0,27,35.9,14.0
 MB Kruger,Shah Faisal,ODI,13,6,0,1,0,10,46.15,6.0
 MB Kruger,Shakeel Ahmed,ODI,24,9,0,0,0,17,37.5,9.0
 MB Kruger,Shariz Ahmad,ODI,11,6,0,0,0,6,54.55,6.0
-MB Kruger,Shivam Sharma,ODI,28,21,0,3,0,16,75.0,21.0
+MB Kruger,Shivam Sharma,ODI,29,22,0,3,0,16,75.86,22.0
 MB Kruger,Shoaib Khan,ODI,13,16,0,2,0,4,123.08,16.0
 MB Kruger,Sikandar Raza,T20I,12,16,1,0,1,5,133.33,16.0
 MB Kruger,TJG Pringle,ODI,20,14,0,2,0,13,70.0,14.0
@@ -77497,6 +77577,7 @@ MG Bevan,Yuvraj Singh,ODI,21,10,0,1,0,14,47.62,10.0
 MG Bevan,Z Khan,ODI,15,13,0,2,0,8,86.67,13.0
 MG Bracewell,AM Fernando,ODI,14,9,1,0,1,10,64.29,9.0
 MG Bracewell,AM Fernando,Test,31,17,1,2,0,22,54.84,17.0
+MG Bracewell,AM Hardie,BBL,10,28,0,1,3,2,280.0,28.0
 MG Bracewell,AR McBrine,ODI,27,24,0,2,1,15,88.89,24.0
 MG Bracewell,AS Joseph,ODI,29,21,1,1,1,16,72.41,21.0
 MG Bracewell,AU Rashid,ODI,11,1,1,0,0,10,9.09,1.0
@@ -77511,6 +77592,7 @@ MG Bracewell,BA Stokes,Test,45,23,0,5,0,36,51.11,23.0
 MG Bracewell,C Campher,ODI,13,9,0,1,0,8,69.23,9.0
 MG Bracewell,CA Young,ODI,29,58,0,6,4,12,200.0,58.0
 MG Bracewell,CAK Rajitha,Test,20,11,0,1,0,14,55.0,11.0
+MG Bracewell,CG Harrison,BBL,15,13,0,1,0,5,86.67,13.0
 MG Bracewell,DR Sams,PSL,11,12,0,2,0,6,109.09,12.0
 MG Bracewell,E Malinga,ODI,10,6,0,1,0,8,60.0,6.0
 MG Bracewell,G Motie,ODI,26,26,1,4,0,13,100.0,26.0
@@ -77627,7 +77709,7 @@ MG Erasmus,GH Dockrell,ODI,25,19,1,1,0,11,76.0,19.0
 MG Erasmus,GSNFG Jayasuriya,ODI,19,20,0,1,0,4,105.26,20.0
 MG Erasmus,GT Main,ODI,23,27,0,3,0,10,117.39,27.0
 MG Erasmus,H Ssenyondo,T20I,14,19,0,1,0,4,135.71,19.0
-MG Erasmus,H Thaker,ODI,16,7,0,0,0,9,43.75,7.0
+MG Erasmus,H Thaker,ODI,17,8,0,0,0,9,47.06,8.0
 MG Erasmus,HJ Manenti,ODI,12,12,0,2,0,6,100.0,12.0
 MG Erasmus,Hamza Tahir,ODI,32,23,1,1,0,12,71.88,23.0
 MG Erasmus,Harmeet Singh,ODI,45,40,2,0,2,19,88.89,20.0
@@ -77722,6 +77804,7 @@ MG Erasmus,Sandeep Goud,ODI,23,18,0,2,0,14,78.26,18.0
 MG Erasmus,Shadab Khan,T20I,11,20,1,2,1,4,181.82,20.0
 MG Erasmus,Shah Faisal,ODI,10,5,0,0,0,5,50.0,5.0
 MG Erasmus,Shakeel Ahmed,ODI,20,15,1,1,0,8,75.0,15.0
+MG Erasmus,Shivam Sharma,ODI,15,8,0,1,0,11,53.33,8.0
 MG Erasmus,Shubham Ranjane,ODI,11,19,0,3,0,1,172.73,19.0
 MG Erasmus,Sidhant Singh,T20I,11,34,0,1,4,1,309.09,34.0
 MG Erasmus,Sikandar Raza,T20I,69,85,2,5,3,18,123.19,42.5
@@ -79837,6 +79920,7 @@ ML Green,AC Jayangani,T20I,12,15,1,1,0,3,125.0,15.0
 ML Green,AGC Vimukthi,ODI,10,13,0,3,0,6,130.0,13.0
 ML Green,ASS Fletcher,ODI,25,16,1,1,0,12,64.0,16.0
 ML Green,ASS Fletcher,T20I,32,24,1,0,1,15,75.0,24.0
+ML Green,Afia Ashima,T20I,10,15,0,1,0,1,150.0,15.0
 ML Green,B Biza,ODI,20,20,0,3,0,10,100.0,20.0
 ML Green,BMSM Kumari,ODI,42,30,1,1,0,18,71.43,30.0
 ML Green,Bismah Maroof,ODI,24,12,2,0,1,17,50.0,6.0
@@ -79909,7 +79993,7 @@ ML Green,NR Sciver,ODI,41,25,0,2,0,23,60.98,25.0
 ML Green,NR Sciver,T20I,14,13,2,2,0,7,92.86,6.5
 ML Green,NR Sciver-Brunt,ODI,36,18,1,1,0,25,50.0,18.0
 ML Green,Nahida Akter,ODI,36,23,0,2,0,21,63.89,23.0
-ML Green,Nahida Akter,T20I,19,21,0,2,0,6,110.53,21.0
+ML Green,Nahida Akter,T20I,23,23,0,2,0,8,100.0,23.0
 ML Green,Nashra Sandhu,ODI,81,71,0,4,0,32,87.65,71.0
 ML Green,Nashra Sandhu,T20I,17,11,0,1,0,9,64.71,11.0
 ML Green,Nida Dar,ODI,15,7,1,0,0,8,46.67,7.0
@@ -79925,9 +80009,9 @@ ML Green,RP Yadav,ODI,17,16,1,2,0,8,94.12,16.0
 ML Green,RS Gayakwad,ODI,46,20,2,2,0,34,43.48,10.0
 ML Green,RS Gayakwad,T20I,10,19,1,3,0,3,190.0,19.0
 ML Green,Rabeya Khan,ODI,18,16,1,2,0,8,88.89,16.0
-ML Green,Rabeya Khan,T20I,10,10,0,1,0,4,100.0,10.0
+ML Green,Rabeya Khan,T20I,14,21,0,3,0,4,150.0,21.0
 ML Green,Ritu Moni,ODI,13,19,0,2,0,3,146.15,19.0
-ML Green,Ritu Moni,T20I,16,17,0,1,0,5,106.25,17.0
+ML Green,Ritu Moni,T20I,23,36,0,1,2,6,156.52,36.0
 ML Green,Rumana Ahmed,T20I,17,24,1,2,0,2,141.18,24.0
 ML Green,S Ecclestone,ODI,153,84,5,7,1,99,54.9,16.8
 ML Green,S Ecclestone,T20I,63,60,3,6,1,29,95.24,20.0
@@ -82322,7 +82406,7 @@ MR Marsh,TH David,BBL,11,8,0,0,0,3,72.73,8.0
 MR Marsh,TK Curran,BBL,10,10,0,1,0,3,100.0,10.0
 MR Marsh,TK Curran,Test,43,27,1,4,0,32,62.79,27.0
 MR Marsh,TL Chatara,ODI,14,18,1,2,1,8,128.57,18.0
-MR Marsh,TS Rogers,BBL,23,28,3,3,1,11,121.74,9.33
+MR Marsh,TS Rogers,BBL,28,42,4,5,2,13,150.0,10.5
 MR Marsh,Taskin Ahmed,ODI,31,34,0,3,2,16,109.68,34.0
 MR Marsh,Taskin Ahmed,T20I,11,34,0,5,2,2,309.09,34.0
 MR Marsh,UT Yadav,ODI,38,58,1,8,1,13,152.63,58.0
@@ -90117,6 +90201,8 @@ N Mlaba,CE Dean,ODI,15,11,1,2,0,10,73.33,11.0
 N Mlaba,D Brown,Test,13,11,1,2,0,9,84.62,11.0
 N Mlaba,LK Bell,Test,12,4,1,1,0,11,33.33,4.0
 N Mlaba,S Ecclestone,ODI,18,9,1,1,0,13,50.0,9.0
+N Mlaba,S Rana,Test,13,7,1,1,0,10,53.85,7.0
+N Mlaba,SG Satghare,Test,10,7,0,0,0,6,70.0,7.0
 N Mugabe,AR Ramjani,T20I,10,2,0,0,0,8,20.0,2.0
 N Mugabe,C Udekwe,T20I,16,20,2,1,1,7,125.0,10.0
 N Mugabe,E Kubwimana,T20I,11,30,0,4,1,1,272.73,30.0
@@ -90571,9 +90657,11 @@ N Shangase,AA Alleyne,ODI,10,4,0,0,0,6,40.0,4.0
 N Shangase,AC Jayangani,ODI,20,7,1,0,0,14,35.0,7.0
 N Shangase,ASS Fletcher,ODI,30,25,1,1,2,19,83.33,25.0
 N Shangase,DB Sharma,ODI,24,3,0,0,0,21,12.5,3.0
+N Shangase,DB Sharma,Test,54,12,0,1,0,47,22.22,12.0
 N Shangase,FG Kemp,T20I,15,19,1,3,0,6,126.67,19.0
 N Shangase,HK Matthews,ODI,13,14,1,2,0,5,107.69,14.0
 N Shangase,I Nakisuuyi,T20I,17,16,0,1,0,7,94.12,16.0
+N Shangase,JN Kalita,Test,11,5,0,1,0,9,45.45,5.0
 N Shangase,K Ramharack,ODI,21,23,0,1,1,9,109.52,23.0
 N Shangase,L Anyait,T20I,11,12,0,1,0,3,109.09,12.0
 N Shangase,L Tshuma,T20I,10,9,2,1,0,5,90.0,4.5
@@ -90582,6 +90670,8 @@ N Shangase,N Gwanzura,T20I,12,6,0,0,0,6,50.0,6.0
 N Shangase,P Vastrakar,ODI,10,2,1,0,0,8,20.0,2.0
 N Shangase,S Asha,ODI,11,6,0,1,0,8,54.55,6.0
 N Shangase,S Ecclestone,T20I,16,9,0,0,0,10,56.25,9.0
+N Shangase,S Rana,Test,36,15,1,3,0,30,41.67,15.0
+N Shangase,SG Satghare,Test,13,3,0,0,0,11,23.08,3.0
 N Shangase,SS Upadhyay,ODI,12,16,0,2,0,3,133.33,16.0
 N Sibanda,AI Chudasama,ODI,15,3,0,0,0,13,20.0,3.0
 N Sibanda,AN Kelly,ODI,11,6,0,0,0,6,54.55,6.0
@@ -92374,7 +92464,7 @@ NR Kirton,Ali Khan,ODI,18,2,0,0,0,16,11.11,2.0
 NR Kirton,Ali Naseer,ODI,15,4,0,0,0,11,26.67,4.0
 NR Kirton,Aqib Ilyas,ODI,15,21,1,1,2,8,140.0,21.0
 NR Kirton,BJ Currie,ODI,19,3,1,0,0,17,15.79,3.0
-NR Kirton,BM Scholtz,ODI,13,11,1,0,0,6,84.62,11.0
+NR Kirton,BM Scholtz,ODI,18,14,1,0,0,8,77.78,14.0
 NR Kirton,Basil Hameed,ODI,46,28,0,2,0,26,60.87,28.0
 NR Kirton,C Wright,T20I,15,23,0,1,1,3,153.33,23.0
 NR Kirton,DS Airee,ODI,11,18,0,0,2,3,163.64,18.0
@@ -92386,6 +92476,7 @@ NR Kirton,HJ Manenti,ODI,12,6,0,0,0,6,50.0,6.0
 NR Kirton,Harmeet Singh,ODI,15,14,2,1,0,5,93.33,7.0
 NR Kirton,Harmeet Singh,T20I,21,22,0,1,0,5,104.76,22.0
 NR Kirton,JI de Villiers,T20I,10,11,0,0,0,2,110.0,11.0
+NR Kirton,JJ Smit,ODI,16,13,2,1,0,7,81.25,6.5
 NR Kirton,JN Loftie-Eaton,ODI,14,7,0,0,0,8,50.0,7.0
 NR Kirton,JT Smuts,ODI,14,14,0,1,1,9,100.0,14.0
 NR Kirton,Jasdeep Singh,ODI,28,27,1,3,0,11,96.43,27.0
@@ -92398,7 +92489,8 @@ NR Kirton,KP Meiyappan,ODI,19,12,0,0,0,9,63.16,12.0
 NR Kirton,Khuzaima Tanveer,ODI,10,0,1,0,0,10,0.0,0.0
 NR Kirton,Kushal Malla,ODI,16,8,1,0,0,9,50.0,8.0
 NR Kirton,LN Rajbanshi,ODI,23,23,0,2,1,11,100.0,23.0
-NR Kirton,MG Erasmus,ODI,39,37,1,3,3,27,94.87,37.0
+NR Kirton,M Heingo,ODI,10,13,0,2,0,4,130.0,13.0
+NR Kirton,MG Erasmus,ODI,52,46,1,4,3,35,88.46,46.0
 NR Kirton,MRJ Watt,ODI,20,12,0,0,0,9,60.0,12.0
 NR Kirton,Milind Kumar,ODI,46,28,1,1,0,25,60.87,28.0
 NR Kirton,NP Kenjige,ODI,18,8,0,0,0,12,44.44,8.0
@@ -94279,7 +94371,7 @@ Nigar Sultana,AB Kaur,ODI,27,11,1,1,0,19,40.74,11.0
 Nigar Sultana,AC Jayangani,ODI,67,48,2,3,0,33,71.64,24.0
 Nigar Sultana,AC Jayangani,T20I,55,50,2,3,1,22,90.91,25.0
 Nigar Sultana,AC Kerr,ODI,44,23,1,0,0,25,52.27,23.0
-Nigar Sultana,AC Kerr,T20I,26,21,2,3,0,14,80.77,10.5
+Nigar Sultana,AC Kerr,T20I,32,29,2,4,0,15,90.62,14.5
 Nigar Sultana,AH Maqsood,ODI,15,18,0,3,0,7,120.0,18.0
 Nigar Sultana,AH Maqsood,T20I,42,43,0,4,0,16,102.38,43.0
 Nigar Sultana,AK Maguire,ODI,28,28,0,3,0,11,100.0,28.0
@@ -94373,6 +94465,7 @@ Nigar Sultana,N Mlaba,T20I,31,32,0,4,0,12,103.23,32.0
 Nigar Sultana,N Shree Charani,ODI,11,3,0,0,0,8,27.27,3.0
 Nigar Sultana,N de Klerk,ODI,21,11,0,1,0,13,52.38,11.0
 Nigar Sultana,N de Klerk,T20I,13,21,0,2,0,1,161.54,21.0
+Nigar Sultana,NH Patel,T20I,16,21,0,3,0,6,131.25,21.0
 Nigar Sultana,NJ Carey,T20I,11,9,1,1,0,6,81.82,9.0
 Nigar Sultana,NM Meepage,ODI,54,25,1,4,0,41,46.3,25.0
 Nigar Sultana,NND de Silva,ODI,11,11,0,1,0,4,100.0,11.0
@@ -95034,6 +95127,7 @@ O Prendergast,Z James,T20I,10,12,0,2,0,5,120.0,12.0
 O Ranedoumoun,A Salomao,T20I,13,11,0,0,0,6,84.62,11.0
 O Ranedoumoun,L Malino,T20I,17,5,0,0,0,13,29.41,5.0
 O Shields,JA Duffy,Test,11,4,3,1,0,10,36.36,1.33
+O Siyo,SG Satghare,Test,11,4,0,0,0,8,36.36,4.0
 O Tuyisenge,AM Kimote,T20I,30,28,1,1,1,14,93.33,28.0
 O Tuyisenge,AR Ramjani,T20I,39,29,5,4,1,28,74.36,5.8
 O Tuyisenge,BK Stroud,T20I,13,10,1,1,0,7,76.92,10.0
@@ -96827,6 +96921,7 @@ PARP Perera,Imran Tahir,ODI,14,7,0,1,0,10,50.0,7.0
 PARP Perera,K Rabada,ODI,11,5,1,0,0,6,45.45,5.0
 PB Gouge,AR Ramjani,ODI,11,9,0,1,0,5,81.82,9.0
 PB Gouge,Aayan Afzal Khan,ODI,13,2,0,0,0,11,15.38,2.0
+PB Gouge,Abhishesh Gautam,ODI,13,3,0,0,0,10,23.08,3.0
 PB Gouge,Ali Naseer,ODI,12,8,1,1,0,8,66.67,8.0
 PB Gouge,C Rumistrzewicz,T20I,11,17,0,0,1,1,154.55,17.0
 PB Gouge,DM Nakrani,ODI,11,11,0,1,0,5,100.0,11.0
@@ -103941,6 +104036,7 @@ RK Paudel,Aryan Lakra,ODI,33,20,1,3,0,22,60.61,20.0
 RK Paudel,Ashfaq Ahmed,ODI,23,25,1,3,0,11,108.7,25.0
 RK Paudel,Ateeq Iqbal,T20I,14,10,1,0,0,6,71.43,10.0
 RK Paudel,Ayan Khan,ODI,26,13,0,0,0,14,50.0,13.0
+RK Paudel,B Ward,ODI,13,9,1,0,0,6,69.23,9.0
 RK Paudel,BJ McMullen,ODI,52,21,3,1,0,37,40.38,7.0
 RK Paudel,BM Scholtz,ODI,93,39,1,1,0,61,41.94,39.0
 RK Paudel,Basil Hameed,ODI,10,9,0,0,0,4,90.0,9.0
@@ -103955,6 +104051,7 @@ RK Paudel,CJA Amini,T20I,12,23,0,3,1,3,191.67,23.0
 RK Paudel,CM McBride,ODI,24,17,2,2,0,16,70.83,8.5
 RK Paudel,CN Greaves,ODI,28,41,0,4,2,9,146.43,41.0
 RK Paudel,CO Obuya,T20I,14,19,0,1,1,5,135.71,19.0
+RK Paudel,CW Perchard,ODI,10,6,0,0,0,4,60.0,6.0
 RK Paudel,D Jamyansuren,T20I,10,25,0,0,3,1,250.0,25.0
 RK Paudel,D Parashar,ODI,23,16,1,0,0,12,69.57,16.0
 RK Paudel,D Ravu,ODI,30,26,0,1,1,13,86.67,26.0
@@ -103966,6 +104063,7 @@ RK Paudel,Fayyaz Butt,ODI,13,7,1,0,0,7,53.85,7.0
 RK Paudel,G Toka,ODI,20,12,1,1,0,13,60.0,12.0
 RK Paudel,GH Dockrell,ODI,12,12,0,0,1,6,100.0,12.0
 RK Paudel,GT Main,ODI,10,8,0,1,0,5,80.0,8.0
+RK Paudel,H Carlyon,ODI,12,4,0,1,0,11,33.33,4.0
 RK Paudel,H Kaushik,ODI,26,21,0,1,0,12,80.77,21.0
 RK Paudel,H Thaker,ODI,49,38,0,0,1,21,77.55,38.0
 RK Paudel,H Thaker,T20I,16,15,1,0,1,6,93.75,15.0
@@ -103980,7 +104078,9 @@ RK Paudel,Imran Haider,ODI,27,26,0,2,0,13,96.3,26.0
 RK Paudel,J Jarvis,ODI,18,16,0,1,0,6,88.89,16.0
 RK Paudel,J Jarvis,T20I,11,14,0,2,0,3,127.27,14.0
 RK Paudel,J Ramanandi,ODI,12,7,0,0,0,5,58.33,7.0
+RK Paudel,J Sumerauer,ODI,12,11,0,1,0,5,91.67,11.0
 RK Paudel,J Theron,ODI,11,8,0,0,0,5,72.73,8.0
+RK Paudel,JAD Lawrenson,ODI,13,10,0,1,0,7,76.92,10.0
 RK Paudel,JJ Smit,ODI,25,14,0,0,0,13,56.0,14.0
 RK Paudel,JN Frylinck,ODI,18,4,0,0,0,15,22.22,4.0
 RK Paudel,JN Loftie-Eaton,ODI,28,29,1,2,1,13,103.57,29.0
@@ -104037,6 +104137,7 @@ RK Paudel,RR Simmonds,T20I,10,17,1,2,1,4,170.0,17.0
 RK Paudel,Rakibul Hasan,ODI,13,6,1,0,0,9,46.15,6.0
 RK Paudel,Rohan Mustafa,ODI,44,23,2,1,0,25,52.27,11.5
 RK Paudel,S Shrivastava,ODI,23,21,0,0,1,10,91.3,21.0
+RK Paudel,SA van Breda,ODI,19,10,0,2,0,15,52.63,10.0
 RK Paudel,SM Sharif,ODI,46,25,0,2,0,28,54.35,25.0
 RK Paudel,SN Netravalkar,ODI,48,31,0,2,0,26,64.58,31.0
 RK Paudel,SN Netravalkar,T20I,15,25,0,2,1,3,166.67,25.0
@@ -104513,7 +104614,7 @@ RM Farrell,KH Brunt,Test,14,9,0,1,0,10,64.29,9.0
 RM Farrell,LA Marsh,ODI,25,6,0,0,0,19,24.0,6.0
 RM Farrell,NJ Shaw,ODI,24,5,0,0,0,19,20.83,5.0
 RM Ghosh,A Capsey,WPL,10,18,0,2,1,3,180.0,18.0
-RM Ghosh,A Dercksen,Test,26,23,0,4,0,16,88.46,23.0
+RM Ghosh,A Dercksen,Test,28,23,1,4,0,18,82.14,23.0
 RM Ghosh,A Gardner,ODI,58,53,0,6,1,30,91.38,53.0
 RM Ghosh,A Gardner,T20I,38,59,5,3,5,15,155.26,11.8
 RM Ghosh,A Gardner,Test,83,32,2,6,0,71,38.55,16.0
@@ -104536,6 +104637,7 @@ RM Ghosh,AC Kerr,WPL,42,62,2,9,2,17,147.62,31.0
 RM Ghosh,ASS Fletcher,T20I,18,38,0,4,1,3,211.11,38.0
 RM Ghosh,BMSM Kumari,ODI,14,17,1,2,1,8,121.43,17.0
 RM Ghosh,BMSM Kumari,T20I,15,21,0,1,1,3,140.0,21.0
+RM Ghosh,C Wyngaard,Test,32,32,0,8,0,23,100.0,32.0
 RM Ghosh,CE Dean,ODI,35,17,1,2,0,24,48.57,17.0
 RM Ghosh,CL Tryon,ODI,22,23,0,3,0,8,104.55,23.0
 RM Ghosh,D Brown,ODI,39,38,0,5,1,23,97.44,38.0
@@ -104576,6 +104678,7 @@ RM Ghosh,LK Bell,ODI,10,27,0,1,2,1,270.0,27.0
 RM Ghosh,LK Bell,T20I,15,15,1,1,1,8,100.0,15.0
 RM Ghosh,M Ayodhya,T20I,10,29,0,2,3,2,290.0,29.0
 RM Ghosh,M Kapp,ODI,17,15,0,1,1,10,88.24,15.0
+RM Ghosh,M Kapp,Test,10,4,0,0,0,6,40.0,4.0
 RM Ghosh,M Klaas,ODI,14,24,0,1,2,4,171.43,24.0
 RM Ghosh,M Klaas,Test,12,5,0,1,0,10,41.67,5.0
 RM Ghosh,M Madara,ODI,11,11,1,1,1,7,100.0,11.0
@@ -104584,7 +104687,8 @@ RM Ghosh,ML Schutt,ODI,46,32,3,3,1,31,69.57,10.67
 RM Ghosh,ML Schutt,T20I,33,41,1,4,1,12,124.24,41.0
 RM Ghosh,N Mlaba,ODI,23,32,1,5,0,7,139.13,32.0
 RM Ghosh,N Mlaba,T20I,13,12,0,2,0,8,92.31,12.0
-RM Ghosh,N Mlaba,Test,19,13,1,2,0,12,68.42,13.0
+RM Ghosh,N Mlaba,Test,42,32,2,5,0,25,76.19,16.0
+RM Ghosh,N Shangase,Test,21,14,0,2,0,14,66.67,14.0
 RM Ghosh,N de Klerk,ODI,28,51,1,7,2,10,182.14,51.0
 RM Ghosh,N de Klerk,T20I,14,21,1,3,0,2,150.0,21.0
 RM Ghosh,N de Klerk,Test,13,24,0,6,0,7,184.62,24.0
@@ -104607,6 +104711,7 @@ RM Ghosh,S Glenn,T20I,20,21,1,1,1,9,105.0,21.0
 RM Ghosh,S Ishaque,WPL,12,22,0,1,2,3,183.33,22.0
 RM Ghosh,S Ismail,T20I,11,11,1,2,0,6,100.0,11.0
 RM Ghosh,S Ismail,WPL,49,42,0,7,1,34,85.71,42.0
+RM Ghosh,S Luus,Test,18,12,0,2,0,12,66.67,12.0
 RM Ghosh,S Molineux,ODI,46,29,1,4,0,30,63.04,29.0
 RM Ghosh,S Molineux,T20I,16,22,1,3,0,4,137.5,22.0
 RM Ghosh,S Pandey,WPL,21,28,1,4,0,6,133.33,28.0
@@ -107675,7 +107780,7 @@ Ritu Moni,AB Kaur,T20I,12,4,0,0,0,9,33.33,4.0
 Ritu Moni,AC Jayangani,ODI,16,14,1,2,0,8,87.5,14.0
 Ritu Moni,AC Jayangani,T20I,31,27,3,2,0,12,87.1,9.0
 Ritu Moni,AC Kerr,ODI,16,17,0,1,1,8,106.25,17.0
-Ritu Moni,AC Kerr,T20I,22,10,1,0,0,14,45.45,10.0
+Ritu Moni,AC Kerr,T20I,27,13,1,0,0,16,48.15,13.0
 Ritu Moni,AN Kelly,ODI,19,25,0,3,0,6,131.58,25.0
 Ritu Moni,ASS Fletcher,ODI,13,11,2,0,1,7,84.62,5.5
 Ritu Moni,Anam Amin,ODI,14,11,1,2,0,9,78.57,11.0
@@ -109787,7 +109892,7 @@ S Luus,D Hazell,T20I,17,20,0,1,1,6,117.65,20.0
 S Luus,D Vihanga,ODI,12,10,1,1,0,6,83.33,10.0
 S Luus,DB Sharma,ODI,108,70,1,5,2,67,64.81,70.0
 S Luus,DB Sharma,T20I,67,91,2,10,2,21,135.82,45.5
-S Luus,DB Sharma,Test,103,41,1,5,0,82,39.81,41.0
+S Luus,DB Sharma,Test,156,60,2,7,0,122,38.46,30.0
 S Luus,DJS Dottin,ODI,18,14,1,2,0,11,77.78,14.0
 S Luus,Diana Baig,ODI,86,77,1,8,0,42,89.53,77.0
 S Luus,Diana Baig,T20I,14,20,0,2,0,4,142.86,20.0
@@ -109830,7 +109935,9 @@ S Luus,JL Gunn,T20I,24,24,1,2,0,8,100.0,24.0
 S Luus,JL Jonassen,ODI,62,40,0,6,0,41,64.52,40.0
 S Luus,JM Kerr,ODI,55,45,1,7,0,31,81.82,45.0
 S Luus,JM Kerr,T20I,39,44,3,7,0,19,112.82,14.67
+S Luus,JN Kalita,Test,39,11,1,2,0,35,28.21,11.0
 S Luus,K Goud,T20I,13,25,0,2,1,0,192.31,25.0
+S Luus,K Goud,Test,44,22,0,3,0,32,50.0,22.0
 S Luus,K Ramharack,ODI,70,52,2,5,0,37,74.29,26.0
 S Luus,KDU Prabodhani,ODI,14,9,0,1,0,8,64.29,9.0
 S Luus,KDU Prabodhani,T20I,14,13,0,0,1,6,92.86,13.0
@@ -109907,12 +110014,13 @@ S Luus,S Molineux,T20I,10,4,1,0,0,7,40.0,4.0
 S Luus,S Pandey,ODI,52,29,1,4,0,36,55.77,29.0
 S Luus,S Pandey,T20I,11,5,0,1,0,9,45.45,5.0
 S Luus,S Rana,T20I,11,10,0,2,0,6,90.91,10.0
-S Luus,S Rana,Test,95,67,0,11,1,70,70.53,67.0
+S Luus,S Rana,Test,187,124,0,19,1,135,66.31,124.0
 S Luus,S Tippoch,T20I,10,16,0,3,0,3,160.0,16.0
 S Luus,SC Selman,ODI,71,42,0,3,1,45,59.15,42.0
 S Luus,SD Bahadur,T20I,22,22,0,3,0,9,100.0,22.0
 S Luus,SFM Devine,ODI,54,28,1,3,0,38,51.85,28.0
 S Luus,SFM Devine,T20I,24,42,2,6,0,4,175.0,21.0
+S Luus,SG Satghare,Test,57,10,0,0,0,47,17.54,10.0
 S Luus,SR Patil,T20I,23,39,2,5,2,9,169.57,19.5
 S Luus,SR Taylor,ODI,10,8,1,1,0,5,80.0,8.0
 S Luus,SR Taylor,T20I,13,6,3,0,0,7,46.15,2.0
@@ -109925,7 +110033,7 @@ S Luus,Sadia Iqbal,T20I,24,31,3,5,0,9,129.17,10.33
 S Luus,Salma Khatun,ODI,16,8,0,1,0,13,50.0,8.0
 S Luus,Sana Mir,ODI,26,26,2,3,0,9,100.0,13.0
 S Luus,Sana Mir,T20I,11,8,1,1,0,6,72.73,8.0
-S Luus,Shafali Verma,Test,12,7,0,1,0,9,58.33,7.0
+S Luus,Shafali Verma,Test,14,10,0,1,0,10,71.43,10.0
 S Luus,Sultana Khatun,ODI,12,11,0,1,0,4,91.67,11.0
 S Luus,Syeda Aroob Shah,ODI,49,40,1,4,0,22,81.63,40.0
 S Luus,TM McGrath,ODI,26,19,0,2,0,14,73.08,19.0
@@ -109966,7 +110074,7 @@ S Mandhana,A Capsey,T20I,33,48,0,9,0,13,145.45,48.0
 S Mandhana,A Capsey,WPL,15,11,2,1,0,7,73.33,5.5
 S Mandhana,A Dalzell,ODI,16,23,0,3,0,4,143.75,23.0
 S Mandhana,A Dercksen,ODI,28,21,1,2,0,14,75.0,21.0
-S Mandhana,A Dercksen,Test,32,38,0,8,0,19,118.75,38.0
+S Mandhana,A Dercksen,Test,47,59,0,12,0,25,125.53,59.0
 S Mandhana,A Gardner,ODI,149,161,5,18,7,80,108.05,32.2
 S Mandhana,A Gardner,T20I,124,128,4,15,2,56,103.23,32.0
 S Mandhana,A Gardner,Test,115,28,1,3,0,96,24.35,28.0
@@ -109987,6 +110095,7 @@ S Mandhana,A Sutherland,ODI,62,57,0,5,1,28,91.94,57.0
 S Mandhana,A Sutherland,T20I,53,77,4,8,3,17,145.28,19.25
 S Mandhana,A Sutherland,Test,55,28,0,4,0,40,50.91,28.0
 S Mandhana,AA Alleyne,ODI,47,53,1,9,1,26,112.77,53.0
+S Mandhana,AC Candler,Test,22,10,0,1,0,15,45.45,10.0
 S Mandhana,AC Jayangani,ODI,37,45,1,7,1,18,121.62,45.0
 S Mandhana,AC Jayangani,T20I,55,92,0,13,2,16,167.27,92.0
 S Mandhana,AC Jayangani,WPL,13,25,0,4,1,5,192.31,25.0
@@ -110004,6 +110113,7 @@ S Mandhana,BMSM Kumari,ODI,38,32,0,3,1,20,84.21,32.0
 S Mandhana,BMSM Kumari,T20I,75,85,2,10,3,38,113.33,42.5
 S Mandhana,C Praboda,T20I,17,36,0,0,4,2,211.76,36.0
 S Mandhana,C Sutthiruang,T20I,14,13,0,2,0,9,92.86,13.0
+S Mandhana,C Wyngaard,Test,32,21,0,1,1,21,65.62,21.0
 S Mandhana,CA Henry,T20I,24,37,0,7,0,8,154.17,37.0
 S Mandhana,CA Henry,WPL,26,32,2,7,0,15,123.08,16.0
 S Mandhana,CE Dean,ODI,112,91,0,8,0,50,81.25,91.0
@@ -110025,6 +110135,7 @@ S Mandhana,DM Kimmince,T20I,34,49,0,6,1,10,144.12,49.0
 S Mandhana,DN Wyatt,T20I,10,16,0,2,0,3,160.0,16.0
 S Mandhana,Diana Baig,ODI,40,25,1,4,0,29,62.5,25.0
 S Mandhana,Diana Baig,T20I,11,15,0,3,0,5,136.36,15.0
+S Mandhana,E Marx,Test,19,5,0,1,0,17,26.32,5.0
 S Mandhana,EA Perry,ODI,78,97,0,16,0,36,124.36,97.0
 S Mandhana,EA Perry,T20I,33,39,1,5,1,14,118.18,39.0
 S Mandhana,EA Perry,Test,70,51,0,9,0,48,72.86,51.0
@@ -110115,6 +110226,7 @@ S Mandhana,M Daniels,T20I,12,5,2,0,0,8,41.67,2.5
 S Mandhana,M Gaur,T20I,11,9,0,2,0,8,81.82,9.0
 S Mandhana,M Kapp,ODI,98,57,1,9,0,69,58.16,57.0
 S Mandhana,M Kapp,T20I,28,33,1,4,1,14,117.86,33.0
+S Mandhana,M Kapp,Test,33,21,0,3,0,22,63.64,21.0
 S Mandhana,M Kapp,WPL,81,101,1,14,3,38,124.69,101.0
 S Mandhana,M Klaas,ODI,89,81,2,10,2,51,91.01,40.5
 S Mandhana,M Klaas,Test,27,18,0,3,0,18,66.67,18.0
@@ -110131,7 +110243,7 @@ S Mandhana,Marufa Akter,T20I,55,62,2,12,0,30,112.73,31.0
 S Mandhana,N Gwanzura,T20I,13,26,1,6,0,5,200.0,26.0
 S Mandhana,N Mlaba,ODI,96,75,3,6,1,46,78.12,25.0
 S Mandhana,N Mlaba,T20I,31,47,2,7,1,12,151.61,23.5
-S Mandhana,N Mlaba,Test,24,24,0,5,0,15,100.0,24.0
+S Mandhana,N Mlaba,Test,66,60,1,11,0,39,90.91,60.0
 S Mandhana,N Shangase,ODI,78,88,0,9,0,24,112.82,88.0
 S Mandhana,N Shree Charani,WPL,23,41,0,6,1,5,178.26,41.0
 S Mandhana,N de Klerk,ODI,96,81,0,14,0,60,84.38,81.0
@@ -110153,6 +110265,7 @@ S Mandhana,Nida Dar,ODI,15,20,0,1,1,6,133.33,20.0
 S Mandhana,Nida Dar,T20I,24,17,0,1,0,12,70.83,17.0
 S Mandhana,O Prendergast,ODI,34,44,2,5,2,17,129.41,22.0
 S Mandhana,O Prendergast,T20I,12,12,1,2,0,8,100.0,12.0
+S Mandhana,O Siyo,Test,16,14,0,2,0,7,87.5,14.0
 S Mandhana,OU Ranasinghe,ODI,36,22,1,2,0,20,61.11,22.0
 S Mandhana,OU Ranasinghe,T20I,47,56,4,9,2,28,119.15,14.0
 S Mandhana,P Maya,T20I,12,22,1,5,0,5,183.33,22.0
@@ -110773,6 +110886,7 @@ S Rana,A Sutherland,ODI,11,15,0,2,0,5,136.36,15.0
 S Rana,AC Kerr,ODI,15,15,0,2,0,8,100.0,15.0
 S Rana,AC Kerr,WPL,13,8,2,1,0,8,61.54,4.0
 S Rana,Anam Amin,ODI,10,9,0,0,0,3,90.0,9.0
+S Rana,C Wyngaard,Test,25,6,1,1,0,23,24.0,6.0
 S Rana,CE Dean,Test,11,6,1,1,0,8,54.55,6.0
 S Rana,D Brown,Test,26,7,0,1,0,22,26.92,7.0
 S Rana,Diana Baig,ODI,10,17,0,2,0,1,170.0,17.0
@@ -110792,6 +110906,7 @@ S Rana,LMM Tahuhu,ODI,14,4,1,0,0,10,28.57,4.0
 S Rana,MK Villiers,Test,17,9,1,0,0,10,52.94,9.0
 S Rana,ML Schutt,ODI,19,15,3,1,0,9,78.95,5.0
 S Rana,N Mlaba,ODI,11,11,0,2,0,7,100.0,11.0
+S Rana,N Mlaba,Test,12,6,0,1,0,9,50.0,6.0
 S Rana,NJ Carey,ODI,13,12,1,2,0,6,92.31,12.0
 S Rana,NR Sciver,ODI,11,12,0,2,0,5,109.09,12.0
 S Rana,NR Sciver,Test,16,11,0,2,0,11,68.75,11.0
@@ -110842,8 +110957,10 @@ S Rani,AH Maqsood,T20I,11,6,0,0,0,5,54.55,6.0
 S Rani,B Biza,T20I,14,21,0,3,0,5,150.0,21.0
 S Rani,C Mutasa,T20I,10,6,0,1,0,7,60.0,6.0
 S Rani,DB Sharma,T20I,11,8,1,1,0,6,72.73,8.0
+S Rani,JM Kerr,T20I,16,13,0,2,0,10,81.25,13.0
 S Rani,M Kapp,T20I,13,3,0,0,0,11,23.08,3.0
 S Rani,P Vastrakar,T20I,17,9,2,2,0,14,52.94,4.5
+S Rani,RA Mair,T20I,12,12,0,1,1,8,100.0,12.0
 S Rani,Sadia Iqbal,T20I,11,10,0,2,0,7,90.91,10.0
 S Rani,Waheeda Akhtar,T20I,10,9,0,2,0,7,90.0,9.0
 S Raveendrakumar,Aarti Priya,T20I,11,4,0,0,0,8,36.36,4.0
@@ -114227,8 +114344,12 @@ SG Mangela,T Tshose,T20I,23,39,0,5,1,7,169.57,39.0
 SG Mangela,Z Bimenyimana,T20I,12,13,1,1,0,4,108.33,13.0
 SG Satghare,A Gardner,Test,15,1,0,0,0,14,6.67,1.0
 SG Satghare,A King,Test,15,3,1,0,0,12,20.0,3.0
+SG Satghare,C Wyngaard,Test,19,9,0,2,0,16,47.37,9.0
 SG Satghare,L Filer,Test,13,16,0,4,0,9,123.08,16.0
 SG Satghare,LK Hamilton,Test,11,4,0,1,0,10,36.36,4.0
+SG Satghare,M Kapp,Test,10,1,0,0,0,9,10.0,1.0
+SG Satghare,N Mlaba,Test,17,10,0,1,0,12,58.82,10.0
+SG Satghare,O Siyo,Test,11,7,0,1,0,7,63.64,7.0
 SG Satghare,S Ecclestone,Test,33,1,1,0,0,32,3.03,1.0
 SH Lawlor,AM Zepeda,T20I,12,8,0,1,0,7,66.67,8.0
 SH Lawlor,Alina Aslam,T20I,28,21,0,3,0,18,75.0,21.0
@@ -122013,6 +122134,7 @@ Shafali Verma,LMM Tahuhu,ODI,28,33,0,6,0,14,117.86,33.0
 Shafali Verma,LMM Tahuhu,T20I,11,11,0,2,0,6,100.0,11.0
 Shafali Verma,M Ayodhya,T20I,12,17,0,3,0,5,141.67,17.0
 Shafali Verma,M Gaur,T20I,12,16,0,3,0,5,133.33,16.0
+Shafali Verma,M Kapp,Test,15,9,2,1,0,10,60.0,4.5
 Shafali Verma,M Klaas,ODI,13,11,1,2,0,8,84.62,11.0
 Shafali Verma,M Klaas,Test,27,29,0,4,0,12,107.41,29.0
 Shafali Verma,M Madara,T20I,24,27,0,4,0,10,112.5,27.0
@@ -127244,7 +127366,7 @@ T Stubbs,Mominul Haque,Test,21,16,0,1,0,9,76.19,16.0
 T Stubbs,Mukesh Choudhary,IPL,10,15,1,1,1,3,150.0,15.0
 T Stubbs,Mukesh Kumar,Test,12,1,0,0,0,10,8.33,1.0
 T Stubbs,Mustafizur Rahman,ODI,25,39,0,2,2,6,156.0,39.0
-T Stubbs,Mustafizur Rahman,T20I,11,9,0,1,0,5,81.82,9.0
+T Stubbs,Mustafizur Rahman,T20I,13,10,1,1,0,6,76.92,10.0
 T Stubbs,NGRP Jayasuriya,Test,140,61,0,6,0,101,43.57,61.0
 T Stubbs,NM Lyon,Test,42,17,0,1,0,28,40.48,17.0
 T Stubbs,NT Ellis,ODI,20,12,0,0,0,10,60.0,12.0
@@ -130052,7 +130174,7 @@ TS Kamunhukamwe,N Thushara,T20I,11,18,0,1,1,4,163.64,18.0
 TS Kamunhukamwe,Shafiul Islam,ODI,12,10,0,2,0,8,83.33,10.0
 TS Omary,P Marange,T20I,10,7,0,1,0,7,70.0,7.0
 TS Rogers,AC Agar,BBL,14,18,0,0,2,6,128.57,18.0
-TS Rogers,JA Richardson,BBL,10,22,1,3,1,2,220.0,22.0
+TS Rogers,JA Richardson,BBL,11,23,1,3,1,2,209.09,23.0
 TS Rogers,MT Steketee,BBL,12,15,0,0,1,5,125.0,15.0
 TS Rogers,SA Abbott,BBL,10,10,0,1,0,4,100.0,10.0
 TS Rogers,XC Bartlett,BBL,10,10,1,1,0,4,100.0,10.0
@@ -135861,19 +135983,22 @@ W O'Rourke,JC Tongue,Test,20,6,0,1,0,18,30.0,6.0
 W O'Rourke,NGRP Jayasuriya,Test,28,2,1,0,0,26,7.14,2.0
 W O'Rourke,OE Robinson,Test,10,1,0,0,0,9,10.0,1.0
 W O'Rourke,S von Berg,Test,18,0,0,0,0,18,0.0,0.0
+W Smith,Kaleem Sana,ODI,12,9,0,1,0,7,75.0,9.0
 W Smith,N Peter,ODI,12,8,0,1,0,8,66.67,8.0
-W Sutherland,AC Agar,BBL,21,15,0,0,0,9,71.43,15.0
+W Smith,Sheel Patel,ODI,19,8,0,1,0,14,42.11,8.0
+W Smith,Zahid Shirzad,ODI,10,17,0,4,0,5,170.0,17.0
+W Sutherland,AC Agar,BBL,30,36,0,1,2,12,120.0,36.0
 W Sutherland,BCJ Cutting,BBL,11,17,0,0,2,5,154.55,17.0
 W Sutherland,BJ Dwarshuis,BBL,27,34,5,1,3,13,125.93,6.8
-W Sutherland,C Connolly,BBL,13,16,1,1,1,5,123.08,16.0
+W Sutherland,C Connolly,BBL,17,17,1,1,1,8,100.0,17.0
 W Sutherland,CJ Jordan,BBL,13,15,1,2,0,5,115.38,15.0
 W Sutherland,DR Sams,BBL,19,37,1,2,3,5,194.74,37.0
 W Sutherland,H Kerr,BBL,16,19,0,1,0,3,118.75,19.0
 W Sutherland,J Overton,BBL,11,29,0,2,3,3,263.64,29.0
-W Sutherland,JA Richardson,BBL,15,18,1,1,0,3,120.0,18.0
+W Sutherland,JA Richardson,BBL,21,23,2,2,0,7,109.52,11.5
 W Sutherland,JP Behrendorff,BBL,19,26,1,3,0,7,136.84,26.0
 W Sutherland,L Pope,BBL,12,11,1,1,0,5,91.67,11.0
-W Sutherland,LR Morris,BBL,10,15,0,0,1,4,150.0,15.0
+W Sutherland,LR Morris,BBL,14,21,0,1,1,5,150.0,21.0
 W Sutherland,M Kelly,BBL,11,21,0,1,1,2,190.91,21.0
 W Sutherland,NM Coulter-Nile,BBL,12,13,0,1,0,5,108.33,13.0
 W Sutherland,NT Ellis,BBL,31,51,1,5,2,10,164.52,51.0
@@ -138098,6 +138223,7 @@ YH Bhatia,A King,ODI,14,10,0,1,0,7,71.43,10.0
 YH Bhatia,A Sutherland,ODI,23,17,0,2,0,13,73.91,17.0
 YH Bhatia,A Sutherland,WPL,15,26,0,4,1,6,173.33,26.0
 YH Bhatia,AC Kerr,ODI,37,38,1,2,0,11,102.7,38.0
+YH Bhatia,C Wyngaard,Test,46,21,2,4,0,37,45.65,10.5
 YH Bhatia,CE Dean,ODI,22,17,2,3,0,14,77.27,8.5
 YH Bhatia,CE Dean,T20I,25,26,0,5,0,14,104.0,26.0
 YH Bhatia,CE Dean,Test,30,19,1,3,0,20,63.33,19.0
@@ -138133,6 +138259,7 @@ YH Bhatia,LK Bell,T20I,15,21,0,4,0,6,140.0,21.0
 YH Bhatia,LK Bell,Test,38,33,1,6,0,25,86.84,33.0
 YH Bhatia,LMM Tahuhu,ODI,43,21,2,1,1,31,48.84,10.5
 YH Bhatia,M Kapp,T20I,15,9,0,1,0,11,60.0,9.0
+YH Bhatia,M Kapp,Test,24,14,0,1,1,18,58.33,14.0
 YH Bhatia,M Kapp,WPL,39,42,3,8,0,22,107.69,14.0
 YH Bhatia,MK Villiers,Test,38,30,0,3,0,20,78.95,30.0
 YH Bhatia,ML Schutt,ODI,34,20,1,4,0,25,58.82,20.0
@@ -138140,9 +138267,11 @@ YH Bhatia,ML Schutt,WPL,13,13,0,2,0,7,100.0,13.0
 YH Bhatia,MM Penfold,ODI,15,11,0,2,0,10,73.33,11.0
 YH Bhatia,Marufa Akter,ODI,20,17,0,3,0,12,85.0,17.0
 YH Bhatia,Meghna Singh,WPL,10,20,0,4,0,2,200.0,20.0
+YH Bhatia,N Mlaba,Test,14,4,0,0,0,11,28.57,4.0
 YH Bhatia,NJ Carey,ODI,17,14,0,2,0,10,82.35,14.0
 YH Bhatia,Nahida Akter,ODI,16,6,0,0,0,10,37.5,6.0
 YH Bhatia,Nahida Akter,T20I,17,19,0,3,0,7,111.76,19.0
+YH Bhatia,O Siyo,Test,11,20,0,4,0,3,181.82,20.0
 YH Bhatia,OU Ranasinghe,ODI,10,5,1,1,0,8,50.0,5.0
 YH Bhatia,RA Mair,ODI,17,13,1,2,0,11,76.47,13.0
 YH Bhatia,RP Yadav,WPL,15,24,1,3,1,6,160.0,24.0
@@ -138307,7 +138436,8 @@ YS Samra,Ehsan Adil,ODI,23,15,0,1,0,15,65.22,15.0
 YS Samra,G Stewart,ODI,14,5,0,0,0,9,35.71,5.0
 YS Samra,HJ Manenti,ODI,19,9,0,0,0,10,47.37,9.0
 YS Samra,JDS Neesham,T20I,17,28,0,4,1,7,164.71,28.0
-YS Samra,JJ Smit,ODI,36,17,0,3,0,28,47.22,17.0
+YS Samra,JJ Smit,ODI,56,34,1,7,0,42,60.71,34.0
+YS Samra,JT Brassell,ODI,14,14,0,3,0,9,100.0,14.0
 YS Samra,JT Smuts,ODI,12,17,0,0,2,6,141.67,17.0
 YS Samra,Jasdeep Singh,ODI,10,3,0,0,0,7,30.0,3.0
 YS Samra,Jasdeep Singh,T20I,16,10,0,2,0,11,62.5,10.0
@@ -139701,6 +139831,7 @@ Z Khan,TG Southee,Test,37,41,2,5,2,25,110.81,20.5
 Z Khan,Tapash Baisya,Test,17,8,0,1,0,12,47.06,8.0
 Z Khan,VD Philander,Test,16,9,1,2,0,13,56.25,9.0
 Z Khan,WD Parnell,ODI,13,4,0,0,0,9,30.77,4.0
+Z Makadji,David Demba,T20I,10,6,0,1,0,7,60.0,6.0
 Z Shurentsetseg,B Ito-Davis,T20I,11,5,1,0,0,8,45.45,5.0
 Z de Bruyn,A Kumble,Test,91,30,0,3,0,73,32.97,30.0
 Z de Bruyn,Harbhajan Singh,Test,125,64,1,3,3,95,51.2,64.0
@@ -139801,6 +139932,7 @@ ZE Green,SM Sharif,ODI,39,21,0,3,0,26,53.85,21.0
 ZE Green,SN Netravalkar,ODI,45,18,1,2,0,33,40.0,18.0
 ZE Green,Shakeel Ahmed,ODI,31,8,0,0,0,24,25.81,8.0
 ZE Green,Shariz Ahmad,ODI,11,18,0,2,1,4,163.64,18.0
+ZE Green,Sheel Patel,ODI,14,4,1,0,0,10,28.57,4.0
 ZE Green,Sikandar Raza,T20I,34,35,3,2,0,10,102.94,11.67
 ZE Green,Simi Singh,T20I,12,8,1,1,0,7,66.67,8.0
 ZE Green,Sompal Kami,ODI,24,36,1,3,1,7,150.0,36.0
