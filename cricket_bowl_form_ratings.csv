@@ -31,6 +31,7 @@ A Davidson-Soler,T20I,2,5.48,47.0,5.27,40.67,91.3,Good
 A Dcosta,T20I,27,4.705,14.085,5.21,15.32,109.8,Good
 A Dercksen,ODI,8,6.77,40.125,6.35,30.71,85.2,Good
 A Dercksen,T20I,10,7.73,16.5,7.46,25.0,124.0,On Fire
+A Dercksen,Test,1,5.67,51.0,5.03,196.0,236.5,On Fire
 A Desai,T20I,5,6.21,11.8,6.96,16.0,123.8,On Fire
 A Dhabe,T20I,25,6.165,18.75,6.21,19.12,101.4,Good
 A Dhar,T20I,0,10.0,30.0,10.0,30.0,100.0,Good
@@ -191,15 +192,16 @@ AB Mengoumou,T20I,4,3.31,6.75,7.28,19.4,253.7,On Fire
 AB Sharma,T20I,0,24.0,4.0,24.0,4.0,100.0,Good
 AB Slebsager,T20I,6,7.73,35.9,7.62,32.4,94.4,Good
 ABY Smith,T20I,9,5.67,21.11,5.56,28.22,115.9,On Fire
-AC Agar,BBL,7,7.84,39.21,7.35,31.82,87.5,Good
+AC Agar,BBL,9,8.15,39.17,7.37,31.36,85.2,Good
 AC Brodin,T20I,0,7.73,76.0,7.62,99.0,114.4,On Fire
+AC Candler,Test,0,4.43,31.0,4.43,31.0,100.0,Good
 AC Dei Castelli,T20I,5,3.23,8.4,3.23,8.4,100.0,Good
 AC Douglas,T20I,2,6.9,34.5,6.24,13.14,64.3,Average
 AC Frame,T20I,0,7.43,26.0,7.43,26.0,100.0,Good
 AC Jayangani,ODI,24,4.8149999999999995,28.865000000000002,5.26,36.69,118.2,On Fire
 AC Jayangani,T20I,31,7.14,25.02,6.72,23.08,93.2,Good
 AC Kerr,ODI,30,4.795,28.384999999999998,4.69,29.42,100.7,Good
-AC Kerr,T20I,22,7.390000000000001,33.7,6.19,20.69,72.6,Average
+AC Kerr,T20I,22,7.375,34.325,6.19,20.92,72.4,Average
 AC Kerr,WPL,32,7.63,15.469999999999999,7.61,17.15,105.3,Good
 AC Septien,T20I,2,12.12,50.5,8.55,31.0,66.0,Average
 ACF Stokes,T20I,2,7.7,38.5,6.2,19.38,65.4,Average
@@ -257,7 +259,7 @@ AM Fernando,ODI,42,6.145,29.384999999999998,6.15,31.98,104.5,Good
 AM Fernando,Test,34,3.385,29.515,3.53,27.67,99.0,Good
 AM Ghazanfar,CPL,6,7.29,24.5,7.55,25.17,103.2,Good
 AM Ghazanfar,IPL,15,10.02,25.93,10.02,25.93,100.0,Good
-AM Hardie,BBL,12,8.795,30.5,8.37,26.26,90.6,Good
+AM Hardie,BBL,12,9.155000000000001,32.335,8.51,27.13,88.4,Good
 AM Hardie,ODI,3,6.1,42.67,5.52,39.2,91.2,Good
 AM Hardie,PSL,11,7.42,12.82,7.42,12.82,100.0,Good
 AM Hardie,T20I,5,9.120000000000001,27.0,8.6,26.0,95.3,Good
@@ -356,7 +358,7 @@ Abhinandan Singh,IPL,3,12.62,40.67,12.62,40.67,100.0,Good
 Abhishek Anand,T20I,1,3.125,6.5,2.6,13.0,141.6,On Fire
 Abhishek Sharma,IPL,0,10.16,80.5,9.02,50.0,75.4,Average
 Abhishek Sharma,T20I,9,8.835,20.0,8.63,26.0,113.8,On Fire
-Abhishesh Gautam,ODI,4,2.56,10.25,2.56,10.25,100.0,Good
+Abhishesh Gautam,ODI,7,2.35,8.71,2.35,8.71,100.0,Good
 Abid Ullah Shah,T20I,1,12.33,74.0,12.33,74.0,100.0,Good
 Abidullah Kotwa,T20I,1,12.67,38.0,12.67,38.0,100.0,Good
 Abraar Khan,T20I,1,5.0,10.0,5.0,10.0,100.0,Good
@@ -376,7 +378,7 @@ Adil Khan,T20I,4,10.190000000000001,20.375,7.91,18.67,84.6,Average
 Adil Latheef,T20I,1,7.14,44.0,7.14,44.0,100.0,Good
 Adnan Idrees,T20I,12,3.73,6.83,6.86,16.56,213.2,On Fire
 Adnan Shnwarei,T20I,0,7.67,23.0,7.67,23.0,100.0,Good
-Afia Ashima,T20I,0,7.0,7.0,7.0,7.0,100.0,Good
+Afia Ashima,T20I,1,6.0,24.0,6.0,24.0,100.0,Good
 Afida Afthab,T20I,10,4.654999999999999,23.0,4.84,22.45,100.8,Good
 Afif Hossain,ODI,0,8.0,8.0,6.27,38.67,280.9,On Fire
 Afsheen Ahmed,T20I,4,7.29,28.25,7.29,28.25,100.0,Good
@@ -543,7 +545,7 @@ B Balala,T20I,3,7.46,60.5,8.62,81.5,125.1,On Fire
 B Batbayr,T20I,0,11.08,24.0,11.08,24.0,100.0,Good
 B Biza,ODI,4,5.225,99.83500000000001,5.4,73.57,88.5,Good
 B Biza,T20I,22,6.880000000000001,25.435000000000002,7.27,22.97,98.0,Good
-B Doggett,BBL,3,9.84,80.5,8.5,30.59,62.2,Average
+B Doggett,BBL,5,9.19,49.165,8.49,29.96,76.7,Average
 B Doggett,Test,7,4.42,30.71,4.42,30.71,100.0,Good
 B Dugic,T20I,1,11.2,56.0,11.44,103.0,143.0,On Fire
 B Evans,ODI,20,5.609999999999999,37.39,5.8,29.67,91.4,Good
@@ -584,7 +586,7 @@ B Stanlake,T20I,0,11.5,46.0,7.96,21.85,58.4,Poor
 B Tamjidsuren,T20I,1,8.46,79.0,8.46,79.0,100.0,Good
 B Tlali,T20I,12,3.955,14.115,4.02,14.33,101.6,Good
 B Unenchtseceg,T20I,1,6.31,61.0,6.31,61.0,100.0,Good
-B Ward,ODI,7,6.55,22.14,6.33,31.0,118.3,On Fire
+B Ward,ODI,8,6.38,25.5,6.27,32.5,112.9,On Fire
 B Ward,T20I,9,6.42,28.145,5.58,13.9,68.2,Average
 B White,T20I,3,9.32,44.0,8.34,30.13,79.0,Average
 B van Zyl,T20I,10,5.04,12.6,5.04,12.6,100.0,Good
@@ -593,7 +595,7 @@ BA Carse,T20I,14,9.46,22.86,8.99,20.6,92.6,Good
 BA Carse,Test,31,4.545,48.629999999999995,3.83,30.19,73.2,Average
 BA Pai,T20I,1,4.67,28.0,6.64,26.93,119.2,On Fire
 BA Stokes,Test,42,3.19,25.34,3.29,30.98,112.7,On Fire
-BAD Manenti,BBL,3,6.715,29.835,7.32,33.09,110.0,Good
+BAD Manenti,BBL,3,6.8100000000000005,31.335,7.33,33.5,107.3,Good
 BAD Manenti,T20I,7,6.845000000000001,29.3,7.57,41.62,126.3,On Fire
 BADL Faunce,T20I,2,6.98,25.0,6.98,25.0,100.0,Good
 BC Fortuin,ODI,13,4.89,46.275,5.22,33.65,89.7,Good
@@ -604,7 +606,7 @@ BF Mailata,T20I,3,10.33,51.67,10.33,51.67,100.0,Good
 BFW de Leede,ODI,4,4.865,43.5,5.95,33.21,99.3,Good
 BFW de Leede,T20I,11,6.845,16.135,7.89,19.43,117.8,On Fire
 BG Illing,ODI,16,4.9,32.31,4.89,32.31,99.9,Good
-BG Illing,T20I,16,6.609999999999999,24.215,6.31,24.0,97.3,Good
+BG Illing,T20I,16,6.605,25.07,6.29,25.5,98.5,Good
 BG Lister,ODI,2,6.2,31.0,6.11,36.67,108.4,Good
 BG Lister,T20I,0,5.75,23.0,8.3,30.82,139.2,On Fire
 BJ Bennett,ODI,1,6.0,54.0,7.36,81.0,136.3,On Fire
@@ -630,7 +632,7 @@ BK Stroud,T20I,0,6.18,68.0,5.92,30.43,70.3,Average
 BL Couch,BBL,5,10.19,57.75,8.98,27.62,68.0,Average
 BM Halliday,ODI,1,5.02,82.0,5.5,36.12,76.8,Average
 BM Halliday,T20I,1,5.5,11.0,6.71,14.12,125.2,On Fire
-BM Scholtz,ODI,50,3.5549999999999997,20.59,3.45,20.47,98.2,Good
+BM Scholtz,ODI,50,3.56,21.439999999999998,3.46,20.77,97.0,Good
 BM Scholtz,T20I,14,7.295,34.645,6.34,21.36,74.3,Average
 BM Tickner,ODI,14,6.165,22.535,6.41,32.5,124.1,On Fire
 BM Tickner,T20I,2,9.5,19.0,9.33,27.33,121.0,On Fire
@@ -651,7 +653,7 @@ Baseer Khan,T20I,25,5.71,14.325,6.64,18.6,123.1,On Fire
 Basharat Hussain,T20I,1,9.45,104.0,9.45,104.0,100.0,Good
 Basil Hameed,ODI,3,5.4,81.0,4.37,26.09,56.6,Poor
 Basil Hameed,T20I,0,10.5,21.0,7.01,15.74,70.9,Average
-Basir Ahamad,ODI,2,5.37,51.5,4.62,43.5,85.2,Good
+Basir Ahamad,ODI,5,4.67,25.4,4.34,28.29,102.2,Good
 Bhargav Narasimha,T20I,7,6.62,15.14,6.59,16.0,102.6,Good
 Bilal Ahmad Mir,T20I,9,8.41,21.33,8.41,21.33,100.0,Good
 Bilal Hassun,ODI,4,6.72,30.25,6.72,30.25,100.0,Good
@@ -691,7 +693,7 @@ C Chilekwa,T20I,0,2.5,5.0,2.5,5.0,100.0,Good
 C Chukwuonye,T20I,11,4.47,7.18,4.4,7.87,104.0,Good
 C Cirino,T20I,1,7.41,18.5,7.16,37.0,148.3,On Fire
 C Cirlig,T20I,4,5.89,13.25,6.86,22.4,142.8,On Fire
-C Connolly,BBL,19,6.640000000000001,16.595,6.83,18.26,106.4,Good
+C Connolly,BBL,20,6.655,16.72,6.81,18.29,105.9,Good
 C Connolly,ODI,11,5.005000000000001,25.535,5.23,27.64,106.4,Good
 C Connolly,T20I,3,10.135,55.0,9.24,77.0,115.6,On Fire
 C Connolly,Test,1,4.215,38.0,4.22,76.0,150.1,On Fire
@@ -733,7 +735,7 @@ C Sakariya,IPL,0,13.0,39.0,8.53,31.9,73.7,Average
 C Shivakumar,T20I,0,10.29,72.0,10.29,72.0,100.0,Good
 C Sosa,T20I,8,4.135,15.9,4.56,16.25,106.2,Good
 C Sridev,T20I,6,9.395,24.665,8.81,23.5,94.5,Good
-C Stow,BBL,6,7.425,24.335,7.36,24.33,99.6,Good
+C Stow,BBL,7,7.515000000000001,23.835,7.45,24.29,100.5,Good
 C Sutthiruang,ODI,3,4.765,50.0,4.57,32.0,80.0,Average
 C Sutthiruang,T20I,18,5.045,18.295,4.51,16.75,90.5,Good
 C Tchale,T20I,6,8.69,42.0,8.69,42.0,100.0,Good
@@ -745,6 +747,7 @@ C Wickramasinghe,T20I,0,11.0,11.0,7.86,55.0,285.7,On Fire
 C Wijesinghe,T20I,12,4.220000000000001,10.5,3.94,9.08,89.9,Good
 C Wright,T20I,13,7.205,25.895,6.8,19.54,84.9,Average
 C Wyngaard,T20I,3,5.58,22.33,5.77,25.0,107.7,Good
+C Wyngaard,Test,6,3.18,18.67,3.18,18.67,100.0,Good
 C de Lange,ODI,0,6.6,22.0,4.18,39.36,121.1,On Fire
 C de Lange,T20I,43,6.01,19.875,5.41,18.62,91.9,Good
 CA Henry,ODI,1,5.28,102.5,5.05,40.38,67.5,Average
@@ -764,6 +767,7 @@ CE Dean,WPL,1,11.75,47.0,11.75,47.0,100.0,Good
 CE McConchie,PSL,0,10.83,83.0,10.83,83.0,100.0,Good
 CE McConchie,T20I,2,9.5,38.0,7.88,26.56,76.4,Average
 CG Campbell,T20I,0,14.0,42.0,14.0,42.0,100.0,Good
+CG Harrison,BBL,0,6.25,25.0,6.25,25.0,100.0,Good
 CH Stobo,BBL,1,6.5,13.0,6.5,13.0,100.0,Good
 CH van Koolwijk,T20I,1,9.850000000000001,45.0,8.05,49.0,95.3,Good
 CI Manidom,T20I,4,5.82,16.5,5.82,16.62,100.4,Good
@@ -805,7 +809,7 @@ CV Ranasinghe,T20I,3,7.81,41.67,7.81,41.67,100.0,Good
 CV Varun,IPL,28,8.219999999999999,27.63,7.69,24.73,91.5,Good
 CV Varun,ODI,10,4.73,19.0,4.73,19.0,100.0,Good
 CV Varun,T20I,56,8.285,19.395,7.76,17.73,92.5,Good
-CW Perchard,ODI,3,5.74,29.0,5.11,28.56,93.8,Good
+CW Perchard,ODI,3,5.45,33.0,5.04,29.89,91.5,Good
 CW Perchard,T20I,13,6.65,14.875,6.22,14.42,95.2,Good
 Cai Yuzhi,T20I,6,5.08,24.0,5.4,16.94,88.4,Good
 Camila Valdes,T20I,1,6.21,29.0,10.38,45.0,161.2,On Fire
@@ -910,7 +914,7 @@ DB Lakhani,T20I,2,9.27,17.0,9.27,17.0,100.0,Good
 DB Loic,T20I,7,6.23,15.57,6.26,18.44,109.5,Good
 DB Sharma,ODI,48,5.26,27.94,4.55,28.78,94.8,Good
 DB Sharma,T20I,53,6.76,16.475,6.2,18.2,101.1,Good
-DB Sharma,Test,5,3.1,22.6,2.37,19.0,80.3,Average
+DB Sharma,Test,9,2.38,25.22,2.27,20.31,88.0,Good
 DB Sharma,WPL,15,8.72,32.275,8.39,29.74,94.2,Good
 DC Drakes,CPL,4,11.39,52.0,10.21,35.94,79.4,Average
 DC Smith,T20I,1,7.890000000000001,66.0,7.53,33.06,72.8,Average
@@ -975,7 +979,7 @@ Damion Wint,T20I,1,10.0,40.0,10.0,40.0,100.0,Good
 Danaya Ilieva,T20I,3,8.94,24.33,8.94,24.33,100.0,Good
 Danish Aziz,PSL,0,10.0,10.0,10.97,53.0,319.8,On Fire
 Danyal Raja,T20I,8,9.29,40.375,8.8,30.26,84.8,Average
-David Demba,T20I,3,8.79,28.33,8.79,28.33,100.0,Good
+David Demba,T20I,6,7.5,16.67,7.5,16.67,100.0,Good
 Davion Codner,T20I,2,8.55,31.5,8.79,31.5,101.4,Good
 Dawood Ahmadzai,T20I,29,6.755,29.33,6.59,22.72,87.5,Good
 Dayal Joy,T20I,1,10.0,30.0,10.0,30.0,100.0,Good
@@ -989,7 +993,7 @@ Diana Baig,T20I,3,11.385000000000002,48.75,6.67,30.83,60.9,Average
 Dilini Ishara,T20I,0,5.0,5.0,5.0,5.0,100.0,Good
 Dilum Fernando,T20I,5,7.3,14.6,7.3,14.6,100.0,Good
 Disha Biswas,ODI,1,8.0,40.0,8.0,40.0,100.0,Good
-Disha Biswas,T20I,3,7.58,40.0,7.58,40.0,100.0,Good
+Disha Biswas,T20I,3,7.91,47.0,7.91,47.0,100.0,Good
 Disna Jayasooriya,T20I,2,8.0,22.0,8.0,22.0,100.0,Good
 Divya Kandpal,T20I,2,7.98,24.25,7.97,40.5,133.4,On Fire
 Dok Da Nit,T20I,2,6.33,29.0,6.33,29.0,100.0,Good
@@ -1025,6 +1029,7 @@ E Malinga,T20I,16,9.559999999999999,32.525000000000006,9.77,32.88,101.6,Good
 E Mapisa,T20I,1,7.0,14.0,7.0,14.0,100.0,Good
 E Marx,ODI,1,5.0,80.0,5.34,42.71,80.1,Average
 E Marx,T20I,7,5.75,16.43,7.24,26.75,144.4,On Fire
+E Marx,Test,0,2.71,14.0,2.71,14.0,100.0,Good
 E Masuku,ODI,3,6.425000000000001,33.75,6.44,34.33,101.0,Good
 E Mathew,T20I,1,12.5,75.0,7.95,26.67,49.6,Poor
 E Millington,T20I,3,5.13,25.67,6.06,36.33,129.8,On Fire
@@ -1079,7 +1084,7 @@ Eva Somsel Yangzom,T20I,0,10.0,10.0,10.0,20.0,150.0,On Fire
 Ezgi Nur Kilic,T20I,18,3.8950000000000005,7.92,4.99,11.33,135.6,On Fire
 F Banunaek,T20I,44,6.775,32.265,6.71,22.64,84.6,Average
 F Bulpitt,T20I,1,6.9,23.0,6.9,23.0,100.0,Good
-F Campbell,T20I,0,10.0,30.0,10.0,30.0,100.0,Good
+F Campbell,T20I,2,7.33,22.0,7.33,22.0,100.0,Good
 F Chenda,T20I,0,13.0,13.0,13.0,13.0,100.0,Good
 F Chipare,ODI,6,5.234999999999999,42.0,4.85,37.44,90.9,Good
 F Chipare,T20I,6,8.055,66.8,7.3,39.69,75.0,Average
@@ -1275,7 +1280,7 @@ H Agarwal,T20I,0,9.5,19.0,5.85,21.53,87.4,Good
 H Aggarwal,T20I,4,7.43,26.0,7.43,26.0,100.0,Good
 H Beresford-Peirse,T20I,1,8.67,26.0,8.67,26.0,100.0,Good
 H Bharadwaj,T20I,2,8.95,42.5,5.85,15.95,51.4,Poor
-H Carlyon,ODI,2,2.7,27.0,3.9,48.75,162.5,On Fire
+H Carlyon,ODI,3,2.6,26.0,3.65,43.8,154.4,On Fire
 H Carlyon,T20I,9,6.535,13.25,5.94,16.39,107.3,Good
 H Celik,T20I,19,4.715,9.665,4.67,9.95,101.0,Good
 H Chamto,T20I,5,4.565,57.9,4.56,30.75,76.5,Average
@@ -1317,7 +1322,7 @@ H Sawaneh,T20I,0,13.5,27.0,6.0,42.0,100.0,Good
 H Shreya,T20I,11,5.73,10.59,4.33,7.55,73.4,Average
 H Singh,T20I,0,10.0,10.0,11.0,44.0,275.0,On Fire
 H Ssenyondo,T20I,6,4.77,15.5,5.32,14.17,101.5,Good
-H Thaker,ODI,12,4.795,53.835,4.4,36.85,80.1,Average
+H Thaker,ODI,12,4.800000000000001,54.165,4.4,37.03,80.0,Average
 H Thaker,T20I,10,5.62,19.5,6.07,18.95,102.6,Good
 H Venkataram,T20I,27,7.21,18.48,7.31,17.96,99.3,Good
 HA Daluwatta,T20I,0,8.73,32.0,10.0,70.0,166.6,On Fire
@@ -1596,7 +1601,7 @@ J Sasi Rekha,T20I,5,4.67,14.0,4.67,14.0,100.0,Good
 J Singye,T20I,3,6.4,32.0,6.75,28.67,97.5,Good
 J Solomon,T20I,1,8.09,89.0,8.09,89.0,100.0,Good
 J Stanigze,T20I,4,7.27,20.0,7.38,20.5,102.0,Good
-J Sumerauer,ODI,5,4.55,20.0,4.94,21.64,108.4,Good
+J Sumerauer,ODI,6,4.59,22.17,4.92,22.4,104.1,Good
 J Sumerauer,T20I,12,8.25,66.82,7.57,22.92,63.0,Average
 J Thirukkumaran,T20I,4,5.23,17.0,5.23,17.0,100.0,Good
 J Thomas,T20I,4,9.1,22.75,7.76,26.4,100.7,Good
@@ -1618,11 +1623,11 @@ JA Duffy,T20I,48,9.07,25.119999999999997,8.21,20.62,86.3,Good
 JA Duffy,Test,28,3.325,55.805,2.89,24.75,65.6,Average
 JA Fitzgerald,T20I,0,12.14,87.0,10.13,59.44,75.9,Average
 JA Miranda,T20I,2,3.04,17.0,5.41,41.0,209.6,On Fire
-JA Richardson,BBL,13,9.395,30.735,7.83,20.72,75.4,Average
+JA Richardson,BBL,14,9.36,31.380000000000003,7.83,20.82,75.0,Average
 JA Richardson,Test,2,2.95,15.0,2.73,21.0,116.3,On Fire
 JA Warrican,CPL,4,8.92,53.5,8.97,49.33,96.4,Good
 JA Warrican,Test,46,2.67,20.285,2.96,27.33,122.8,On Fire
-JAD Lawrenson,ODI,0,3.65,73.0,3.65,73.0,100.0,Good
+JAD Lawrenson,ODI,2,3.56,44.5,3.56,44.5,100.0,Good
 JAM Henri,T20I,10,8.25,26.375,8.05,26.4,98.8,Good
 JAN Ngono,T20I,1,5.5,22.0,6.2,25.2,113.6,On Fire
 JB Abega,T20I,9,5.78,11.78,7.01,17.64,135.5,On Fire
@@ -1673,7 +1678,7 @@ JJ Davidson,T20I,9,7.92,17.15,7.94,18.67,104.6,Good
 JJ Griffin,T20I,0,13.0,13.0,13.0,13.0,100.0,Good
 JJ Huo,T20I,8,7.16,28.165,6.92,17.04,78.6,Average
 JJ Pollard,CPL,4,7.61,30.75,7.61,30.75,100.0,Good
-JJ Smit,ODI,50,4.26,20.564999999999998,4.2,21.45,101.4,Good
+JJ Smit,ODI,51,4.27,20.915,4.21,21.72,101.2,Good
 JJ Smit,T20I,32,7.720000000000001,19.66,7.02,17.4,89.7,Good
 JKC Claxton,ODI,1,8.59,113.0,8.64,226.0,150.3,On Fire
 JKC Claxton,T20I,21,7.68,20.545,7.84,19.05,97.4,Good
@@ -1687,13 +1692,14 @@ JM Coles,T20I,0,9.11,82.0,9.11,82.0,100.0,Good
 JM Iradukunda,T20I,14,7.355,27.545,7.72,30.71,108.2,Good
 JM James,CPL,12,8.42,12.75,7.88,15.29,106.8,Good
 JM Kerr,ODI,22,4.54,28.3,4.41,25.71,94.0,Good
-JM Kerr,T20I,27,7.539999999999999,26.085,6.72,29.13,100.4,Good
+JM Kerr,T20I,29,7.4399999999999995,25.509999999999998,6.65,28.19,99.9,Good
 JM Polarouthu,T20I,0,13.85,30.0,13.85,30.0,100.0,Good
 JM Vujinovich,T20I,2,7.5,15.0,6.7,19.18,108.6,Good
 JM Willathgamuwa,ODI,1,5.0,35.0,4.39,24.5,78.9,Average
 JM Willathgamuwa,T20I,0,12.0,12.0,7.29,96.0,430.4,On Fire
 JMJ Lynn,T20I,3,5.5,7.33,5.5,7.33,100.0,Good
 JN Kalita,ODI,1,4.42,84.0,4.42,84.0,100.0,Good
+JN Kalita,Test,2,2.63,42.5,2.63,42.5,100.0,Good
 JN Kalita,WPL,0,10.5,21.0,8.09,58.0,176.6,On Fire
 JN Loftie-Eaton,ODI,18,5.42,32.975,5.54,28.21,93.9,Good
 JN Loftie-Eaton,T20I,15,7.62,17.42,7.71,21.89,113.4,On Fire
@@ -1729,7 +1735,7 @@ JS Louis,CPL,5,8.81,18.2,9.58,31.75,141.6,On Fire
 JS Ndanu,T20I,2,5.2,35.5,5.92,31.86,101.8,Good
 JS Paris,BBL,19,7.32,14.454999999999998,8.58,29.08,159.2,On Fire
 JS Pooranakaran,T20I,1,7.53,54.0,6.55,30.38,71.6,Average
-JT Brassell,ODI,40,5.949999999999999,25.335,5.37,28.0,100.4,Good
+JT Brassell,ODI,42,6.0,25.525,5.44,28.23,100.6,Good
 JT Brassell,T20I,17,7.6850000000000005,25.235,8.9,32.52,122.3,On Fire
 JT Manase,T20I,0,7.67,23.0,7.67,23.0,100.0,Good
 JT Pooranakaran,T20I,1,13.92,58.0,11.52,119.0,144.0,On Fire
@@ -1779,7 +1785,7 @@ Junaid Siddique,T20I,28,8.195,17.055,7.85,20.42,107.8,Good
 K Amuge,T20I,27,4.31,10.11,4.31,10.11,100.0,Good
 K Anjali Sarvani,WPL,1,13.33,40.0,9.29,46.43,92.9,Good
 K Babu,T20I,4,9.24,39.25,9.24,39.25,100.0,Good
-K Bhurtel,ODI,4,5.41,89.83500000000001,5.12,33.31,65.9,Average
+K Bhurtel,ODI,4,5.38,93.33500000000001,5.12,34.62,66.1,Average
 K Bhurtel,T20I,12,8.11,69.32,7.11,16.67,55.9,Poor
 K Boniface,T20I,5,7.984999999999999,31.625,7.68,30.2,95.8,Good
 K Brock-Nielsen,T20I,1,9.79,62.0,8.77,57.0,90.8,Good
@@ -1798,7 +1804,7 @@ K Gore,CPL,0,17.68,25.0,15.79,50.0,144.7,On Fire
 K Gore,T20I,0,7.67,23.0,5.38,12.9,63.1,Average
 K Goud,ODI,30,5.325,25.09,5.59,26.97,106.2,Good
 K Goud,T20I,14,7.05,39.96,7.03,35.64,94.5,Good
-K Goud,Test,9,3.25,18.11,3.25,18.11,100.0,Good
+K Goud,Test,10,3.29,27.7,3.29,27.7,100.0,Good
 K Goud,WPL,9,8.755,48.5,8.75,43.89,95.2,Good
 K Hinds,T20I,11,7.2,22.91,5.63,17.69,77.7,Average
 K Inakale,T20I,8,6.12,41.5,6.41,31.0,89.7,Good
@@ -1957,7 +1963,7 @@ KW Richardson,BBL,4,9.53,35.75,7.9,23.68,74.6,Average
 KY Chan,T20I,53,4.46,13.485,4.64,11.52,94.7,Good
 KY Wilfried,T20I,2,11.3,65.0,11.95,51.4,92.4,Good
 Kabir Berlia,T20I,8,8.4,20.12,8.4,20.12,100.0,Good
-Kaleem Sana,ODI,35,4.765000000000001,23.869999999999997,4.49,22.83,94.9,Good
+Kaleem Sana,ODI,35,4.8100000000000005,25.34,4.53,23.72,93.9,Good
 Kaleem Sana,T20I,26,6.725,38.22,6.1,14.47,64.3,Average
 Kalpesh Ahir,T20I,0,10.0,5.0,10.0,5.0,100.0,Good
 Kamal Raiz,T20I,2,4.11,6.5,4.11,6.5,100.0,Good
@@ -1967,7 +1973,7 @@ Kamran Ghulam,PSL,0,7.0,7.0,8.6,86.0,675.7,On Fire
 Kamran Ghulam,Test,0,5.05,16.0,5.05,16.0,100.0,Good
 Kamran Wahid,T20I,10,8.395,17.5,8.72,19.75,108.4,Good
 Kanchan Rana,T20I,5,7.555,36.875,6.0,28.14,77.9,Average
-Karan KC,ODI,35,4.89,27.32,5.02,25.81,98.6,Good
+Karan KC,ODI,35,4.9,27.560000000000002,5.02,25.91,98.2,Good
 Karan KC,T20I,15,8.04,27.03,7.76,20.34,85.9,Good
 Karan Singh,T20I,4,7.38,44.25,7.38,44.25,100.0,Good
 Karanbir Singh,T20I,24,8.915000000000001,17.735,8.51,17.18,96.2,Good
@@ -2071,7 +2077,7 @@ L Piety,T20I,9,4.495,8.105,4.45,10.0,111.2,On Fire
 L Polaki,T20I,4,6.53,24.5,6.53,24.5,100.0,Good
 L Pope,BBL,23,8.48,19.630000000000003,8.38,22.16,105.9,Good
 L Qiao,T20I,6,5.21,14.5,3.59,9.17,66.1,Average
-L Sanogo,T20I,3,9.0,9.0,7.59,21.5,161.6,On Fire
+L Sanogo,T20I,5,6.43,9.0,7.0,18.38,156.5,On Fire
 L Scott,BBL,5,7.86,21.25,9.54,31.57,135.0,On Fire
 L Scott,ODI,2,7.12,28.5,7.12,28.5,100.0,Good
 L Shafeeg,T20I,2,9.49,34.0,8.3,29.53,87.2,Good
@@ -2131,11 +2137,11 @@ LM Gabriel,T20I,0,12.0,26.0,8.75,124.0,274.9,On Fire
 LMM Tahuhu,ODI,10,4.62,15.7,4.69,26.78,136.0,On Fire
 LMM Tahuhu,T20I,7,8.925,26.2,6.71,20.8,77.3,Average
 LN Oluoch,T20I,19,8.620000000000001,31.29,7.16,20.89,74.9,Average
-LN Rajbanshi,ODI,37,4.220000000000001,33.875,3.98,23.34,81.6,Average
+LN Rajbanshi,ODI,38,4.225,34.195,3.99,23.56,81.7,Average
 LN Rajbanshi,T20I,16,12.875,18.78,6.56,21.97,84.0,Average
 LN Saishiv,ODI,0,7.0,14.0,7.0,14.0,100.0,Good
 LR Gaonkar,T20I,0,11.0,22.0,7.17,43.0,130.3,On Fire
-LR Morris,BBL,10,8.88,14.2,8.2,22.95,127.0,On Fire
+LR Morris,BBL,12,7.44,13.1,8.12,22.43,140.2,On Fire
 LS Barkania,T20I,17,4.58,14.19,4.88,11.79,94.8,Good
 LS Livingstone,IPL,2,8.44,38.0,9.02,36.08,100.9,Good
 LS Livingstone,ODI,2,6.13,92.5,6.29,41.86,73.9,Average
@@ -2195,8 +2201,9 @@ M Elikana,T20I,2,1.89,3.0,1.89,3.0,100.0,Good
 M Erdenebat,T20I,1,10.62,23.0,10.62,23.0,100.0,Good
 M Fumba,T20I,0,8.8,22.0,8.8,22.0,100.0,Good
 M Gogev,T20I,9,10.02,48.45,9.45,51.33,100.1,Good
-M Heingo,ODI,12,6.04,34.5,6.04,34.5,100.0,Good
+M Heingo,ODI,12,5.83,37.17,5.83,37.17,100.0,Good
 M Heingo,T20I,12,9.85,23.95,9.16,29.25,107.6,Good
+M Hennig,BBL,1,14.0,42.0,14.0,42.0,100.0,Good
 M Hill,T20I,4,6.36,13.25,4.96,17.09,103.5,Good
 M Holmes,T20I,1,5.69,37.0,5.69,37.0,100.0,Good
 M Hundal,T20I,9,5.865,18.25,5.56,12.74,82.3,Average
@@ -2207,11 +2214,12 @@ M Jansen,T20I,16,9.92,30.634999999999998,8.87,31.86,96.7,Good
 M Jansen,Test,39,2.83,22.14,3.18,21.24,104.2,Good
 M Jele,T20I,5,9.665,29.0,8.32,24.29,84.9,Average
 M Jevdjenovic,T20I,1,7.625,54.5,6.51,46.67,85.5,Good
-M Jobarteh,T20I,2,7.77,61.5,9.32,46.0,97.4,Good
+M Jobarteh,T20I,2,7.63,68.0,9.18,47.62,95.2,Good
 M Kachingo,T20I,3,6.96,38.67,6.96,38.67,100.0,Good
 M Kaitaranta,T20I,0,5.0,10.0,5.0,10.0,100.0,Good
 M Kapp,ODI,17,4.25,20.53,4.02,23.88,105.5,Good
 M Kapp,T20I,13,5.605,19.64,5.61,20.89,103.2,Good
+M Kapp,Test,2,3.0,31.5,2.34,41.67,105.1,Good
 M Kapp,WPL,18,6.01,23.175,6.01,21.16,95.7,Good
 M Kasselman,T20I,0,3.5,7.0,6.0,18.0,214.3,On Fire
 M Kaswan,T20I,6,4.095,13.4,4.62,15.0,112.4,On Fire
@@ -2350,11 +2358,12 @@ ME Bessala,T20I,1,6.0,42.0,7.46,97.0,177.6,On Fire
 MFD Douma,T20I,9,4.3,15.78,4.35,15.3,99.1,Good
 MFI Assuncao,T20I,6,6.82,12.5,7.92,15.83,121.4,On Fire
 MFW Ara,T20I,2,5.87,44.0,5.87,44.0,100.0,Good
+MG Bracewell,BBL,0,9.67,29.0,9.67,29.0,100.0,Good
 MG Bracewell,ODI,27,4.65,33.29,4.88,34.72,104.6,Good
 MG Bracewell,PSL,11,9.77,39.235,9.77,39.09,99.8,Good
 MG Bracewell,T20I,9,10.465,57.144999999999996,7.85,23.95,58.5,Poor
 MG Bracewell,Test,1,2.64,195.0,3.6,47.92,80.5,Average
-MG Erasmus,ODI,24,5.395,31.174999999999997,4.7,27.96,88.4,Good
+MG Erasmus,ODI,25,5.415,30.415,4.72,27.91,89.5,Good
 MG Erasmus,T20I,17,7.65,28.785,6.12,16.31,68.3,Average
 MG Maceira,ODI,1,6.17,37.0,6.17,37.0,100.0,Good
 MG Maceira,T20I,2,7.67,11.5,7.67,11.5,100.0,Good
@@ -2398,7 +2407,7 @@ MK Hollard,T20I,6,6.61,9.0,6.61,9.0,100.0,Good
 MK Thakur,T20I,12,5.345,15.815,5.93,18.65,114.4,On Fire
 MK Villiers,ODI,6,4.35,16.67,4.71,19.89,113.8,On Fire
 MK Villiers,Test,2,4.03,60.5,4.03,60.5,100.0,Good
-ML Bojang,T20I,0,9.87,51.0,6.05,42.67,72.5,Average
+ML Bojang,T20I,1,7.8,65.0,5.84,35.5,64.7,Average
 ML Castillo,T20I,6,3.78,5.67,5.72,10.9,171.8,On Fire
 ML Green,ODI,1,4.33,26.0,5.73,107.0,271.9,On Fire
 ML Green,T20I,1,4.0,8.0,5.43,19.0,186.6,On Fire
@@ -2485,6 +2494,7 @@ Maiwand Momand,T20I,4,7.5,22.5,7.5,22.5,100.0,Good
 Malyun Hassan,T20I,3,3.845,10.5,4.19,12.33,113.2,On Fire
 Malyun Yusuf,T20I,13,4.3,9.64,4.11,9.23,95.7,Good
 Manpreet Singh,T20I,16,5.84,28.31,6.99,24.62,103.3,Good
+Mansa,T20I,4,2.0,1.5,2.0,1.5,100.0,Good
 Mansi Parmar,T20I,1,7.03,34.0,7.03,34.0,100.0,Good
 Mansoor Shah,T20I,10,9.115,55.555,9.0,21.6,68.8,Average
 Marcelle Hanekom,T20I,3,10.16,43.835,9.41,57.0,111.3,On Fire
@@ -2656,7 +2666,7 @@ Mustafa Omer,T20I,0,9.33,28.0,9.33,28.0,100.0,Good
 Mustafizur Rahman,IPL,4,7.91,21.75,8.09,28.45,116.5,On Fire
 Mustafizur Rahman,ODI,27,5.390000000000001,36.425,5.22,26.64,85.0,Average
 Mustafizur Rahman,PSL,6,7.11,20.33,7.14,24.4,110.2,On Fire
-Mustafizur Rahman,T20I,27,8.335,22.84,7.36,20.72,89.5,Good
+Mustafizur Rahman,T20I,28,8.49,24.505,7.4,20.9,86.2,Good
 Mustakim Aslam,T20I,1,8.11,73.0,8.11,73.0,100.0,Good
 Muzahir Raza,T20I,2,6.0,12.0,8.63,20.5,157.3,On Fire
 Myat Thu Aung,T20I,2,5.0,2.5,9.33,9.33,279.9,On Fire
@@ -2691,6 +2701,7 @@ N Master,T20I,10,5.86,8.6,6.21,10.55,114.3,On Fire
 N McAndrew,BBL,16,11.34,23.71,8.95,30.22,103.2,Good
 N Mlaba,ODI,41,5.335,37.769999999999996,4.93,33.06,90.0,Good
 N Mlaba,T20I,29,6.13,18.47,6.38,22.59,113.2,On Fire
+N Mlaba,Test,4,3.61,32.0,3.75,36.12,108.4,Good
 N Mokoena,ODI,4,4.97,32.75,4.97,32.75,100.0,Good
 N Mokoena,T20I,5,10.07,28.2,10.07,28.2,100.0,Good
 N Navaika,T20I,21,5.8,19.455,5.35,13.86,81.7,Average
@@ -2707,6 +2718,7 @@ N Salekar,T20I,2,7.06,56.5,7.03,26.7,73.4,Average
 N Senamontree,T20I,54,5.145,10.925,5.29,12.61,109.1,Good
 N Shangase,ODI,9,6.0600000000000005,25.43,5.56,45.6,135.5,On Fire
 N Shangase,T20I,1,6.625,23.5,7.05,14.47,84.0,Average
+N Shangase,Test,0,4.4,22.0,4.4,22.0,100.0,Good
 N Shree Charani,ODI,32,5.67,32.105,5.47,34.09,101.3,Good
 N Shree Charani,T20I,64,6.68,14.99,6.18,12.72,88.7,Good
 N Shree Charani,Test,0,3.88,66.0,3.88,66.0,100.0,Good
@@ -2738,7 +2750,7 @@ NG Smith,Test,31,2.675,21.015,3.73,26.95,133.8,On Fire
 NGRP Jayasuriya,Test,28,3.11,44.285,3.2,33.05,88.8,Good
 NH Berejo,T20I,8,5.32,11.75,4.7,11.82,94.5,Good
 NH Patel,ODI,5,3.79,31.8,3.79,31.8,100.0,Good
-NH Patel,T20I,15,5.81,18.6,5.81,18.6,100.0,Good
+NH Patel,T20I,17,5.77,17.65,5.77,17.65,100.0,Good
 NIAF Paynter,T20I,2,3.6,7.5,3.6,7.5,100.0,Good
 NJ Amongin,T20I,6,3.26,11.5,3.26,11.5,100.0,Good
 NJ Carey,ODI,4,5.58,33.5,4.26,31.45,85.1,Good
@@ -2796,7 +2808,7 @@ Nahid Rana,PSL,9,5.39,10.89,5.39,10.89,100.0,Good
 Nahid Rana,T20I,8,9.925,20.585,9.19,18.38,90.9,Good
 Nahid Rana,Test,18,4.529999999999999,40.644999999999996,4.53,36.84,95.3,Good
 Nahida Akter,ODI,22,4.365,26.884999999999998,4.02,24.41,91.4,Good
-Nahida Akter,T20I,26,6.71,19.88,6.04,17.74,89.6,Good
+Nahida Akter,T20I,26,6.73,20.96,6.05,17.97,87.8,Good
 Naina Saju,T20I,11,5.369999999999999,14.185,5.24,14.36,99.4,Good
 Najjam Shahzad,T20I,1,8.5,34.0,7.02,22.0,73.6,Average
 Najwa Akram,T20I,2,9.785,56.0,9.6,56.0,99.1,Good
@@ -2812,7 +2824,7 @@ Nashra Sandhu,ODI,33,4.640000000000001,25.48,4.46,27.58,102.2,Good
 Nashra Sandhu,T20I,37,5.8149999999999995,42.78,5.7,20.8,73.3,Average
 Nasrulla Rana,T20I,25,7.525,21.66,7.88,22.31,103.9,Good
 Nasum Ahmed,ODI,5,3.06,9.8,4.54,36.39,259.8,On Fire
-Nasum Ahmed,T20I,13,7.8999999999999995,32.15,7.71,26.95,90.7,Good
+Nasum Ahmed,T20I,15,7.605,29.035,7.64,26.18,95.3,Good
 Natalia Pervaiz,ODI,0,9.665,16.0,6.86,48.0,185.5,On Fire
 Natalia Pervaiz,T20I,3,9.0,9.5,7.32,18.5,138.0,On Fire
 Natalie Clarke,T20I,0,6.42,24.0,6.4,48.0,149.8,On Fire
@@ -2890,6 +2902,7 @@ O Qudratov,T20I,3,12.32,13.0,12.32,13.0,100.0,Good
 O Ranedoumoun,T20I,11,4.62,14.64,5.0,18.54,117.4,On Fire
 O Sam Arthur,T20I,4,8.5,35.75,8.76,35.75,101.5,Good
 O Shields,Test,5,4.16,35.2,4.16,35.2,100.0,Good
+O Siyo,Test,1,4.64,75.0,4.64,75.0,100.0,Good
 O Thomas,CPL,2,12.21,58.0,9.14,25.66,59.5,Poor
 OC McCoy,CPL,14,9.33,28.455,8.71,26.51,93.3,Good
 OC McCoy,T20I,0,9.25,37.0,8.75,24.24,80.1,Average
@@ -3085,7 +3098,7 @@ R MacDonald-Gay,Test,1,3.63,69.0,3.74,43.67,83.2,Average
 R Mangal,T20I,5,7.93,22.2,8.52,19.88,98.5,Good
 R Mazumder,T20I,0,14.0,14.0,10.0,20.0,107.1,Good
 R Mondol,ODI,3,5.2,17.33,5.2,17.33,100.0,Good
-R Mondol,T20I,0,10.3,103.0,9.59,40.75,66.3,Average
+R Mondol,T20I,0,11.14,156.0,10.29,54.0,63.5,Average
 R Musamali,T20I,3,4.66,17.33,5.59,22.45,124.8,On Fire
 R Ngarava,ODI,16,5.27,19.065,5.33,29.48,127.9,On Fire
 R Ngarava,T20I,45,8.395,17.41,7.25,19.89,100.3,Good
@@ -3132,7 +3145,7 @@ RA Jadeja,IPL,20,8.440000000000001,30.049999999999997,7.7,30.36,96.1,Good
 RA Jadeja,ODI,14,5.455,84.21000000000001,4.91,37.41,67.2,Average
 RA Jadeja,Test,33,2.875,35.790000000000006,2.58,25.64,80.7,Average
 RA Mair,ODI,18,5.234999999999999,29.805,5.21,37.87,113.3,On Fire
-RA Mair,T20I,5,8.02,101.375,6.71,34.8,59.0,Poor
+RA Mair,T20I,7,7.94,86.83500000000001,6.66,33.22,61.1,Average
 RA Tappin,T20I,0,9.5,19.0,9.5,19.0,100.0,Good
 RC Belbashi,T20I,25,5.555,34.925,4.37,15.89,62.1,Average
 RD Atangana,T20I,9,3.57,7.67,4.22,10.64,128.5,On Fire
@@ -3150,7 +3163,7 @@ RJ Gleeson,PSL,12,7.06,18.83,7.06,18.83,100.0,Good
 RJ Hatchman,T20I,0,15.69,68.0,11.85,77.8,95.0,Good
 RJW Topley,BBL,5,10.23,26.6,8.91,25.57,91.6,Good
 RJW Topley,IPL,0,13.33,40.0,11.1,44.4,97.1,Good
-RK Paudel,ODI,7,4.26,34.57,4.21,28.18,90.2,Good
+RK Paudel,ODI,7,4.19,37.57,4.18,29.41,89.0,Good
 RK Paudel,T20I,5,6.265000000000001,18.25,6.55,18.64,103.3,Good
 RK Raval,T20I,0,9.0,9.0,9.0,9.0,100.0,Good
 RK Singh,T20I,1,9.6,16.0,7.12,6.33,56.9,Poor
@@ -3164,6 +3177,7 @@ RM D'Souza,T20I,0,15.0,15.0,15.0,15.0,100.0,Good
 RM Dorji,T20I,6,9.3,32.25,8.44,31.13,93.6,Good
 RM Koda,T20I,16,7.76,35.0,6.68,26.74,81.2,Average
 RM Magare,T20I,3,8.65,45.165,8.83,53.0,109.7,Good
+RM Sheillani,T20I,0,11.0,11.0,11.0,11.0,100.0,Good
 RMAM Avery,T20I,13,5.205,11.04,5.06,10.81,97.6,Good
 RMMP Rathnayake,ODI,0,7.7,32.0,5.82,64.0,137.8,On Fire
 RMMP Rathnayake,Test,15,2.29,26.125,3.04,31.56,126.8,On Fire
@@ -3197,7 +3211,7 @@ RV Nascimento,T20I,7,6.88,20.715,6.04,20.86,94.2,Good
 Raaz Mohammad,T20I,2,9.29,32.5,6.6,16.74,61.3,Average
 Rabbjyot Rajput,T20I,7,5.24,25.05,4.97,20.5,88.3,Good
 Rabeya Khan,ODI,18,4.635,52.905,4.05,31.51,73.5,Average
-Rabeya Khan,T20I,27,6.255,23.645000000000003,5.65,19.56,86.5,Good
+Rabeya Khan,T20I,28,6.34,23.855,5.73,19.79,86.7,Good
 Rabia Mushtaq,T20I,4,7.18,18.25,7.18,18.25,100.0,Good
 Rafiulah Alokozai,T20I,2,9.41,58.0,9.41,58.0,100.0,Good
 Raghav Dhawan,ODI,1,3.25,13.0,3.25,13.0,100.0,Good
@@ -3245,12 +3259,12 @@ Riazat Ali Shah,T20I,8,6.72,19.415,6.83,20.85,104.5,Good
 Rishad Hossain,BBL,15,7.8149999999999995,21.119999999999997,7.82,20.87,99.4,Good
 Rishad Hossain,ODI,24,5.289999999999999,25.345000000000002,5.57,28.79,109.4,Good
 Rishad Hossain,PSL,15,10.2,47.365,9.97,25.27,75.5,Average
-Rishad Hossain,T20I,36,9.005,26.240000000000002,8.36,22.87,90.0,Good
+Rishad Hossain,T20I,36,8.83,27.54,8.32,23.24,89.3,Good
 Rithika Rajesh,T20I,4,6.07,22.75,6.07,22.75,100.0,Good
 Rithika Sriram,T20I,2,6.45,36.0,6.45,36.0,100.0,Good
 Ritik Tomar,T20I,2,9.89,30.5,8.91,36.78,105.3,Good
 Ritu Moni,ODI,6,5.154999999999999,68.875,4.85,41.37,77.1,Average
-Ritu Moni,T20I,25,6.58,20.8,6.0,19.92,93.5,Good
+Ritu Moni,T20I,26,6.73,21.5,6.08,20.28,92.3,Good
 Riya Pradhan,T20I,8,5.045,17.215,5.76,18.12,109.7,Good
 Riya Sharma,T20I,31,5.345,44.59,5.31,20.06,72.2,Average
 Riyaa Bhasin,T20I,3,6.69,9.67,5.03,8.86,83.4,Average
@@ -3339,7 +3353,7 @@ S Joseph,CPL,18,7.98,22.354999999999997,8.67,25.96,112.4,On Fire
 S Joseph,ODI,4,6.145,102.5,6.31,81.8,91.2,Good
 S Joseph,T20I,29,9.57,21.795,9.74,23.15,104.0,Good
 S Joseph,Test,40,3.55,24.585,3.83,24.94,104.7,Good
-S Kamate,T20I,0,8.27,51.0,8.57,46.67,97.6,Good
+S Kamate,T20I,2,7.92,33.0,8.38,31.0,99.9,Good
 S Kambalapalli,T20I,21,3.81,10.05,3.81,10.05,100.0,Good
 S Kananji,T20I,27,4.67,18.939999999999998,4.65,12.91,83.9,Average
 S Kanankege,T20I,8,6.52,33.235,5.8,28.83,87.9,Good
@@ -3356,12 +3370,13 @@ S Kotte,ODI,9,2.66,12.11,2.66,12.11,100.0,Good
 S Kotte,T20I,22,4.605,15.67,4.13,12.25,83.9,Average
 S Krisheta,T20I,6,6.44,14.5,6.44,14.5,100.0,Good
 S Kubheka,T20I,0,14.67,44.0,12.67,76.0,129.5,On Fire
-S Lamichhane,ODI,55,4.109999999999999,21.67,4.22,18.71,94.5,Good
+S Lamichhane,ODI,57,4.09,21.595,4.2,18.65,94.5,Good
 S Lamichhane,T20I,32,6.244999999999999,15.08,6.18,12.97,92.5,Good
 S Laomi,ODI,6,4.67,46.125,4.17,19.6,65.9,Average
 S Laomi,T20I,75,4.205,10.985,4.34,13.07,111.1,On Fire
 S Luus,ODI,13,5.135,45.535,4.68,28.53,76.9,Average
 S Luus,T20I,5,7.5,38.1,6.89,30.39,85.8,Good
+S Luus,Test,2,4.09,22.5,3.91,111.5,295.6,On Fire
 S MacMahon,ODI,1,4.6,69.0,5.36,39.75,87.1,Good
 S MacMahon,T20I,2,5.25,10.5,5.42,21.67,154.8,On Fire
 S Maduranga,T20I,21,7.09,16.885,7.07,18.96,106.0,Good
@@ -3398,7 +3413,7 @@ S Pillai,T20I,2,7.83,93.0,6.23,36.17,59.2,Poor
 S Pitabeddara,T20I,1,7.0,49.0,8.3,83.0,144.0,On Fire
 S Rana,ODI,30,5.92,30.465,5.03,31.19,93.7,Good
 S Rana,T20I,2,7.07,53.0,6.05,21.0,62.6,Average
-S Rana,Test,7,2.9,21.0,2.99,20.97,101.5,Good
+S Rana,Test,11,2.68,30.36,2.86,24.0,92.9,Good
 S Rana,WPL,7,9.435,96.25,9.27,46.0,73.0,Average
 S Ravichandran,T20I,28,4.605,9.105,4.9,11.8,118.0,On Fire
 S Ravikumar,T20I,8,6.970000000000001,25.865,6.87,21.75,91.3,Good
@@ -3411,7 +3426,7 @@ S Sandeepani,T20I,17,4.25,7.29,4.48,7.94,107.2,Good
 S Sarandeva,T20I,12,6.63,33.19,6.87,31.46,99.2,Good
 S Sarthak,T20I,8,7.83,13.38,6.59,11.18,83.9,Average
 S Selvaraj,T20I,3,6.5,39.33,6.5,39.33,100.0,Good
-S Shailesh,T20I,4,7.06,23.25,7.06,23.25,100.0,Good
+S Shailesh,T20I,5,6.93,23.8,6.93,23.8,100.0,Good
 S Sharma,T20I,6,5.1,17.0,4.95,14.08,89.9,Good
 S Sheridan,T20I,0,7.6850000000000005,14.5,8.7,29.0,156.6,On Fire
 S Shermatov,T20I,0,31.0,31.0,31.0,31.0,100.0,Good
@@ -3461,6 +3476,7 @@ SA Panayan,T20I,0,14.33,43.0,7.13,35.83,66.5,Average
 SA Pradhan,T20I,1,9.33,56.0,9.33,56.0,100.0,Good
 SA Sathiya,T20I,12,4.9,19.75,4.93,19.08,98.6,Good
 SA Wittmann,T20I,7,7.785,33.5,5.24,17.81,60.2,Average
+SA van Breda,ODI,2,3.8,9.5,3.8,9.5,100.0,Good
 SA van Breda,T20I,0,7.67,23.0,7.67,23.0,100.0,Good
 SAN Maypriani,T20I,33,4.135,13.08,4.0,13.21,98.9,Good
 SB Martinez,T20I,1,3.87,29.0,3.95,14.5,76.0,Average
@@ -3484,9 +3500,9 @@ SFM Devine,ODI,4,5.85,50.25,4.86,35.78,77.1,Average
 SFM Devine,T20I,13,8.86,30.615000000000002,7.18,21.2,75.1,Average
 SFM Devine,WPL,17,8.28,16.0,8.29,20.77,115.0,On Fire
 SFS Cheema,T20I,11,10.765,20.4,9.38,16.64,84.4,Average
-SG Diaby,T20I,2,9.16,72.5,8.19,71.0,93.7,Good
+SG Diaby,T20I,4,8.33,42.0,7.78,47.2,102.9,Good
 SG Satghare,ODI,6,4.075,30.67,4.09,30.67,100.2,Good
-SG Satghare,Test,8,2.76,15.12,2.76,15.12,100.0,Good
+SG Satghare,Test,13,2.69,17.15,2.69,17.15,100.0,Good
 SG Satghare,WPL,10,9.71,41.72,9.19,23.9,76.0,Average
 SH Johnson,BBL,9,8.88,19.89,7.49,19.22,90.5,Good
 SH Johnson,IPL,3,10.885,94.5,10.29,56.57,77.2,Average
@@ -3624,7 +3640,7 @@ Sangay Yangzom,T20I,0,9.5,24.0,9.6,48.0,150.5,On Fire
 Sanjana Rao,T20I,0,5.14,6.0,5.14,6.0,100.0,Good
 Sanjay Kumar Ahir,T20I,1,12.0,12.0,6.83,27.33,142.3,On Fire
 Sanjida Akter Meghla,ODI,1,5.7,57.0,5.7,57.0,100.0,Good
-Sanjida Akter Meghla,T20I,19,6.86,21.32,5.7,19.54,87.4,Good
+Sanjida Akter Meghla,T20I,19,6.89,22.84,5.75,20.32,86.2,Good
 Santosh Yadav,T20I,0,11.0,11.0,11.0,11.0,100.0,Good
 Saqib Anwar,T20I,10,7.31,18.4,7.31,18.4,100.0,Good
 Saqib Khan,PSL,1,8.52,44.0,8.52,44.0,100.0,Good
@@ -3659,7 +3675,7 @@ Shadab Khan,T20I,18,8.62,32.84,7.52,24.52,81.0,Average
 Shadnan Khan,T20I,6,7.43,17.33,7.67,19.17,106.9,Good
 Shafali Verma,ODI,3,4.795,58.0,4.88,52.5,96.1,Good
 Shafali Verma,T20I,12,7.48,16.0,6.0,21.36,106.9,Good
-Shafali Verma,Test,1,2.17,13.0,2.22,10.0,89.6,Good
+Shafali Verma,Test,1,2.67,24.0,2.58,15.5,80.6,Average
 Shafali Verma,WPL,3,8.22,24.67,8.22,24.67,100.0,Good
 Shafina Mahesh,T20I,10,6.66,29.25,6.01,21.58,82.0,Average
 Shafiq Jan,T20I,2,11.0,22.0,9.67,29.0,109.9,Good
@@ -3698,7 +3714,7 @@ Shariz Ahmad,T20I,0,12.0,12.0,7.93,27.75,148.7,On Fire
 Shashank Singh,IPL,4,11.15,24.5,9.33,28.0,99.0,Good
 Shashikant Laxman,T20I,5,4.585,14.25,5.5,17.25,120.5,On Fire
 Shawaal Zulfiqar,T20I,0,7.5,5.0,7.5,5.0,100.0,Good
-Sheel Patel,ODI,11,4.25,21.64,4.25,21.64,100.0,Good
+Sheel Patel,ODI,13,4.03,20.46,4.03,20.46,100.0,Good
 Shehzad Gul,PSL,0,10.64,78.0,10.64,78.0,100.0,Good
 Sheikh Rasik,T20I,0,6.89,62.0,6.52,27.0,69.1,Average
 Sher Sahak,T20I,4,7.36,16.25,6.92,13.39,88.2,Good
@@ -3708,7 +3724,7 @@ Sheraz Sirwari,T20I,9,8.254999999999999,25.25,8.29,25.33,100.4,Good
 Shiraz Khan,ODI,1,7.2,72.0,7.2,72.0,100.0,Good
 Shiraz Khan,T20I,1,9.17,55.0,6.35,21.56,54.2,Poor
 Shiva Mani,T20I,1,14.33,43.0,14.33,43.0,100.0,Good
-Shivam Sharma,ODI,8,5.9,54.19,5.51,39.25,82.9,Average
+Shivam Sharma,ODI,10,5.199999999999999,43.19,5.21,34.9,90.5,Good
 Shivam Sharma,T20I,17,8.25,15.620000000000001,5.43,9.59,63.6,Average
 Shivang Kumar,IPL,9,9.62,41.67,9.62,41.67,100.0,Good
 Shivani Sati,T20I,5,8.33,18.0,7.56,20.4,102.0,Good
@@ -3767,7 +3783,7 @@ Sufyan Mehmood,ODI,6,4.15,23.17,4.22,24.5,103.7,Good
 Sufyan Mehmood,T20I,18,8.735,37.86,8.47,30.58,88.9,Good
 Suhail Sattar,T20I,4,9.65,31.75,9.65,31.75,100.0,Good
 Suheda Hancer,T20I,0,5.0,20.0,5.0,20.0,100.0,Good
-Sukhjinder Singh,ODI,9,4.24,34.0,4.24,34.0,100.0,Good
+Sukhjinder Singh,ODI,10,4.04,33.2,4.04,33.2,100.0,Good
 Sukhjinder Singh,T20I,2,5.31,34.5,5.31,34.5,100.0,Good
 Sulaimon Runsewe,T20I,1,10.0,13.5,9.09,16.67,107.2,Good
 Sultana Khatun,ODI,3,6.01,37.665,4.16,29.09,73.2,Average
@@ -3882,7 +3898,7 @@ TL Cutler,T20I,3,5.92,23.67,7.5,30.0,126.7,On Fire
 TM Head,IPL,1,7.0,7.0,11.25,40.0,366.1,On Fire
 TM Head,ODI,5,6.734999999999999,32.875,5.79,40.69,104.9,Good
 TM Head,Test,2,4.195,77.75,3.73,41.94,71.4,Average
-TM Macalou,T20I,3,8.76,30.67,7.74,20.18,77.1,Average
+TM Macalou,T20I,3,8.13,34.33,7.56,21.18,77.3,Average
 TM McGrath,ODI,8,5.525,37.5,5.17,30.36,87.3,Good
 TM McGrath,T20I,3,8.295,37.165,8.0,24.57,81.3,Average
 TM McGrath,Test,0,3.0,30.0,2.5,26.73,86.2,Good
@@ -3895,7 +3911,7 @@ TRR Sharfudheen,T20I,2,4.805,14.5,4.97,14.5,101.7,Good
 TS Mills,CPL,2,8.81,34.5,8.81,34.5,100.0,Good
 TS Mills,PSL,3,10.71,25.0,8.35,24.41,87.8,Good
 TS Omary,T20I,4,4.6,5.75,4.29,13.33,162.5,On Fire
-TS Rogers,BBL,8,8.64,24.12,8.37,23.59,97.3,Good
+TS Rogers,BBL,10,8.035,18.560000000000002,8.36,23.32,114.8,On Fire
 TS Sekhukhune,ODI,13,6.035,37.835,5.03,38.86,93.0,Good
 TS Sekhukhune,T20I,9,10.05,23.335,7.62,20.73,82.3,Average
 TT Maposa,T20I,14,11.57,46.46,9.04,32.53,74.1,Average
@@ -3915,7 +3931,7 @@ Taranjit Singh,T20I,10,8.16,23.689999999999998,7.4,21.18,90.0,Good
 Tashi Dorji,T20I,13,6.42,20.395,6.84,21.57,106.2,Good
 Tashi Phuntsho,T20I,22,5.220000000000001,12.83,5.41,12.75,101.5,Good
 Taskin Ahmed,ODI,32,4.91,23.560000000000002,5.41,30.92,120.7,On Fire
-Taskin Ahmed,T20I,21,8.405000000000001,64.31,7.75,23.41,64.3,Average
+Taskin Ahmed,T20I,21,9.3,96.31,7.86,24.06,54.7,Poor
 Taskin Ahmed,Test,15,3.96,47.6,3.67,42.55,91.0,Good
 Tasmia Rubab,ODI,8,5.13,22.88,5.13,22.88,100.0,Good
 Tasmia Rubab,T20I,8,8.83,36.62,9.09,42.25,109.2,Good
@@ -4010,7 +4026,7 @@ Vaishnave Mahesh,T20I,37,4.205,8.26,4.77,11.13,124.1,On Fire
 Vaishnavi Sharma,ODI,9,4.63,12.44,4.63,12.44,100.0,Good
 Vaishnavi Sharma,T20I,5,6.21,23.8,6.21,23.8,100.0,Good
 Vaishnavi Sharma,WPL,1,7.0,56.0,7.0,56.0,100.0,Good
-Vamshi Reddy,T20I,2,9.3,46.5,9.3,46.5,100.0,Good
+Vamshi Reddy,T20I,3,9.0,39.0,9.0,39.0,100.0,Good
 Vani Dhanuka,T20I,4,4.71,15.5,4.71,15.5,100.0,Good
 Veera Koti,T20I,2,7.82,43.0,7.82,43.0,100.0,Good
 Vijaykumar Vyshak,IPL,13,10.565,40.96,10.41,34.85,91.8,Good
@@ -4040,7 +4056,7 @@ W O'Rourke,Test,13,2.75,21.8,3.5,24.55,119.9,On Fire
 W Perchard,T20I,0,12.0,12.0,12.0,12.0,100.0,Good
 W Prestwidge,BBL,2,9.705,24.5,9.92,24.38,100.9,Good
 W Sahan,T20I,3,5.67,11.33,5.67,11.33,100.0,Good
-W Smith,ODI,1,7.0,98.0,7.0,98.0,100.0,Good
+W Smith,ODI,1,6.67,100.0,6.67,100.0,100.0,Good
 W Smith,T20I,6,8.79,20.5,8.79,20.5,100.0,Good
 W Sutherland,BBL,9,9.14,50.7,8.83,38.21,86.0,Good
 W Wotu,T20I,1,9.47,30.0,7.42,28.2,86.2,Good
@@ -4155,7 +4171,7 @@ ZGF Foulkes,Test,21,3.075,24.75,2.99,25.62,100.4,Good
 ZL Craig,T20I,1,4.0,6.0,4.0,6.0,100.0,Good
 ZL Thoon,T20I,2,4.12,23.0,3.66,13.0,72.7,Average
 ZL Win,T20I,11,5.07,18.05,4.24,15.9,85.9,Good
-ZM Tribe,ODI,0,7.2,36.0,7.2,36.0,100.0,Good
+ZM Tribe,ODI,0,8.0,48.0,8.0,48.0,100.0,Good
 ZM Tribe,T20I,7,4.08,4.86,3.91,6.14,111.1,On Fire
 ZP Ikiua,T20I,4,6.67,35.0,6.03,29.38,87.2,Good
 ZT Kyaw,T20I,0,6.5,26.0,5.63,24.0,89.5,Good
@@ -4167,7 +4183,7 @@ Zaheer Zahiri,T20I,9,8.095,30.775,7.03,19.81,75.6,Average
 Zahid Ali,ODI,5,6.95,26.4,6.95,26.4,100.0,Good
 Zahid Ali,T20I,5,9.06,30.8,9.06,30.8,100.0,Good
 Zahid Mahmood,PSL,0,8.18,90.0,8.47,36.6,72.1,Average
-Zahid Shirzad,ODI,28,5.15,21.14,5.15,21.14,100.0,Good
+Zahid Shirzad,ODI,29,5.19,22.38,5.19,22.38,100.0,Good
 Zahidullah Kamal,T20I,0,11.0,11.0,11.0,11.0,100.0,Good
 Zahirbhai Patel,T20I,6,5.78,8.83,5.78,8.83,100.0,Good
 Zahoor Ahmad,T20I,3,6.42,25.67,6.42,25.67,100.0,Good
