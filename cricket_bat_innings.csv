@@ -192725,6 +192725,12 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1525668,J Hermann,South Africa,Bangladesh,"Willowmoore Park, Benoni",2026-12-12,T20I,14,10,0,1,0,140.0,2026
 1525668,S Qeshile,South Africa,Bangladesh,"Willowmoore Park, Benoni",2026-12-12,T20I,12,7,1,1,1,171.43,2026
 1525668,T Stubbs,South Africa,Bangladesh,"Willowmoore Park, Benoni",2026-12-12,T20I,1,2,0,0,1,50.0,2026
+1525669,Liton Das,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-12-13,T20I,5,8,0,0,0,62.5,2026
+1525669,Parvez Hossain Emon,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-12-13,T20I,14,10,3,0,1,140.0,2026
+1525669,Saif Hassan,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-12-13,T20I,2,3,0,0,1,66.67,2026
+1525669,Shamim Hossain,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-12-13,T20I,0,3,0,0,1,0.0,2026
+1525669,Tanzid Hasan,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-12-13,T20I,4,5,0,0,1,80.0,2026
+1525669,Towhid Hridoy,Bangladesh,South Africa,"SuperSport Park, Centurion",2026-12-13,T20I,1,2,0,0,1,50.0,2026
 1526564,A Gardner,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,1,2,0,0,1,50.0,2026
 1526564,A King,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,1,2,0,0,0,50.0,2026
 1526564,BL Mooney,Australia,West Indies,"Arnos Vale Ground, Kingstown, St Vincent",2026-03-19,T20I,79,55,7,2,1,143.64,2026
@@ -195408,6 +195414,28 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1528710,T Banton,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,1,4,0,0,1,25.0,2026
 1528710,TH David,Australia,England,"Manuka Oval, Canberra",2026-12-02,T20I,0,3,0,0,1,0.0,2026
 1528710,THS Rew,England,Australia,"Manuka Oval, Canberra",2026-12-02,T20I,1,8,0,0,1,12.5,2026
+1528711,AT Carey,Australia,New Zealand,Perth Stadium,2026-12-09,Test,69,224,6,0,1,30.8,2026
+1528711,C Green,Australia,New Zealand,Perth Stadium,2026-12-09,Test,107,184,15,0,1,58.15,2026
+1528711,CJ Rocchiccioli,Australia,New Zealand,Perth Stadium,2026-12-09,Test,9,18,0,1,1,50.0,2026
+1528711,DJ Mitchell,New Zealand,Australia,Perth Stadium,2026-12-09,Test,24,62,1,1,1,38.71,2026
+1528711,DP Conway,New Zealand,Australia,Perth Stadium,2026-12-09,Test,68,156,8,1,1,43.59,2026
+1528711,GD Phillips,New Zealand,Australia,Perth Stadium,2026-12-09,Test,79,154,6,0,1,51.3,2026
+1528711,HM Nicholls,New Zealand,Australia,Perth Stadium,2026-12-09,Test,125,277,13,0,1,45.13,2026
+1528711,J Clayton,Australia,New Zealand,Perth Stadium,2026-12-09,Test,209,472,30,2,1,44.28,2026
+1528711,JP Inglis,Australia,New Zealand,Perth Stadium,2026-12-09,Test,25,73,4,0,1,34.25,2026
+1528711,KA Jamieson,New Zealand,Australia,Perth Stadium,2026-12-09,Test,10,7,2,0,1,142.86,2026
+1528711,MA Starc,Australia,New Zealand,Perth Stadium,2026-12-09,Test,17,21,2,0,1,80.95,2026
+1528711,MJ Henry,New Zealand,Australia,Perth Stadium,2026-12-09,Test,0,1,0,0,0,0.0,2026
+1528711,MT Renshaw,Australia,New Zealand,Perth Stadium,2026-12-09,Test,40,108,3,2,1,37.04,2026
+1528711,NG Smith,New Zealand,Australia,Perth Stadium,2026-12-09,Test,38,65,4,0,1,58.46,2026
+1528711,PJ Cummins,Australia,New Zealand,Perth Stadium,2026-12-09,Test,67,230,10,0,1,29.13,2026
+1528711,R Ravindra,New Zealand,Australia,Perth Stadium,2026-12-09,Test,12,51,1,0,1,23.53,2026
+1528711,SM Boland,Australia,New Zealand,Perth Stadium,2026-12-09,Test,0,5,0,0,0,0.0,2026
+1528711,SPD Smith,Australia,New Zealand,Perth Stadium,2026-12-09,Test,72,112,10,0,1,64.29,2026
+1528711,TA Blundell,New Zealand,Australia,Perth Stadium,2026-12-09,Test,100,193,8,1,1,51.81,2026
+1528711,TM Head,Australia,New Zealand,Perth Stadium,2026-12-09,Test,27,51,3,0,1,52.94,2026
+1528711,TWM Latham,New Zealand,Australia,Perth Stadium,2026-12-09,Test,2,3,0,0,1,66.67,2026
+1528711,W O'Rourke,New Zealand,Australia,Perth Stadium,2026-12-09,Test,3,46,0,0,1,6.52,2026
 1528716,A Sutherland,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,25,23,2,0,0,108.7,2026
 1528716,BL Mooney,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,13,12,2,0,1,108.33,2026
 1528716,EA Perry,Australia,Bangladesh,"Allan Border Field, Brisbane",2026-10-09,ODI,26,45,2,0,0,57.78,2026
@@ -195728,6 +195756,23 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1529234,SS Iyer,India,West Indies,"M Chinnaswamy Stadium, Bengaluru",2026-10-17,T20I,22,14,2,0,1,157.14,2026
 1529234,SV Samson,India,West Indies,"M Chinnaswamy Stadium, Bengaluru",2026-10-17,T20I,16,7,2,1,1,228.57,2026
 1529234,Tilak Varma,India,West Indies,"M Chinnaswamy Stadium, Bengaluru",2026-10-17,T20I,7,6,0,0,1,116.67,2026
+1529235,Arshdeep Singh,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,0,6,0,0,1,0.0,2026
+1529235,BKG Mendis,Sri Lanka,India,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,123,95,17,4,1,129.47,2026
+1529235,Gurnoor Brar,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,11,6,1,1,1,183.33,2026
+1529235,Ishan Kishan,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,26,27,2,0,1,96.3,2026
+1529235,J Liyanage,Sri Lanka,India,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,23,18,2,1,0,127.78,2026
+1529235,JJ Bumrah,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,0,1,0,0,1,0.0,2026
+1529235,KL Rahul,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,14,16,1,0,1,87.5,2026
+1529235,Kuldeep Yadav,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,1,1,0,0,0,100.0,2026
+1529235,MD Shanaka,Sri Lanka,India,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,26,13,2,2,0,200.0,2026
+1529235,Nithish Kumar Reddy,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,2,4,0,0,1,50.0,2026
+1529235,P Nissanka,Sri Lanka,India,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,9,14,2,0,1,64.29,2026
+1529235,P Rathnayake,Sri Lanka,India,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,119,87,17,1,1,136.78,2026
+1529235,RA Jadeja,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,25,28,1,0,1,89.29,2026
+1529235,RG Sharma,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,116,108,13,4,1,107.41,2026
+1529235,Shubman Gill,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,2,7,0,0,1,28.57,2026
+1529235,V Kohli,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,136,96,14,6,1,141.67,2026
+1529235,WIA Fernando,Sri Lanka,India,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",2026-12-13,ODI,39,26,7,0,1,150.0,2026
 1529264,Abhishek Sharma,Sunrisers Hyderabad,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",2026-04-13,IPL,0,1,0,0,1,0.0,2026
 1529264,Aniket Verma,Sunrisers Hyderabad,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",2026-04-13,IPL,6,5,1,0,0,120.0,2026
 1529264,D Ferreira,Rajasthan Royals,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",2026-04-13,IPL,69,44,8,3,1,156.82,2026
@@ -209838,6 +209883,80 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1561113,W Smith,Namibia,Canada,Mulpani Cricket Ground,2026-12-12,ODI,35,49,6,0,0,71.43,2026
 1561113,YS Samra,Canada,Namibia,Mulpani Cricket Ground,2026-12-12,ODI,31,34,7,0,1,91.18,2026
 1561113,ZE Green,Namibia,Canada,Mulpani Cricket Ground,2026-12-12,ODI,9,22,1,0,1,40.91,2026
+1561114,AR Ramjani,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,11,30,1,0,1,36.67,2026
+1561114,Ali Zaheer,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,14,21,1,0,1,66.67,2026
+1561114,Ansal Nazar,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,23,25,0,2,0,92.0,2026
+1561114,Bilal Tahir,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,9,6,0,1,1,150.0,2026
+1561114,C Musemez,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,1,4,0,0,1,25.0,2026
+1561114,CV Anto,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,0,1,0,0,1,0.0,2026
+1561114,DM Nakrani,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,23,23,2,0,1,100.0,2026
+1561114,J Baguma,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,3,7,0,0,1,42.86,2026
+1561114,J Miyaji,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,4,3,1,0,1,133.33,2026
+1561114,K Waiswa,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,18,17,0,1,0,105.88,2026
+1561114,M Musinguzi,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,0,1,0,0,1,0.0,2026
+1561114,MNM Aslam,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,85,97,10,1,1,87.63,2026
+1561114,Meet Bhavsar,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,38,54,0,2,1,70.37,2026
+1561114,Mohamed Shafeeq,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,4,21,0,0,1,19.05,2026
+1561114,Muhammad Umar,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,6,5,0,1,1,120.0,2026
+1561114,Olipa Gerald,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,27,36,2,1,1,75.0,2026
+1561114,R Sandaruwan,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,30,33,5,1,1,90.91,2026
+1561114,Raghav Dhawan,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,115,139,8,3,1,82.73,2026
+1561114,Riazat Ali Shah,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,12,11,1,0,1,109.09,2026
+1561114,SL Verma,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,26,30,4,1,1,86.67,2026
+1561114,Shiraz Khan,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,2,12,0,0,1,16.67,2026
+1561114,Yasin Patel,Kuwait,Uganda,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-13,ODI,8,18,0,0,1,44.44,2026
+1561115,A Senaratne,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,7,8,1,0,1,87.5,2026
+1561115,AD Nath,United Arab Emirates,Italy,Mulpani Cricket Ground,2026-12-13,ODI,20,14,2,1,0,142.86,2026
+1561115,Adeeb Usmani,United Arab Emirates,Italy,Mulpani Cricket Ground,2026-12-13,ODI,31,59,2,1,1,52.54,2026
+1561115,Ali Hasan,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,3,4,0,0,0,75.0,2026
+1561115,CJPF Kalugamage,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,10,16,1,0,1,62.5,2026
+1561115,G Stewart,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,2,10,0,0,1,20.0,2026
+1561115,GP Meade,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,0,1,0,0,1,0.0,2026
+1561115,HJ Manenti,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,35,43,2,2,1,81.4,2026
+1561115,Harpreet Singh,United Arab Emirates,Italy,Mulpani Cricket Ground,2026-12-13,ODI,5,9,0,0,1,55.56,2026
+1561115,J Mosca,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,56,81,4,3,1,69.14,2026
+1561115,JT Smuts,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,18,20,2,0,1,90.0,2026
+1561115,M Campopiano,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,18,31,3,0,1,58.06,2026
+1561115,Muhammad Shahdad,United Arab Emirates,Italy,Mulpani Cricket Ground,2026-12-13,ODI,23,38,3,0,1,60.53,2026
+1561115,R Chopra,United Arab Emirates,Italy,Mulpani Cricket Ground,2026-12-13,ODI,11,8,2,0,1,137.5,2026
+1561115,V Aravind,United Arab Emirates,Italy,Mulpani Cricket Ground,2026-12-13,ODI,87,148,8,0,0,58.78,2026
+1561115,WL Madsen,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,22,30,3,0,1,73.33,2026
+1561115,Zain Ali,Italy,United Arab Emirates,Mulpani Cricket Ground,2026-12-13,ODI,5,13,0,0,1,38.46,2026
+1561116,Aasif Sheikh,Nepal,Canada,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,12,27,2,0,1,44.44,2026
+1561116,Ali Nadeem,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,1,3,0,0,1,33.33,2026
+1561116,Basir Ahamad,Nepal,Canada,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,1,8,0,0,1,12.5,2026
+1561116,DS Airee,Nepal,Canada,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,11,29,0,0,0,37.93,2026
+1561116,Gulsan Jha,Nepal,Canada,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,22,16,1,2,0,137.5,2026
+1561116,H Thaker,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,0,1,0,0,0,0.0,2026
+1561116,Hamza Tariq,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,48,64,2,1,1,75.0,2026
+1561116,I Pandey,Nepal,Canada,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,3,6,0,0,1,50.0,2026
+1561116,K Bhurtel,Nepal,Canada,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,91,102,5,4,1,89.22,2026
+1561116,Kaleem Sana,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,0,1,0,0,1,0.0,2026
+1561116,NR Kirton,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,61,57,6,2,1,107.02,2026
+1561116,RK Paudel,Nepal,Canada,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,43,53,3,1,1,81.13,2026
+1561116,Saad Bin Zafar,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,18,61,1,1,1,29.51,2026
+1561116,Samit Gohel,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,2,8,0,0,1,25.0,2026
+1561116,Sheel Patel,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,9,18,0,0,1,50.0,2026
+1561116,Shivam Sharma,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,0,7,0,0,1,0.0,2026
+1561116,Sukhjinder Singh,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,6,10,1,0,0,60.0,2026
+1561116,YS Samra,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur",2026-12-14,ODI,40,38,6,1,0,105.26,2026
+1561117,B Ward,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,4,14,0,0,1,28.57,2026
+1561117,C Brennan,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,55,70,3,3,1,78.57,2026
+1561117,G Richardson,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,3,12,0,0,1,25.0,2026
+1561117,H Carlyon,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,6,15,1,0,1,40.0,2026
+1561117,J Sumerauer,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,27,16,3,2,1,168.75,2026
+1561117,JAD Lawrenson,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,0,1,0,0,1,0.0,2026
+1561117,JE Dunford,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,2,14,0,0,0,14.29,2026
+1561117,JN Frylinck,Namibia,Jersey,Mulpani Cricket Ground,2026-12-14,ODI,10,10,2,0,1,100.0,2026
+1561117,JW Jenner,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,47,53,6,1,1,88.68,2026
+1561117,L Steenkamp,Namibia,Jersey,Mulpani Cricket Ground,2026-12-14,ODI,94,69,8,5,1,136.23,2026
+1561117,M van Lingen,Namibia,Jersey,Mulpani Cricket Ground,2026-12-14,ODI,23,25,3,1,1,92.0,2026
+1561117,MB Kruger,Namibia,Jersey,Mulpani Cricket Ground,2026-12-14,ODI,8,15,1,0,0,53.33,2026
+1561117,MG Erasmus,Namibia,Jersey,Mulpani Cricket Ground,2026-12-14,ODI,19,30,2,0,0,63.33,2026
+1561117,PB Gouge,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,10,23,1,0,1,43.48,2026
+1561117,SA van Breda,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,2,13,0,0,1,15.38,2026
+1561117,ZE Green,Namibia,Jersey,Mulpani Cricket Ground,2026-12-14,ODI,4,16,0,0,1,25.0,2026
+1561117,ZM Tribe,Jersey,Namibia,Mulpani Cricket Ground,2026-12-14,ODI,2,20,0,0,1,10.0,2026
 1562227,A Balamugunthan,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,8,17,0,0,1,47.06,2026
 1562227,Ashar Abbas,Costa Rica,Falkland Islands,"Platinum Oval, Stanley",2026-11-15,T20I,15,16,1,0,1,93.75,2026
 1562227,D Johnson,Falkland Islands,Costa Rica,"Platinum Oval, Stanley",2026-11-15,T20I,1,3,0,0,0,33.33,2026
@@ -210027,6 +210146,21 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1563762,TM Macalou,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-12,T20I,11,25,2,0,1,44.0,2026
 1563762,Vamshi Reddy,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-12,T20I,0,3,0,0,1,0.0,2026
 1563762,Z Makadji,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-12,T20I,8,15,1,0,1,53.33,2026
+1563763,AJ Prajapati,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,22,31,1,0,1,70.97,2026
+1563763,Abubacarr Kuyateh,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,16,19,2,0,1,84.21,2026
+1563763,Alieu Gibba,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,2,4,0,0,0,50.0,2026
+1563763,B Botcha,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,53,53,3,1,0,100.0,2026
+1563763,B Jaye,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,1,3,0,0,0,33.33,2026
+1563763,David Demba,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,0,1,0,0,1,0.0,2026
+1563763,Ismaila Tanba,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,13,18,1,0,1,72.22,2026
+1563763,M Jobarteh,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,31,25,3,1,0,124.0,2026
+1563763,ML Bojang,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,5,7,1,0,1,71.43,2026
+1563763,Malang Touray,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,1,3,0,0,1,33.33,2026
+1563763,Micheal Demba,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,16,22,2,0,1,72.73,2026
+1563763,Mustapha Suwareh,Gambia,Mali,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,13,18,2,0,1,72.22,2026
+1563763,S Shailesh,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,6,5,1,0,0,120.0,2026
+1563763,TM Macalou,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,10,22,0,0,1,45.45,2026
+1563763,Vamshi Reddy,Mali,Gambia,"MRC Cricket Oval, Serrekunda",2026-12-13,T20I,10,11,2,0,1,90.91,2026
 1564608,Ayesha Zafar,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-08,T20I,5,10,0,0,1,50.0,2026
 1564608,CA Henry,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-08,T20I,1,2,0,0,0,50.0,2026
 1564608,E Brathwaite,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-08,T20I,16,14,3,0,1,114.29,2026
@@ -210062,6 +210196,26 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1564609,Tasmia Rubab,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-10,T20I,1,3,0,0,1,33.33,2026
 1564609,Tuba Hassan,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-10,T20I,7,4,1,0,0,175.0,2026
 1564609,Umm-e-Hani,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-10,T20I,4,1,1,0,0,400.0,2026
+1564610,Ayesha Zafar,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,19,15,3,0,1,126.67,2026
+1564610,CA Henry,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,16,5,1,1,0,320.0,2026
+1564610,DJS Dottin,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,2,7,0,0,1,28.57,2026
+1564610,E Brathwaite,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,0,1,0,0,1,0.0,2026
+1564610,Fatima Sana,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,14,20,1,0,1,70.0,2026
+1564610,Gull Feroza,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,2,7,0,0,1,28.57,2026
+1564610,HK Matthews,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,68,48,10,0,1,141.67,2026
+1564610,J Glasgow,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,2,4,0,0,1,50.0,2026
+1564610,JKC Claxton,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,0,1,0,0,1,0.0,2026
+1564610,Momina Riasat,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,1,1,0,0,0,100.0,2026
+1564610,Muneeba Ali,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,2,7,0,0,1,28.57,2026
+1564610,RMAU Grimmond,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,18,18,1,1,1,100.0,2026
+1564610,SA Campbelle,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,18,23,2,0,1,78.26,2026
+1564610,Sadaf Shamas,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,0,3,0,0,1,0.0,2026
+1564610,Shawaal Zulfiqar,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,53,44,7,1,1,120.45,2026
+1564610,Syeda Aroob Shah,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,2,3,0,0,1,66.67,2026
+1564610,Tuba Hassan,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,4,8,0,0,1,50.0,2026
+1564610,Umm-e-Hani,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,12,8,1,0,0,150.0,2026
+1564610,Waheeda Akhtar,Pakistan,West Indies,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,6,5,1,0,1,120.0,2026
+1564610,Z James,West Indies,Pakistan,"Windsor Park, Roseau, Dominica",2026-12-12,T20I,3,1,0,0,0,300.0,2026
 1564828,A Kappala,Singapore,Uzbekistan,Singapore National Cricket Ground,2026-12-09,T20I,67,50,6,2,1,134.0,2026
 1564828,A Musaev,Uzbekistan,Singapore,Singapore National Cricket Ground,2026-12-09,T20I,9,6,1,0,0,150.0,2026
 1564828,A Vuthandam,Singapore,Uzbekistan,Singapore National Cricket Ground,2026-12-09,T20I,52,32,6,2,1,162.5,2026
@@ -210190,6 +210344,24 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1565452,Tashi Phuntsho,Bhutan,Thailand,Gelephu International Cricket Ground,2026-12-11,T20I,17,18,0,1,1,94.44,2026
 1565452,Tenjin Rabgey,Bhutan,Thailand,Gelephu International Cricket Ground,2026-12-11,T20I,6,8,1,0,1,75.0,2026
 1565452,W Ngowhuad,Thailand,Bhutan,Gelephu International Cricket Ground,2026-12-11,T20I,0,3,0,0,1,0.0,2026
+1565454,AP Yadav,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,6,5,1,0,1,120.0,2026
+1565454,AV Lazarus,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,19,19,3,0,1,100.0,2026
+1565454,C Chatphaisan,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,1,4,0,0,1,25.0,2026
+1565454,Ibrahim Rizan,Maldives,Thailand,Gelephu International Cricket Ground,2026-12-13,T20I,9,7,0,1,0,128.57,2026
+1565454,Ismail Ali,Maldives,Thailand,Gelephu International Cricket Ground,2026-12-13,T20I,0,2,0,0,1,0.0,2026
+1565454,N Senamontree,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,10,14,0,0,1,71.43,2026
+1565454,O Theekshana,Maldives,Thailand,Gelephu International Cricket Ground,2026-12-13,T20I,58,44,4,4,1,131.82,2026
+1565454,P Jirapatananukul,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,1,4,0,0,1,25.0,2026
+1565454,P Suanchuai,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,0,3,0,0,1,0.0,2026
+1565454,P Thongsa,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,4,7,1,0,1,57.14,2026
+1565454,S Dinesh,Maldives,Thailand,Gelephu International Cricket Ground,2026-12-13,T20I,16,7,0,2,1,228.57,2026
+1565454,Sarawut Maliwan,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,1,5,0,0,1,20.0,2026
+1565454,Shaof Hassan,Maldives,Thailand,Gelephu International Cricket Ground,2026-12-13,T20I,24,16,1,2,1,150.0,2026
+1565454,Sheraz Iqbal,Maldives,Thailand,Gelephu International Cricket Ground,2026-12-13,T20I,45,34,2,4,1,132.35,2026
+1565454,T Buri,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,12,6,1,1,0,200.0,2026
+1565454,Umar Adam,Maldives,Thailand,Gelephu International Cricket Ground,2026-12-13,T20I,8,11,0,0,1,72.73,2026
+1565454,W Ngowhuad,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,1,9,0,0,1,11.11,2026
+1565454,Y Saranonnakkun,Thailand,Maldives,Gelephu International Cricket Ground,2026-12-13,T20I,1,3,0,0,1,33.33,2026
 1565669,A Praveen Kumar,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-10,T20I,5,5,0,0,0,100.0,2026
 1565669,E Beukes,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-10,T20I,2,9,0,0,1,22.22,2026
 1565669,GA Priandana,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-10,T20I,51,36,7,1,0,141.67,2026
@@ -210211,3 +210383,23 @@ match_id,striker,batting_team,bowling_team,venue,start_date,format,runs,balls_fa
 1565670,NT Gireesh,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-11,T20I,13,7,3,0,0,185.71,2026
 1565670,Osama,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-11,T20I,4,13,0,0,1,30.77,2026
 1565670,Shah Abrar Hussain,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-11,T20I,29,30,1,2,1,96.67,2026
+1565672,E Beukes,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-13,T20I,60,37,7,2,0,162.16,2026
+1565672,GA Priandana,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-13,T20I,45,39,2,1,1,115.38,2026
+1565672,IK Gamantika,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-13,T20I,41,25,1,3,0,164.0,2026
+1565672,KD Kesuma,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-13,T20I,38,32,4,1,1,118.75,2026
+1565672,Luqman Butt,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-13,T20I,25,17,1,2,1,147.06,2026
+1565672,Marcelle Hanekom,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-13,T20I,27,23,2,1,1,117.39,2026
+1565672,NT Gireesh,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-13,T20I,1,2,0,0,0,50.0,2026
+1565672,Osama,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-13,T20I,21,19,2,1,1,110.53,2026
+1565672,S Karkera,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-13,T20I,16,10,3,0,0,160.0,2026
+1565672,Shah Abrar Hussain,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-13,T20I,9,22,0,0,1,40.91,2026
+1565673,A Praveen Kumar,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-14,T20I,1,1,0,0,0,100.0,2026
+1565673,E Beukes,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-14,T20I,50,18,1,7,1,277.78,2026
+1565673,GA Priandana,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-14,T20I,18,21,2,0,1,85.71,2026
+1565673,IK Gamantika,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-14,T20I,55,27,7,2,0,203.7,2026
+1565673,Luqman Butt,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-14,T20I,0,1,0,0,1,0.0,2026
+1565673,Marcelle Hanekom,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-14,T20I,35,34,1,1,1,102.94,2026
+1565673,NT Gireesh,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-14,T20I,13,6,3,0,0,216.67,2026
+1565673,Osama,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-14,T20I,36,42,2,1,0,85.71,2026
+1565673,S Kharvi,Indonesia,Cambodia,Udayana Cricket Ground,2026-12-14,T20I,77,39,4,7,0,197.44,2026
+1565673,Shah Abrar Hussain,Cambodia,Indonesia,Udayana Cricket Ground,2026-12-14,T20I,21,18,3,0,1,116.67,2026
