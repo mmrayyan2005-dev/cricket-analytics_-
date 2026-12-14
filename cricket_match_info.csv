@@ -5608,6 +5608,11 @@ match_id,date,format,team1,team2,venue
 1561111,2026-12-10,ODI,Namibia,Kuwait,Mulpani Cricket Ground
 1561112,2026-12-12,ODI,Jersey,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur"
 1561113,2026-12-12,ODI,Namibia,Canada,Mulpani Cricket Ground
+1529235,2026-12-13,ODI,India,Sri Lanka,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam"
+1561114,2026-12-13,ODI,Uganda,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur"
+1561115,2026-12-13,ODI,Italy,United Arab Emirates,Mulpani Cricket Ground
+1561116,2026-12-14,ODI,Canada,Nepal,"Tribhuvan University International Cricket Ground, Kirtipur"
+1561117,2026-12-14,ODI,Jersey,Namibia,Mulpani Cricket Ground
 959175,2016-02-04,PSL,Islamabad United,Quetta Gladiators,Dubai International Cricket Stadium
 959177,2016-02-05,PSL,Lahore Qalandars,Karachi Kings,Dubai International Cricket Stadium
 959179,2016-02-05,PSL,Peshawar Zalmi,Islamabad United,Dubai International Cricket Stadium
@@ -11718,6 +11723,12 @@ match_id,date,format,team1,team2,venue
 1525668,2026-12-12,T20I,South Africa,Bangladesh,"Willowmoore Park, Benoni"
 1539522,2026-12-12,T20I,New Zealand,Bangladesh,"Saxton Oval, Nelson"
 1563762,2026-12-12,T20I,Gambia,Mali,"MRC Cricket Oval, Serrekunda"
+1564610,2026-12-12,T20I,Pakistan,West Indies,"Windsor Park, Roseau, Dominica"
+1525669,2026-12-13,T20I,Bangladesh,South Africa,"SuperSport Park, Centurion"
+1563763,2026-12-13,T20I,Mali,Gambia,"MRC Cricket Oval, Serrekunda"
+1565454,2026-12-13,T20I,Maldives,Thailand,Gelephu International Cricket Ground
+1565672,2026-12-13,T20I,Cambodia,Indonesia,Udayana Cricket Ground
+1565673,2026-12-14,T20I,Cambodia,Indonesia,Udayana Cricket Ground
 63963,2001-12-19,Test,England,India,"M Chinnaswamy Stadium, Bangalore"
 64012,2002-12-26,Test,Australia,England,Melbourne Cricket Ground
 64022,2002-12-26,Test,South Africa,Pakistan,"Kingsmead, Durban"
@@ -12648,6 +12659,7 @@ match_id,date,format,team1,team2,venue
 1539442,2026-11-19,Test,New Zealand,India,"Basin Reserve, Wellington"
 1525663,2026-11-23,Test,Bangladesh,South Africa,"SuperSport Park, Centurion"
 1539443,2026-11-27,Test,New Zealand,India,"Hagley Oval, Christchurch"
+1528711,2026-12-09,Test,Australia,New Zealand,Perth Stadium
 1543896,2026-12-09,Test,South Africa,India,"St George's Park, Gqeberha"
 1358929,2023-03-04,WPL,Mumbai Indians,Gujarat Giants,"Dr DY Patil Sports Academy, Mumbai"
 1358930,2023-03-05,WPL,Delhi Capitals,Royal Challengers Bangalore,"Brabourne Stadium, Mumbai"
