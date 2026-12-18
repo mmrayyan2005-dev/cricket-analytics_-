@@ -262,7 +262,7 @@ A Bosch,Bangladesh,T20I,3,101,84,3,12,1,33.67,120.24
 A Bosch,England,ODI,3,25,44,3,4,0,8.33,56.82
 A Bosch,England,T20I,7,164,165,7,19,1,23.43,99.39
 A Bosch,England,Test,2,40,94,3,7,0,13.33,42.55
-A Bosch,India,ODI,7,103,151,6,14,0,17.17,68.21
+A Bosch,India,ODI,8,145,196,7,19,2,20.71,73.98
 A Bosch,India,T20I,9,154,135,8,19,2,19.25,114.07
 A Bosch,India,Test,1,48,91,2,6,1,24.0,52.75
 A Bosch,Ireland,T20I,3,105,110,1,10,2,105.0,95.45
@@ -506,7 +506,7 @@ A Dercksen,Bangladesh,T20I,2,46,50,2,2,2,23.0,92.0
 A Dercksen,England,ODI,4,73,109,4,10,0,18.25,66.97
 A Dercksen,England,T20I,5,92,73,3,11,3,30.67,126.03
 A Dercksen,England,Test,1,50,98,2,10,0,25.0,51.02
-A Dercksen,India,ODI,4,147,149,4,9,5,36.75,98.66
+A Dercksen,India,ODI,5,147,152,5,9,5,29.4,96.71
 A Dercksen,India,T20I,8,87,75,5,10,2,17.4,116.0
 A Dercksen,India,Test,2,99,281,4,8,2,24.75,35.23
 A Dercksen,Namibia,T20I,1,0,4,1,0,0,0.0,0.0
@@ -703,7 +703,7 @@ A Gardner,Royal Challengers Bengaluru,WPL,4,194,117,3,14,12,64.67,165.81
 A Gardner,South Africa,ODI,4,62,89,4,8,0,15.5,69.66
 A Gardner,South Africa,T20I,6,94,80,4,8,3,23.5,117.5
 A Gardner,South Africa,Test,1,65,130,1,9,0,65.0,50.0
-A Gardner,Sri Lanka,ODI,2,15,14,2,1,1,7.5,107.14
+A Gardner,Sri Lanka,ODI,3,27,23,3,3,1,9.0,117.39
 A Gardner,Sri Lanka,T20I,3,63,50,3,2,4,21.0,126.0
 A Gardner,UP Warriorz,WPL,8,263,180,8,25,12,32.88,146.11
 A Gardner,West Indies,ODI,4,31,34,3,3,0,10.33,91.18
@@ -966,7 +966,7 @@ A Khaka,Australia,T20I,1,1,2,0,0,0,1.0,50.0
 A Khaka,Bangladesh,ODI,5,19,24,2,2,0,9.5,79.17
 A Khaka,England,ODI,8,18,53,4,1,0,4.5,33.96
 A Khaka,England,T20I,2,4,4,1,1,0,4.0,100.0
-A Khaka,India,ODI,11,19,59,4,2,0,4.75,32.2
+A Khaka,India,ODI,12,29,80,4,3,0,7.25,36.25
 A Khaka,India,T20I,7,12,30,2,0,0,6.0,40.0
 A Khaka,Ireland,ODI,1,1,1,0,0,0,1.0,100.0
 A Khaka,New Zealand,ODI,7,26,55,4,3,0,6.5,47.27
@@ -1446,7 +1446,7 @@ A Munisar,India,ODI,1,4,13,1,1,0,4.0,30.77
 A Munisar,Ireland,ODI,1,7,16,1,1,0,7.0,43.75
 A Munisar,Ireland,T20I,1,2,2,0,0,0,2.0,100.0
 A Munisar,New Zealand,T20I,1,1,1,0,0,0,1.0,100.0
-A Munisar,Pakistan,ODI,1,0,11,1,0,0,0.0,0.0
+A Munisar,Pakistan,ODI,2,5,13,1,1,0,5.0,38.46
 A Munisar,Zimbabwe,ODI,1,20,45,0,2,0,20.0,44.44
 A Musaev,Indonesia,T20I,2,6,7,1,1,0,6.0,85.71
 A Musaev,Singapore,T20I,2,18,15,0,1,1,18.0,120.0
@@ -1838,7 +1838,9 @@ A Savvani,Turkey,T20I,2,45,76,2,4,0,22.5,59.21
 A Scantlebury,Australia,T20I,1,8,19,1,0,0,8.0,42.11
 A Scantlebury,India,T20I,1,8,15,1,1,0,8.0,53.33
 A Senaratne,Canada,ODI,1,28,47,1,3,0,28.0,59.57
+A Senaratne,Kuwait,ODI,1,11,22,1,0,0,11.0,50.0
 A Senaratne,Namibia,ODI,1,6,12,1,0,1,6.0,50.0
+A Senaratne,Uganda,ODI,1,59,79,1,4,1,59.0,74.68
 A Senaratne,United Arab Emirates,ODI,1,7,8,1,1,0,7.0,87.5
 A Shahi,Austria,T20I,2,51,25,1,3,5,51.0,204.0
 A Shahi,Bulgaria,T20I,1,14,12,1,0,1,14.0,116.67
@@ -2284,7 +2286,7 @@ AA Alleyne,Ireland,ODI,3,56,57,2,9,0,28.0,98.25
 AA Alleyne,Ireland,T20I,4,60,58,1,6,0,60.0,103.45
 AA Alleyne,New Zealand,ODI,2,29,37,1,2,0,29.0,78.38
 AA Alleyne,New Zealand,T20I,6,89,99,6,10,0,14.83,89.9
-AA Alleyne,Pakistan,ODI,5,70,106,2,8,0,35.0,66.04
+AA Alleyne,Pakistan,ODI,6,71,109,3,8,0,23.67,65.14
 AA Alleyne,Pakistan,T20I,7,24,28,5,1,0,4.8,85.71
 AA Alleyne,Scotland,ODI,1,17,23,1,3,0,17.0,73.91
 AA Alleyne,South Africa,ODI,7,66,114,5,5,0,13.2,57.89
@@ -2817,7 +2819,7 @@ AC Gilchrist,West Indies,Test,2,41,87,3,6,0,13.67,47.13
 AC Gilchrist,Zimbabwe,ODI,6,357,313,6,39,5,59.5,114.06
 AC Gilchrist,Zimbabwe,T20I,1,4,6,1,0,0,4.0,66.67
 AC Gilchrist,Zimbabwe,Test,2,133,119,1,14,5,133.0,111.76
-AC Jayangani,Australia,ODI,7,344,395,6,45,6,57.33,87.09
+AC Jayangani,Australia,ODI,8,362,429,7,48,6,51.71,84.38
 AC Jayangani,Australia,T20I,8,270,238,7,33,9,38.57,113.45
 AC Jayangani,Bangladesh,ODI,6,291,308,6,38,9,48.5,94.48
 AC Jayangani,Bangladesh,T20I,15,360,295,14,44,14,25.71,122.03
@@ -2849,7 +2851,7 @@ AC Jayangani,West Indies,T20I,16,322,349,15,43,5,21.47,92.26
 AC Kerr,Australia,ODI,15,218,345,10,21,0,21.8,63.19
 AC Kerr,Australia,T20I,22,442,432,18,44,0,24.56,102.31
 AC Kerr,Bangladesh,ODI,5,72,90,2,5,0,36.0,80.0
-AC Kerr,Bangladesh,T20I,7,227,168,5,27,0,45.4,135.12
+AC Kerr,Bangladesh,T20I,8,230,172,6,27,0,38.33,133.72
 AC Kerr,Delhi Capitals,WPL,8,91,93,6,10,1,15.17,97.85
 AC Kerr,England,ODI,16,406,661,14,35,0,29.0,61.42
 AC Kerr,England,T20I,21,354,326,18,40,1,19.67,108.59
@@ -3076,6 +3078,7 @@ AD Nath,Delhi Capitals,IPL,1,19,12,1,4,0,19.0,158.33
 AD Nath,Italy,ODI,1,20,14,0,2,1,20.0,142.86
 AD Nath,Kings XI Punjab,IPL,2,3,8,2,0,0,1.5,37.5
 AD Nath,Kolkata Knight Riders,IPL,1,13,15,1,0,1,13.0,86.67
+AD Nath,Kuwait,ODI,1,0,2,1,0,0,0.0,0.0
 AD Nath,Malaysia,T20I,2,26,12,0,4,1,26.0,216.67
 AD Nath,Mumbai Indians,IPL,2,14,14,2,1,0,7.0,100.0
 AD Nath,Namibia,ODI,1,0,1,1,0,0,0.0,0.0
@@ -3406,6 +3409,7 @@ AG Wharf,South Africa,ODI,1,3,4,0,0,0,3.0,75.0
 AG Wharf,Sri Lanka,ODI,1,0,1,1,0,0,0.0,0.0
 AG Wharf,West Indies,ODI,1,3,6,0,0,0,3.0,50.0
 AG Wharf,Zimbabwe,ODI,1,4,2,0,0,0,4.0,200.0
+AGC Vimukthi,Australia,ODI,1,0,2,1,0,0,0.0,0.0
 AGC Vimukthi,New Zealand,ODI,2,7,27,1,0,0,7.0,25.93
 AGC Vimukthi,Pakistan,ODI,1,2,6,1,0,0,2.0,33.33
 AGS Gous,Antigua and Barbuda Falcons,CPL,3,128,91,3,11,8,42.67,140.66
@@ -3753,7 +3757,7 @@ AJ Pienaar,St Kitts and Nevis Patriots,CPL,1,10,5,1,1,1,10.0,200.0
 AJ Pienaar,Trinbago Knight Riders,CPL,1,8,4,0,1,0,8.0,200.0
 AJ Prajapati,Botswana,T20I,1,0,3,1,0,0,0.0,0.0
 AJ Prajapati,Cameroon,T20I,1,0,5,1,0,0,0.0,0.0
-AJ Prajapati,Gambia,T20I,2,27,36,2,2,0,13.5,75.0
+AJ Prajapati,Gambia,T20I,4,40,50,4,3,1,10.0,80.0
 AJ Prajapati,Ivory Coast,T20I,1,15,17,1,0,1,15.0,88.24
 AJ Prajapati,Kenya,T20I,1,12,22,1,2,0,12.0,54.55
 AJ Prajapati,Rwanda,T20I,1,15,25,1,1,1,15.0,60.0
@@ -4100,6 +4104,7 @@ AM Fernando,Bangladesh,T20I,1,10,3,0,2,0,10.0,333.33
 AM Fernando,Bangladesh,Test,5,7,49,3,1,0,2.33,14.29
 AM Fernando,England,ODI,8,9,24,4,1,0,2.25,37.5
 AM Fernando,England,Test,5,12,48,2,2,0,6.0,25.0
+AM Fernando,India,ODI,1,0,3,1,0,0,0.0,0.0
 AM Fernando,India,T20I,2,1,2,0,0,0,1.0,50.0
 AM Fernando,India,Test,2,1,34,0,0,0,1.0,2.94
 AM Fernando,New Zealand,ODI,2,2,10,1,0,0,2.0,20.0
@@ -4752,6 +4757,7 @@ AR Puri,United States of America,T20I,1,1,5,1,0,0,1.0,20.0
 AR Ramjani,Bahrain,T20I,1,8,10,1,0,0,8.0,80.0
 AR Ramjani,Botswana,T20I,4,74,60,2,3,4,37.0,123.33
 AR Ramjani,Ghana,T20I,1,6,2,1,0,1,6.0,300.0
+AR Ramjani,Italy,ODI,1,4,7,1,0,0,4.0,57.14
 AR Ramjani,Jersey,ODI,1,10,11,1,1,0,10.0,90.91
 AR Ramjani,Kenya,T20I,7,81,66,6,9,2,13.5,122.73
 AR Ramjani,Kuwait,ODI,1,11,30,1,1,0,11.0,36.67
@@ -5025,7 +5031,7 @@ ASS Fletcher,Ireland,ODI,2,6,7,1,1,0,6.0,85.71
 ASS Fletcher,Ireland,T20I,1,19,12,1,2,0,19.0,158.33
 ASS Fletcher,New Zealand,ODI,6,60,90,4,7,0,15.0,66.67
 ASS Fletcher,New Zealand,T20I,6,28,39,5,1,0,5.6,71.79
-ASS Fletcher,Pakistan,ODI,6,25,26,3,3,0,8.33,96.15
+ASS Fletcher,Pakistan,ODI,7,25,27,4,3,0,6.25,92.59
 ASS Fletcher,Pakistan,T20I,6,25,21,4,3,0,6.25,119.05
 ASS Fletcher,Scotland,ODI,1,0,6,1,0,0,0.0,0.0
 ASS Fletcher,South Africa,ODI,6,28,54,5,1,1,5.6,51.85
@@ -5447,6 +5453,7 @@ Aayan Afzal Khan,Canada,ODI,4,58,72,2,4,0,29.0,80.56
 Aayan Afzal Khan,Hong Kong,T20I,1,2,1,0,0,0,2.0,200.0
 Aayan Afzal Khan,Ireland,ODI,1,0,2,1,0,0,0.0,0.0
 Aayan Afzal Khan,Jersey,ODI,1,43,49,0,3,0,43.0,87.76
+Aayan Afzal Khan,Kuwait,ODI,1,10,6,1,2,0,10.0,166.67
 Aayan Afzal Khan,Namibia,ODI,2,57,84,1,5,1,57.0,67.86
 Aayan Afzal Khan,Nepal,ODI,9,142,204,8,12,5,17.75,69.61
 Aayan Afzal Khan,Nepal,T20I,3,9,17,1,1,0,9.0,52.94
@@ -5690,6 +5697,7 @@ Abdullah Mahmood,Greece,T20I,1,0,1,1,0,0,0.0,0.0
 Abdullah Mahmood,Ireland,T20I,1,1,1,0,0,0,1.0,100.0
 Abdullah Mahmood,Italy,T20I,1,2,2,1,0,0,2.0,100.0
 Abdullah Mahmood,Jersey,T20I,2,9,12,2,0,0,4.5,75.0
+Abdullah Mohd Yousaf,Bhutan,T20I,1,9,15,1,1,0,9.0,60.0
 Abdullah Mohd Yousaf,Hong Kong,T20I,1,12,14,1,1,0,12.0,85.71
 Abdullah Mohd Yousaf,Oman,T20I,1,10,9,0,1,0,10.0,111.11
 Abdullah Mohd Yousaf,Qatar,T20I,1,6,8,1,0,0,6.0,75.0
@@ -5931,7 +5939,7 @@ Abubacarr Kuyateh,Cameroon,T20I,1,15,15,1,3,0,15.0,100.0
 Abubacarr Kuyateh,Ghana,T20I,1,0,4,1,0,0,0.0,0.0
 Abubacarr Kuyateh,Kenya,T20I,1,0,2,1,0,0,0.0,0.0
 Abubacarr Kuyateh,Lesotho,T20I,1,29,33,1,2,0,29.0,87.88
-Abubacarr Kuyateh,Mali,T20I,1,16,19,1,2,0,16.0,84.21
+Abubacarr Kuyateh,Mali,T20I,3,60,64,3,8,1,20.0,93.75
 Abubacarr Kuyateh,Mozambique,T20I,3,44,49,3,5,2,14.67,89.8
 Abubacarr Kuyateh,Nigeria,T20I,1,5,9,1,1,0,5.0,55.56
 Abubacarr Kuyateh,Sierra Leone,T20I,1,0,1,1,0,0,0.0,0.0
@@ -5978,6 +5986,7 @@ Adan Gul,Romania,T20I,1,14,16,0,2,0,14.0,87.5
 Adeeb Usmani,Canada,ODI,2,72,112,2,4,3,36.0,64.29
 Adeeb Usmani,Italy,ODI,1,31,59,1,2,1,31.0,52.54
 Adeeb Usmani,Jersey,ODI,1,48,42,1,3,3,48.0,114.29
+Adeeb Usmani,Kuwait,ODI,1,22,51,1,4,0,22.0,43.14
 Adeeb Usmani,Malaysia,T20I,3,183,102,1,12,12,183.0,179.41
 Adeeb Usmani,Namibia,ODI,1,0,3,1,0,0,0.0,0.0
 Adeeb Usmani,Nepal,ODI,4,21,35,4,1,1,5.25,60.0
@@ -6061,7 +6070,7 @@ Adri van der Merwe,Thailand,T20I,1,0,1,1,0,0,0.0,0.0
 Adri van der Merwe,Uganda,T20I,1,31,33,1,2,0,31.0,93.94
 Adri van der Merwe,United States of America,T20I,1,0,6,0,0,0,0.0,0.0
 Adri van der Merwe,Zimbabwe,T20I,1,10,10,1,1,0,10.0,100.0
-Afia Ashima,New Zealand,T20I,2,28,37,1,3,0,28.0,75.68
+Afia Ashima,New Zealand,T20I,3,38,57,2,3,0,19.0,66.67
 Afida Afthab,Denmark,T20I,1,1,1,0,0,0,1.0,100.0
 Afida Afthab,Qatar,T20I,1,1,6,0,0,0,1.0,16.67
 Afida Afthab,United Arab Emirates,T20I,2,4,11,1,0,0,4.0,36.36
@@ -6332,7 +6341,7 @@ Ahmed Wardak,Greece,T20I,1,13,8,0,1,1,13.0,162.5
 Ahmed Wardak,Guernsey,T20I,1,29,19,1,2,1,29.0,152.63
 Ahmed Wardak,Italy,T20I,1,1,3,1,0,0,1.0,33.33
 Ahmed Wardak,Sweden,T20I,1,10,17,0,2,0,10.0,58.82
-Ahmer Bin Nisar,Bhutan,T20I,6,178,125,3,11,9,59.33,142.4
+Ahmer Bin Nisar,Bhutan,T20I,8,251,196,5,17,11,50.2,128.06
 Ahmer Bin Nisar,Cambodia,T20I,2,20,16,1,2,1,20.0,125.0
 Ahmer Bin Nisar,Canada,T20I,2,26,26,1,2,0,26.0,100.0
 Ahmer Bin Nisar,Hong Kong,T20I,2,46,35,3,3,1,15.33,131.43
@@ -6654,6 +6663,7 @@ Ali Farasat,Sweden,T20I,1,0,2,1,0,0,0.0,0.0
 Ali Farasat,Switzerland,T20I,1,17,14,1,2,0,17.0,121.43
 Ali Hasan,England,T20I,1,0,4,1,0,0,0.0,0.0
 Ali Hasan,Germany,T20I,1,10,7,0,0,1,10.0,142.86
+Ali Hasan,Kuwait,ODI,1,2,5,0,0,0,2.0,40.0
 Ali Hasan,Namibia,ODI,1,0,1,1,0,0,0.0,0.0
 Ali Hasan,Scotland,T20I,1,0,2,1,0,0,0.0,0.0
 Ali Hasan,United Arab Emirates,ODI,1,3,4,0,0,0,3.0,75.0
@@ -6700,6 +6710,7 @@ Ali Nadeem,Bahamas,T20I,1,32,16,0,2,2,32.0,200.0
 Ali Nadeem,Bermuda,T20I,1,3,9,1,0,0,3.0,33.33
 Ali Nadeem,Cayman Islands,T20I,2,144,97,0,13,5,144.0,148.45
 Ali Nadeem,Italy,ODI,1,10,22,1,1,0,10.0,45.45
+Ali Nadeem,Jersey,ODI,1,10,18,1,1,0,10.0,55.56
 Ali Nadeem,Kuwait,ODI,1,4,12,1,1,0,4.0,33.33
 Ali Nadeem,Namibia,ODI,3,155,212,3,18,2,51.67,73.11
 Ali Nadeem,Nepal,ODI,1,1,3,1,0,0,1.0,33.33
@@ -6713,6 +6724,7 @@ Ali Naseer,Bhutan,T20I,1,8,12,0,0,0,8.0,66.67
 Ali Naseer,Canada,ODI,1,18,9,1,1,2,18.0,200.0
 Ali Naseer,Hong Kong,T20I,1,1,1,0,0,0,1.0,100.0
 Ali Naseer,Ireland,ODI,1,13,19,1,1,0,13.0,68.42
+Ali Naseer,Kuwait,ODI,1,11,7,1,0,1,11.0,157.14
 Ali Naseer,Kuwait,T20I,3,21,17,3,3,0,7.0,123.53
 Ali Naseer,Namibia,ODI,3,112,100,2,10,6,56.0,112.0
 Ali Naseer,Nepal,ODI,2,8,13,2,1,0,4.0,61.54
@@ -6799,7 +6811,8 @@ Ali Zaheer,Namibia,ODI,1,28,36,1,5,0,28.0,77.78
 Ali Zaheer,Oman,T20I,2,14,21,2,1,0,7.0,66.67
 Ali Zaheer,Qatar,T20I,1,24,13,1,1,3,24.0,184.62
 Ali Zaheer,Uganda,ODI,1,14,21,1,1,0,14.0,66.67
-Alieu Gibba,Mali,T20I,1,2,4,0,0,0,2.0,50.0
+Ali Zaheer,United Arab Emirates,ODI,1,5,20,1,0,0,5.0,25.0
+Alieu Gibba,Mali,T20I,2,3,6,0,0,0,3.0,50.0
 Alifiya Sayed,Indonesia,T20I,1,1,10,1,0,0,1.0,10.0
 Alifiya Sayed,Qatar,T20I,1,0,3,1,0,0,0.0,0.0
 Alifiya Sayed,United Arab Emirates,T20I,3,2,11,0,0,0,2.0,18.18
@@ -7301,6 +7314,7 @@ Anoushka Vaidya,Austria,T20I,1,6,8,0,1,0,6.0,75.0
 Anowarul Islam,Malaysia,T20I,2,9,13,2,0,1,4.5,69.23
 Anowarul Islam,Maldives,T20I,2,6,7,2,1,0,3.0,85.71
 Ansal Nazar,Canada,ODI,1,4,3,0,1,0,4.0,133.33
+Ansal Nazar,Italy,ODI,1,11,7,0,0,1,11.0,157.14
 Ansal Nazar,Jersey,ODI,1,2,1,0,0,0,2.0,200.0
 Ansal Nazar,Uganda,ODI,1,23,25,0,0,2,23.0,92.0
 Ansar Iqbal,Austria,T20I,1,16,8,1,1,1,16.0,200.0
@@ -7783,7 +7797,7 @@ Asif Ali,Bangladesh,ODI,1,31,47,1,3,0,31.0,65.96
 Asif Ali,Bangladesh,T20I,2,6,6,1,0,0,6.0,100.0
 Asif Ali,Barbados Royals,CPL,1,8,11,1,1,0,8.0,72.73
 Asif Ali,Barbados Tridents,CPL,2,7,19,2,0,0,3.5,36.84
-Asif Ali,Bhutan,T20I,8,189,153,7,17,10,27.0,123.53
+Asif Ali,Bhutan,T20I,10,275,223,9,23,14,30.56,123.32
 Asif Ali,Cambodia,T20I,1,9,9,1,0,1,9.0,100.0
 Asif Ali,England,ODI,5,156,119,5,7,9,31.2,131.09
 Asif Ali,England,T20I,5,37,28,3,3,2,12.33,132.14
@@ -7803,7 +7817,7 @@ Asif Ali,Kuwait,T20I,2,90,50,1,10,4,90.0,180.0
 Asif Ali,Lahore Qalandars,PSL,16,312,190,13,22,22,24.0,164.21
 Asif Ali,Malawi,T20I,6,230,154,3,19,12,76.67,149.35
 Asif Ali,Malaysia,T20I,6,79,67,5,8,4,15.8,117.91
-Asif Ali,Maldives,T20I,1,40,19,0,5,2,40.0,210.53
+Asif Ali,Maldives,T20I,2,102,61,1,7,7,102.0,167.21
 Asif Ali,Melbourne Renegades,BBL,2,12,14,2,1,1,6.0,85.71
 Asif Ali,Melbourne Stars,BBL,2,13,15,2,0,1,6.5,86.67
 Asif Ali,Mongolia,T20I,1,11,3,0,1,1,11.0,366.67
@@ -7844,8 +7858,9 @@ Asif Bevinje,Malta,T20I,1,6,9,1,1,0,6.0,66.67
 Asif Iqbal,Indonesia,T20I,2,34,38,1,3,1,34.0,89.47
 Asif Iqbal,Japan,T20I,1,2,7,1,0,0,2.0,28.57
 Asif Iqbal (1),Hong Kong,ODI,1,8,8,1,2,0,8.0,100.0
-Asif Javed,Bhutan,T20I,1,10,7,0,1,0,10.0,142.86
+Asif Javed,Bhutan,T20I,3,36,15,1,1,4,36.0,240.0
 Asif Javed,Malaysia,T20I,1,5,4,1,1,0,5.0,125.0
+Asif Javed,Maldives,T20I,1,24,20,1,1,2,24.0,120.0
 Asif Javed,Qatar,T20I,1,14,5,1,0,2,14.0,280.0
 Asif Javed,Thailand,T20I,1,3,6,1,0,0,3.0,50.0
 Asif Khan,Bahrain,T20I,5,165,120,4,6,14,41.25,137.5
@@ -8162,7 +8177,7 @@ Ayesha Zafar,South Africa,T20I,7,79,87,6,9,1,13.17,90.8
 Ayesha Zafar,Sri Lanka,ODI,5,85,114,4,6,3,21.25,74.56
 Ayesha Zafar,Sri Lanka,T20I,6,151,100,6,20,4,25.17,151.0
 Ayesha Zafar,Thailand,T20I,3,69,38,2,11,1,34.5,181.58
-Ayesha Zafar,West Indies,ODI,6,99,177,6,12,0,16.5,55.93
+Ayesha Zafar,West Indies,ODI,7,100,182,7,12,0,14.29,54.95
 Ayesha Zafar,West Indies,T20I,11,151,161,9,16,0,16.78,93.79
 Ayesha Zafar,Zimbabwe,ODI,2,21,16,1,3,0,21.0,131.25
 Ayesha Zafar,Zimbabwe,T20I,4,193,108,3,30,3,64.33,178.7
@@ -8396,7 +8411,7 @@ B Biza,West Indies,ODI,3,32,57,3,4,0,10.67,56.14
 B Biza,West Indies,T20I,3,77,75,3,9,0,25.67,102.67
 B Botcha,Botswana,T20I,1,1,7,1,0,0,1.0,14.29
 B Botcha,Cameroon,T20I,1,13,21,1,2,0,13.0,61.9
-B Botcha,Gambia,T20I,2,56,61,1,3,1,56.0,91.8
+B Botcha,Gambia,T20I,4,106,110,3,9,3,35.33,96.36
 B Botcha,Ivory Coast,T20I,1,4,6,1,0,0,4.0,66.67
 B Botcha,Kenya,T20I,1,2,5,1,0,0,2.0,40.0
 B Botcha,Rwanda,T20I,1,1,10,1,0,0,1.0,10.0
@@ -8931,6 +8946,7 @@ B Siddharth,Netherlands,T20I,1,0,2,1,0,0,0.0,0.0
 B Siddharth,United Arab Emirates,ODI,1,0,2,1,0,0,0.0,0.0
 B Siddharth,United States of America,ODI,1,0,2,1,0,0,0.0,0.0
 B Siddharth,United States of America,T20I,1,5,3,1,1,0,5.0,166.67
+B Stanlake,Brisbane Heat,BBL,1,3,8,0,0,0,3.0,37.5
 B Stanlake,England,ODI,3,3,20,2,0,0,1.5,15.0
 B Stanlake,England,T20I,2,7,9,2,0,1,3.5,77.78
 B Stanlake,Hobart Hurricanes,BBL,2,3,10,0,0,0,3.0,30.0
@@ -9014,6 +9030,7 @@ B Wani,Gibraltar,T20I,2,1,19,2,0,0,0.5,5.26
 B Wani,Norway,T20I,1,4,4,1,1,0,4.0,100.0
 B Wani,Switzerland,T20I,1,16,14,1,1,0,16.0,114.29
 B Ward,Belgium,T20I,1,19,12,1,0,2,19.0,158.33
+B Ward,Canada,ODI,1,12,7,1,2,0,12.0,171.43
 B Ward,Canada,T20I,1,14,15,1,0,1,14.0,93.33
 B Ward,Cyprus,T20I,1,24,16,0,2,1,24.0,150.0
 B Ward,Denmark,T20I,4,36,50,3,3,1,12.0,72.0
@@ -9238,6 +9255,7 @@ BA Stokes,Sri Lanka,ODI,7,264,301,5,28,6,52.8,87.71
 BA Stokes,Sri Lanka,T20I,3,74,64,1,3,2,74.0,115.62
 BA Stokes,Sri Lanka,Test,4,199,301,7,19,5,28.43,66.11
 BA Stokes,Sunrisers Hyderabad,IPL,7,105,92,6,8,3,17.5,114.13
+BA Stokes,Sydney Thunder,BBL,1,34,26,1,5,0,34.0,130.77
 BA Stokes,West Indies,ODI,13,330,329,10,24,11,33.0,100.3
 BA Stokes,West Indies,T20I,5,63,44,5,6,2,12.6,143.18
 BA Stokes,West Indies,Test,18,1339,2126,28,158,18,47.82,62.98
@@ -9649,7 +9667,7 @@ BJ Davidson,Romania,T20I,2,6,10,2,1,0,3.0,60.0
 BJ Diamanti,Australia,ODI,1,26,22,0,3,0,26.0,118.18
 BJ Dwarshuis,Adelaide Strikers,BBL,8,88,77,5,3,5,17.6,114.29
 BJ Dwarshuis,Bangladesh,ODI,1,4,12,1,0,0,4.0,33.33
-BJ Dwarshuis,Brisbane Heat,BBL,11,106,78,5,5,5,21.2,135.9
+BJ Dwarshuis,Brisbane Heat,BBL,12,111,82,5,6,5,22.2,135.37
 BJ Dwarshuis,England,T20I,3,19,10,1,0,3,19.0,190.0
 BJ Dwarshuis,Hobart Hurricanes,BBL,9,79,53,5,9,2,15.8,149.06
 BJ Dwarshuis,India,ODI,1,19,29,1,1,1,19.0,65.52
@@ -9756,6 +9774,7 @@ BJ Holt,Sydney Sixers,BBL,1,4,5,0,0,0,4.0,80.0
 BJ Jacobs,Australia,T20I,1,20,21,0,1,0,20.0,95.24
 BJ Jacobs,Bangladesh,T20I,2,63,33,1,5,3,63.0,190.91
 BJ Jacobs,Guyana Amazon Warriors,CPL,1,26,25,1,0,2,26.0,104.0
+BJ Jacobs,Hobart Hurricanes,BBL,1,50,35,0,5,2,50.0,142.86
 BJ Jacobs,India,T20I,6,143,104,3,10,5,47.67,137.5
 BJ Jacobs,Islamabad United,PSL,1,0,1,1,0,0,0.0,0.0
 BJ Jacobs,Lahore Qalandars,PSL,2,16,11,1,0,2,16.0,145.45
@@ -9764,6 +9783,7 @@ BJ Jacobs,Peshawar Zalmi,PSL,1,34,27,1,1,3,34.0,125.93
 BJ Jacobs,Rawalpindiz,PSL,1,3,5,1,0,0,3.0,60.0
 BJ Jacobs,South Africa,T20I,1,44,30,0,1,3,44.0,146.67
 BJ Jacobs,St Kitts and Nevis Patriots,CPL,1,1,3,1,0,0,1.0,33.33
+BJ Jacobs,Sydney Sixers,BBL,1,1,6,1,0,0,1.0,16.67
 BJ Jacobs,Trinbago Knight Riders,CPL,1,8,11,1,1,0,8.0,72.73
 BJ Jacobs,Zimbabwe,T20I,1,0,2,1,0,0,0.0,0.0
 BJ Konstas,Czech Republic,T20I,1,14,15,1,0,0,14.0,93.33
@@ -9879,7 +9899,7 @@ BJ Watling,Zimbabwe,ODI,1,19,17,0,3,0,19.0,111.76
 BJ Watling,Zimbabwe,Test,4,334,581,3,39,0,111.33,57.49
 BJ Webster,Adelaide Strikers,BBL,10,289,241,6,22,7,48.17,119.92
 BJ Webster,Bangladesh,Test,2,17,32,3,3,0,5.67,53.12
-BJ Webster,Brisbane Heat,BBL,10,239,210,6,16,7,39.83,113.81
+BJ Webster,Brisbane Heat,BBL,11,253,220,7,18,7,36.14,115.0
 BJ Webster,England,Test,1,71,87,0,7,0,71.0,81.61
 BJ Webster,Hobart Hurricanes,BBL,9,283,231,7,19,7,40.43,122.51
 BJ Webster,India,Test,1,96,139,1,11,0,96.0,69.06
@@ -9916,7 +9936,7 @@ BKG Mendis,England,T20I,10,193,155,10,17,7,19.3,124.52
 BKG Mendis,England,Test,9,427,678,16,57,3,26.69,62.98
 BKG Mendis,Hong Kong,T20I,1,11,14,1,2,0,11.0,78.57
 BKG Mendis,Hyderabad Kingsmen,PSL,2,36,31,2,3,2,18.0,116.13
-BKG Mendis,India,ODI,16,446,563,14,53,6,31.86,79.22
+BKG Mendis,India,ODI,17,456,578,15,54,6,30.4,78.89
 BKG Mendis,India,T20I,9,315,222,9,29,13,35.0,141.89
 BKG Mendis,India,Test,4,256,381,7,38,1,36.57,67.19
 BKG Mendis,Ireland,ODI,2,8,8,2,1,0,4.0,100.0
@@ -9985,7 +10005,7 @@ BL Mooney,Royal Challengers Bengaluru,WPL,4,103,80,4,14,1,25.75,128.75
 BL Mooney,South Africa,ODI,7,270,283,5,39,0,54.0,95.41
 BL Mooney,South Africa,T20I,8,340,277,5,43,3,68.0,122.74
 BL Mooney,South Africa,Test,1,78,109,1,13,0,78.0,71.56
-BL Mooney,Sri Lanka,ODI,3,84,90,3,9,0,28.0,93.33
+BL Mooney,Sri Lanka,ODI,4,94,102,4,10,0,23.5,92.16
 BL Mooney,Sri Lanka,T20I,7,289,226,3,39,0,96.33,127.88
 BL Mooney,UP Warriorz,WPL,6,237,174,4,35,1,59.25,136.21
 BL Mooney,West Indies,ODI,7,238,307,3,16,1,79.33,77.52
@@ -10035,7 +10055,7 @@ BM Edmondson,Melbourne Stars,BBL,1,0,1,1,0,0,0.0,0.0
 BM Halliday,Australia,ODI,6,122,179,5,9,3,24.4,68.16
 BM Halliday,Australia,T20I,9,57,58,7,3,0,8.14,98.28
 BM Halliday,Bangladesh,ODI,1,69,104,1,5,1,69.0,66.35
-BM Halliday,Bangladesh,T20I,1,21,18,0,1,0,21.0,116.67
+BM Halliday,Bangladesh,T20I,2,70,49,0,6,0,70.0,142.86
 BM Halliday,England,ODI,16,424,610,14,44,3,30.29,69.51
 BM Halliday,England,T20I,20,248,277,16,20,2,15.5,89.53
 BM Halliday,India,ODI,6,233,273,6,24,4,38.83,85.35
@@ -10141,7 +10161,7 @@ BMAJ Mendis,West Indies,ODI,2,13,17,2,2,0,6.5,76.47
 BMAJ Mendis,West Indies,T20I,1,3,3,0,0,0,3.0,100.0
 BMAJ Mendis,Zimbabwe,ODI,1,7,8,1,1,0,7.0,87.5
 BMAJ Mendis,Zimbabwe,T20I,1,43,30,0,4,1,43.0,143.33
-BMSM Kumari,Australia,ODI,3,15,31,3,3,0,5.0,48.39
+BMSM Kumari,Australia,ODI,4,23,39,4,4,0,5.75,58.97
 BMSM Kumari,Australia,T20I,2,4,4,2,1,0,2.0,100.0
 BMSM Kumari,Bangladesh,ODI,1,1,4,1,0,0,1.0,25.0
 BMSM Kumari,England,ODI,3,8,19,3,0,0,2.67,42.11
@@ -10264,7 +10284,7 @@ BR McDermott,Adelaide Strikers,BBL,19,650,439,15,45,32,43.33,148.06
 BR McDermott,Antigua and Barbuda Falcons,CPL,2,22,23,2,2,0,11.0,95.65
 BR McDermott,Bangladesh,T20I,3,57,69,3,0,3,19.0,82.61
 BR McDermott,Barbados Royals,CPL,2,11,12,2,0,1,5.5,91.67
-BR McDermott,Brisbane Heat,BBL,13,291,220,10,18,13,29.1,132.27
+BR McDermott,Brisbane Heat,BBL,14,303,227,11,19,14,27.55,133.48
 BR McDermott,Hobart Hurricanes,BBL,1,0,2,1,0,0,0.0,0.0
 BR McDermott,Hyderabad Kingsmen,PSL,1,0,1,1,0,0,0.0,0.0
 BR McDermott,India,T20I,5,107,92,3,3,6,35.67,116.3
@@ -10709,6 +10729,7 @@ Bilal Tahir,Bhutan,T20I,1,11,5,1,1,1,11.0,220.0
 Bilal Tahir,Canada,ODI,1,5,5,1,1,0,5.0,100.0
 Bilal Tahir,Hong Kong,T20I,9,246,148,5,9,22,49.2,166.22
 Bilal Tahir,Iran,T20I,1,34,22,0,5,1,34.0,154.55
+Bilal Tahir,Italy,ODI,1,6,13,0,0,0,6.0,46.15
 Bilal Tahir,Japan,T20I,1,8,4,0,1,0,8.0,200.0
 Bilal Tahir,Jersey,ODI,1,33,45,1,1,2,33.0,73.33
 Bilal Tahir,Malaysia,T20I,5,38,38,5,1,2,7.6,100.0
@@ -10720,6 +10741,7 @@ Bilal Tahir,Qatar,T20I,7,63,43,2,3,5,31.5,146.51
 Bilal Tahir,Saudi Arabia,T20I,2,17,17,2,1,1,8.5,100.0
 Bilal Tahir,Singapore,T20I,2,44,24,1,2,4,44.0,183.33
 Bilal Tahir,Uganda,ODI,1,9,6,1,0,1,9.0,150.0
+Bilal Tahir,United Arab Emirates,ODI,1,7,5,0,0,1,7.0,140.0
 Bilal Tahir,United Arab Emirates,T20I,6,101,76,6,11,4,16.83,132.89
 Bilal Zalmai,Belgium,T20I,3,50,34,3,4,4,16.67,147.06
 Bilal Zalmai,Croatia,T20I,1,68,30,1,4,7,68.0,226.67
@@ -10921,6 +10943,7 @@ C Boyle,Japan,T20I,4,3,16,2,0,0,1.5,18.75
 C Boyle,Myanmar,T20I,1,2,9,0,0,0,2.0,22.22
 C Brennan,Austria,T20I,1,13,11,1,3,0,13.0,118.18
 C Brennan,Belgium,T20I,1,40,22,0,4,2,40.0,181.82
+C Brennan,Canada,ODI,1,56,33,1,1,4,56.0,169.7
 C Brennan,Cyprus,T20I,1,2,5,1,0,0,2.0,40.0
 C Brennan,Denmark,T20I,3,51,43,3,2,3,17.0,118.6
 C Brennan,Germany,T20I,2,19,23,2,0,1,9.5,82.61
@@ -11460,6 +11483,7 @@ C Murrombe,Rwanda,T20I,1,0,5,1,0,0,0.0,0.0
 C Murrombe,Tanzania,T20I,1,3,11,1,0,0,3.0,27.27
 C Murrombe,Zimbabwe,T20I,1,3,22,1,0,0,3.0,13.64
 C Musemez,Botswana,T20I,2,54,36,2,5,4,27.0,150.0
+C Musemez,Italy,ODI,1,13,37,1,1,0,13.0,35.14
 C Musemez,Jersey,ODI,1,27,50,1,4,0,27.0,54.0
 C Musemez,Kenya,T20I,3,62,47,3,7,2,20.67,131.91
 C Musemez,Kuwait,ODI,1,1,4,1,0,0,1.0,25.0
@@ -11784,6 +11808,7 @@ C Wright,Bermuda,T20I,8,35,51,7,2,0,5.0,68.63
 C Wright,Canada,T20I,7,29,47,5,1,0,5.8,61.7
 C Wright,Suriname,T20I,1,20,17,0,1,1,20.0,117.65
 C Wright,United States of America,T20I,2,15,28,0,1,0,15.0,53.57
+C Wyngaard,India,ODI,1,44,68,1,7,0,44.0,64.71
 C Wyngaard,India,Test,1,15,27,1,1,0,15.0,55.56
 C Zavoiu,Bulgaria,T20I,2,17,22,2,1,0,8.5,77.27
 C Zavoiu,Cyprus,T20I,1,1,2,0,0,0,1.0,50.0
@@ -11890,7 +11915,7 @@ CA Henry,Ireland,T20I,6,113,99,2,14,1,56.5,114.14
 CA Henry,Mumbai Indians,WPL,3,69,43,3,5,4,23.0,160.47
 CA Henry,New Zealand,ODI,4,94,96,4,13,0,23.5,97.92
 CA Henry,New Zealand,T20I,3,47,56,3,4,1,15.67,83.93
-CA Henry,Pakistan,ODI,10,109,108,9,9,3,12.11,100.93
+CA Henry,Pakistan,ODI,11,152,141,10,12,5,15.2,107.8
 CA Henry,Pakistan,T20I,13,126,100,6,11,2,21.0,126.0
 CA Henry,Royal Challengers Bengaluru,WPL,3,66,39,3,8,3,22.0,169.23
 CA Henry,Scotland,ODI,1,12,3,1,0,2,12.0,400.0
@@ -11945,6 +11970,7 @@ CA Ingram,Zimbabwe,ODI,2,144,134,2,9,4,72.0,107.46
 CA Ingram,Zimbabwe,T20I,2,15,13,2,3,0,7.5,115.38
 CA Keita,Botswana,T20I,1,4,11,1,0,0,4.0,36.36
 CA Keita,Cameroon,T20I,2,2,12,2,0,0,1.0,16.67
+CA Keita,Gambia,T20I,2,16,23,2,3,0,8.0,69.57
 CA Keita,Ghana,T20I,1,1,2,1,0,0,1.0,50.0
 CA Keita,Kenya,T20I,1,0,4,1,0,0,0.0,0.0
 CA Keita,Lesotho,T20I,2,36,36,2,4,2,18.0,100.0
@@ -12042,6 +12068,7 @@ CA Soper,United States of America,ODI,7,78,142,6,3,1,13.0,54.93
 CA Soper,United States of America,T20I,1,3,6,0,0,0,3.0,50.0
 CA Soper,West Indies,ODI,1,1,8,1,0,0,1.0,12.5
 CA Soper,West Indies,T20I,1,10,9,1,1,0,10.0,111.11
+CA Vidler,Sydney Sixers,BBL,1,6,7,1,0,1,6.0,85.71
 CA Wakim,Adelaide Strikers,BBL,1,7,6,1,1,0,7.0,116.67
 CA Wakim,Brisbane Heat,BBL,1,0,2,1,0,0,0.0,0.0
 CA Wakim,Melbourne Renegades,BBL,2,24,29,2,2,0,12.0,82.76
@@ -12677,7 +12704,7 @@ CJ Gannon,Melbourne Renegades,BBL,1,0,2,1,0,0,0.0,0.0
 CJ Gannon,Melbourne Stars,BBL,3,9,10,1,0,0,9.0,90.0
 CJ Gannon,Perth Scorchers,BBL,1,1,3,1,0,0,1.0,33.33
 CJ Gannon,Sydney Thunder,BBL,1,2,5,0,0,0,2.0,40.0
-CJ Green,Adelaide Strikers,BBL,13,76,68,9,3,1,8.44,111.76
+CJ Green,Adelaide Strikers,BBL,14,95,77,10,5,2,9.5,123.38
 CJ Green,Antigua and Barbuda Falcons,CPL,2,25,15,0,2,1,25.0,166.67
 CJ Green,Barbados Royals,CPL,5,35,34,4,3,1,8.75,102.94
 CJ Green,Barbados Tridents,CPL,2,17,10,2,3,0,8.5,170.0
@@ -12861,6 +12888,7 @@ CJO Smith,South Africa,T20I,1,0,1,1,0,0,0.0,0.0
 CJPF Kalugamage,England,T20I,1,0,1,0,0,0,0.0,0.0
 CJPF Kalugamage,Germany,T20I,1,2,6,1,0,0,2.0,33.33
 CJPF Kalugamage,Ireland,T20I,2,13,16,1,0,0,13.0,81.25
+CJPF Kalugamage,Kuwait,ODI,1,14,13,1,1,1,14.0,107.69
 CJPF Kalugamage,Namibia,ODI,1,14,33,1,3,0,14.0,42.42
 CJPF Kalugamage,Scotland,T20I,2,7,13,0,0,0,7.0,53.85
 CJPF Kalugamage,Sweden,T20I,1,6,5,1,1,0,6.0,120.0
@@ -13713,7 +13741,7 @@ CSN Mbelel,Nigeria,T20I,1,2,5,0,0,0,2.0,40.0
 CSN Mbelel,Rwanda,T20I,2,2,10,1,0,0,2.0,20.0
 CSN Mbelel,Tanzania,T20I,1,3,4,1,0,0,3.0,75.0
 CSN Mbelel,Uganda,T20I,2,0,13,1,0,0,0.0,0.0
-CT Bancroft,Adelaide Strikers,BBL,12,288,231,11,24,3,26.18,124.68
+CT Bancroft,Adelaide Strikers,BBL,13,342,260,12,28,6,28.5,131.54
 CT Bancroft,Brisbane Heat,BBL,13,417,331,10,32,10,41.7,125.98
 CT Bancroft,England,Test,7,223,611,10,26,1,22.3,36.5
 CT Bancroft,Hobart Hurricanes,BBL,10,180,151,9,15,4,20.0,119.21
@@ -13786,6 +13814,7 @@ CV Anto,Bhutan,T20I,1,13,3,0,0,2,13.0,433.33
 CV Anto,Cambodia,T20I,1,22,9,1,3,1,22.0,244.44
 CV Anto,Canada,ODI,1,2,7,1,0,0,2.0,28.57
 CV Anto,Hong Kong,T20I,9,124,114,8,9,8,15.5,108.77
+CV Anto,Italy,ODI,1,8,12,1,1,0,8.0,66.67
 CV Anto,Japan,T20I,1,34,28,1,3,1,34.0,121.43
 CV Anto,Jersey,ODI,1,9,13,1,0,1,9.0,69.23
 CV Anto,Malaysia,T20I,3,49,26,3,3,5,16.33,188.46
@@ -13800,6 +13829,7 @@ CV Anto,Saudi Arabia,T20I,3,51,32,3,3,3,17.0,159.38
 CV Anto,Singapore,T20I,1,1,5,1,0,0,1.0,20.0
 CV Anto,Tanzania,T20I,1,1,4,1,0,0,1.0,25.0
 CV Anto,Uganda,ODI,1,0,1,1,0,0,0.0,0.0
+CV Anto,United Arab Emirates,ODI,1,126,101,1,20,4,126.0,124.75
 CV Anto,United Arab Emirates,T20I,3,64,32,3,4,6,21.33,200.0
 CV Anto,Vanuatu,T20I,2,51,34,0,3,3,51.0,150.0
 CV Harrison,Bulgaria,T20I,1,2,4,0,0,0,2.0,50.0
@@ -13818,6 +13848,7 @@ CV Varun,Royal Challengers Bangalore,IPL,3,19,29,0,2,0,19.0,65.52
 CV Varun,South Africa,T20I,2,0,5,1,0,0,0.0,0.0
 CV Varun,Sri Lanka,T20I,1,0,2,1,0,0,0.0,0.0
 CV Varun,Sunrisers Hyderabad,IPL,1,0,1,1,0,0,0.0,0.0
+CW Perchard,Canada,ODI,1,2,1,0,0,0,2.0,200.0
 CW Perchard,Canada,T20I,1,0,1,0,0,0,0.0,0.0
 CW Perchard,Cyprus,T20I,1,3,10,1,0,0,3.0,30.0
 CW Perchard,Denmark,T20I,3,28,19,2,2,2,14.0,147.37
@@ -15229,7 +15260,7 @@ DA Payne,Royal Challengers Bengaluru,IPL,1,6,5,0,0,0,6.0,120.0
 DA Payne,Sydney Sixers,BBL,2,6,5,1,0,0,6.0,120.0
 DA Rankin,Hong Kong,T20I,1,15,17,1,1,1,15.0,88.24
 DA Senthil,Lesotho,T20I,1,7,15,1,0,0,7.0,46.67
-DA Warner,Adelaide Strikers,BBL,3,87,66,2,10,1,43.5,131.82
+DA Warner,Adelaide Strikers,BBL,4,163,112,3,19,3,54.33,145.54
 DA Warner,Bangladesh,ODI,3,259,252,2,23,5,129.5,102.78
 DA Warner,Bangladesh,T20I,5,152,104,4,16,8,38.0,146.15
 DA Warner,Bangladesh,Test,2,251,397,4,25,1,62.75,63.22
@@ -15418,7 +15449,7 @@ DB Sharma,Pakistan,ODI,4,122,226,3,8,0,40.67,53.98
 DB Sharma,Pakistan,T20I,5,47,44,2,5,0,23.5,106.82
 DB Sharma,Royal Challengers Bangalore,WPL,3,68,50,2,10,1,34.0,136.0
 DB Sharma,Royal Challengers Bengaluru,WPL,4,126,92,2,15,3,63.0,136.96
-DB Sharma,South Africa,ODI,17,502,677,13,49,5,38.62,74.15
+DB Sharma,South Africa,ODI,18,534,725,14,52,5,38.14,73.66
 DB Sharma,South Africa,T20I,13,188,177,7,16,1,26.86,106.21
 DB Sharma,South Africa,Test,2,7,32,2,0,0,3.5,21.88
 DB Sharma,Sri Lanka,ODI,9,305,422,7,25,2,43.57,72.27
@@ -16143,7 +16174,7 @@ DJS Dottin,Ireland,T20I,3,40,51,3,4,0,13.33,78.43
 DJS Dottin,Mumbai Indians,WPL,2,17,17,2,2,0,8.5,100.0
 DJS Dottin,New Zealand,ODI,6,75,79,6,10,1,12.5,94.94
 DJS Dottin,New Zealand,T20I,9,198,157,8,17,8,24.75,126.11
-DJS Dottin,Pakistan,ODI,11,480,565,8,58,8,60.0,84.96
+DJS Dottin,Pakistan,ODI,12,507,595,8,59,8,63.38,85.21
 DJS Dottin,Pakistan,T20I,13,309,255,11,29,15,28.09,121.18
 DJS Dottin,Royal Challengers Bengaluru,WPL,3,65,52,1,6,2,65.0,125.0
 DJS Dottin,Scotland,T20I,2,42,31,1,2,2,42.0,135.48
@@ -16412,6 +16443,7 @@ DM Nakrani,Bahrain,T20I,2,8,7,1,0,1,8.0,114.29
 DM Nakrani,Botswana,T20I,4,41,43,3,2,2,13.67,95.35
 DM Nakrani,Ghana,T20I,3,24,18,2,0,3,12.0,133.33
 DM Nakrani,Hong Kong,T20I,1,11,9,1,1,1,11.0,122.22
+DM Nakrani,Italy,ODI,1,46,37,0,0,5,46.0,124.32
 DM Nakrani,Jersey,ODI,1,48,22,1,1,5,48.0,218.18
 DM Nakrani,Jersey,T20I,1,9,7,1,0,1,9.0,128.57
 DM Nakrani,Kenya,T20I,13,379,261,8,22,26,47.38,145.21
@@ -16491,7 +16523,7 @@ DN Wellalage,Australia,ODI,5,75,115,5,4,2,15.0,65.22
 DN Wellalage,Bangladesh,ODI,5,26,63,3,1,0,8.67,41.27
 DN Wellalage,England,ODI,8,142,123,6,14,4,23.67,115.45
 DN Wellalage,England,T20I,3,52,45,3,6,2,17.33,115.56
-DN Wellalage,India,ODI,8,193,218,6,14,6,32.17,88.53
+DN Wellalage,India,ODI,9,287,283,7,23,13,41.0,101.41
 DN Wellalage,Ireland,T20I,1,10,13,1,0,0,10.0,76.92
 DN Wellalage,New Zealand,ODI,1,18,17,1,3,0,18.0,105.88
 DN Wellalage,New Zealand,T20I,3,41,39,2,3,2,20.5,105.13
@@ -16838,7 +16870,7 @@ DR Patankar,Romania,T20I,1,18,11,1,1,1,18.0,163.64
 DR Patankar,Switzerland,T20I,2,37,30,2,4,1,18.5,123.33
 DR Salpietro,Perth Scorchers,BBL,1,1,6,1,0,0,1.0,16.67
 DR Salpietro,Sydney Sixers,BBL,1,12,21,1,0,0,12.0,57.14
-DR Sams,Adelaide Strikers,BBL,12,97,69,10,7,6,9.7,140.58
+DR Sams,Adelaide Strikers,BBL,13,103,72,11,8,6,9.36,143.06
 DR Sams,Antigua and Barbuda Falcons,CPL,2,11,17,2,0,0,5.5,64.71
 DR Sams,Brisbane Heat,BBL,12,195,104,9,12,16,21.67,187.5
 DR Sams,Chennai Super Kings,IPL,2,6,9,2,1,0,3.0,66.67
@@ -17277,7 +17309,7 @@ Danyal Raja,Serbia,T20I,1,19,12,1,2,1,19.0,158.33
 Danyal Raja,Spain,T20I,1,0,3,1,0,0,0.0,0.0
 Danyal Raja,Turkey,T20I,1,12,12,1,1,0,12.0,100.0
 David Demba,Lesotho,T20I,1,9,6,1,0,1,9.0,150.0
-David Demba,Mali,T20I,2,43,38,2,3,1,21.5,113.16
+David Demba,Mali,T20I,3,52,52,3,3,1,17.33,100.0
 David Demba,Mozambique,T20I,1,45,29,0,3,3,45.0,155.17
 David Demba,Nigeria,T20I,1,19,8,1,1,2,19.0,237.5
 David Demba,Uganda,T20I,1,1,2,1,0,0,1.0,50.0
@@ -17393,7 +17425,7 @@ Dilara Akter,Malaysia,T20I,1,33,20,1,4,1,33.0,165.0
 Dilara Akter,Namibia,T20I,1,25,17,1,4,1,25.0,147.06
 Dilara Akter,Netherlands,T20I,5,141,108,5,15,4,28.2,130.56
 Dilara Akter,New Zealand,ODI,1,8,18,1,2,0,8.0,44.44
-Dilara Akter,New Zealand,T20I,4,18,45,3,3,0,6.0,40.0
+Dilara Akter,New Zealand,T20I,5,57,83,4,9,0,14.25,68.67
 Dilara Akter,Pakistan,ODI,1,13,14,1,2,0,13.0,92.86
 Dilara Akter,Pakistan,T20I,3,26,25,3,4,0,8.67,104.0
 Dilara Akter,Papua New Guinea,T20I,1,35,29,1,4,1,35.0,120.69
@@ -17415,7 +17447,7 @@ Dipanjan Dey,Denmark,T20I,1,15,16,1,1,0,15.0,93.75
 Dipanjan Dey,Finland,T20I,2,16,10,1,0,1,16.0,160.0
 Disha Biswas,Australia,ODI,1,13,26,0,1,0,13.0,50.0
 Disha Biswas,Netherlands,T20I,1,2,1,0,0,0,2.0,200.0
-Disha Biswas,New Zealand,T20I,1,15,16,0,2,0,15.0,93.75
+Disha Biswas,New Zealand,T20I,2,17,18,1,2,0,17.0,94.44
 Disha Biswas,Pakistan,T20I,1,4,2,0,0,0,4.0,200.0
 Disna Jayasooriya,Mongolia,T20I,1,0,2,1,0,0,0.0,0.0
 Divya Kandpal,Austria,T20I,1,0,1,1,0,0,0.0,0.0
@@ -18072,7 +18104,7 @@ EA Perry,Pakistan,T20I,9,220,173,3,22,4,73.33,127.17
 EA Perry,South Africa,ODI,8,341,427,5,34,3,68.2,79.86
 EA Perry,South Africa,T20I,8,118,97,7,13,0,16.86,121.65
 EA Perry,South Africa,Test,1,3,6,1,0,0,3.0,50.0
-EA Perry,Sri Lanka,ODI,5,144,166,2,11,1,72.0,86.75
+EA Perry,Sri Lanka,ODI,6,186,214,2,15,1,93.0,86.92
 EA Perry,Sri Lanka,T20I,3,27,23,1,3,0,27.0,117.39
 EA Perry,UP Warriorz,WPL,6,246,167,5,27,8,49.2,147.31
 EA Perry,West Indies,ODI,14,495,595,5,37,7,99.0,83.19
@@ -18416,6 +18448,7 @@ EMDY Munaweera,St Kitts and Nevis Patriots,CPL,2,20,31,2,3,0,10.0,64.52
 EMDY Munaweera,St Lucia Zouks,CPL,2,49,41,2,3,3,24.5,119.51
 EMDY Munaweera,Trinidad & Tobago Red Steel,CPL,2,49,38,2,6,2,24.5,128.95
 EMDY Munaweera,Zimbabwe,T20I,1,17,19,1,3,0,17.0,89.47
+EMKNH Senavirathna,Australia,ODI,1,50,72,1,5,0,50.0,69.44
 EMKNH Senavirathna,Bangladesh,ODI,2,22,27,2,2,0,11.0,81.48
 EMKNH Senavirathna,Bangladesh,T20I,1,11,9,0,0,0,11.0,122.22
 EMKNH Senavirathna,England,T20I,1,0,2,1,0,0,0.0,0.0
@@ -18809,7 +18842,7 @@ F Campbell,Eswatini,T20I,1,0,4,1,0,0,0.0,0.0
 F Campbell,Ghana,T20I,1,18,23,1,2,0,18.0,78.26
 F Campbell,Kenya,T20I,1,0,1,1,0,0,0.0,0.0
 F Campbell,Lesotho,T20I,1,0,1,1,0,0,0.0,0.0
-F Campbell,Mali,T20I,1,0,1,1,0,0,0.0,0.0
+F Campbell,Mali,T20I,2,21,16,1,2,1,21.0,131.25
 F Campbell,Mozambique,T20I,3,44,44,3,4,2,14.67,100.0
 F Campbell,Nigeria,T20I,1,25,20,1,1,2,25.0,125.0
 F Campbell,Uganda,T20I,1,0,1,1,0,0,0.0,0.0
@@ -19226,6 +19259,7 @@ FC Wilson,Sri Lanka,ODI,3,38,38,2,3,1,19.0,100.0
 FC Wilson,West Indies,ODI,2,9,16,1,0,0,9.0,56.25
 FC Wilson,West Indies,T20I,5,28,31,4,1,0,7.0,90.32
 FDM Devonshire,Australia,T20I,2,13,20,2,2,0,6.5,65.0
+FDM Devonshire,Bangladesh,T20I,1,32,18,0,2,2,32.0,177.78
 FDM Devonshire,South Africa,ODI,1,9,6,1,1,0,9.0,150.0
 FDM Karunaratne,Australia,ODI,1,97,108,1,9,0,97.0,89.81
 FDM Karunaratne,Australia,Test,12,469,963,23,51,1,20.39,48.7
@@ -19821,7 +19855,7 @@ Fatima Sana,Sri Lanka,ODI,4,82,90,3,7,1,27.33,91.11
 Fatima Sana,Sri Lanka,T20I,4,120,85,1,12,4,120.0,141.18
 Fatima Sana,Thailand,ODI,1,62,59,0,6,1,62.0,105.08
 Fatima Sana,Thailand,T20I,2,21,15,2,3,1,10.5,140.0
-Fatima Sana,West Indies,ODI,12,131,218,10,12,1,13.1,60.09
+Fatima Sana,West Indies,ODI,13,208,292,10,18,5,20.8,71.23
 Fatima Sana,West Indies,T20I,12,149,125,7,14,2,21.29,119.2
 Fatima Sana,Zimbabwe,ODI,3,53,28,1,4,3,53.0,189.29
 Fatima Sana,Zimbabwe,T20I,2,83,32,0,13,2,83.0,259.38
@@ -20586,6 +20620,7 @@ G Voll,Pakistan,T20I,1,39,28,1,7,0,39.0,139.29
 G Voll,Royal Challengers Bengaluru,WPL,1,99,56,0,17,1,99.0,176.79
 G Voll,South Africa,ODI,1,38,38,0,7,0,38.0,100.0
 G Voll,South Africa,T20I,1,0,4,1,0,0,0.0,0.0
+G Voll,Sri Lanka,ODI,1,29,34,1,3,0,29.0,85.29
 G Voll,UP Warriorz,WPL,1,16,15,1,2,0,16.0,106.67
 G Voll,West Indies,ODI,3,88,78,3,12,2,29.33,112.82
 G Voll,West Indies,T20I,4,164,97,4,18,8,41.0,169.07
@@ -20962,7 +20997,7 @@ GE Mathurin,Barbados Tridents,CPL,1,0,1,1,0,0,0.0,0.0
 GE Mathurin,Guyana Amazon Warriors,CPL,2,4,3,0,0,0,4.0,133.33
 GE Plimmer,Australia,T20I,11,232,228,10,26,2,23.2,101.75
 GE Plimmer,Bangladesh,ODI,1,4,18,1,0,0,4.0,22.22
-GE Plimmer,Bangladesh,T20I,4,85,67,4,9,2,21.25,126.87
+GE Plimmer,Bangladesh,T20I,5,88,77,5,9,2,17.6,114.29
 GE Plimmer,England,ODI,9,137,201,7,17,0,19.57,68.16
 GE Plimmer,England,T20I,9,63,76,9,6,0,7.0,82.89
 GE Plimmer,India,ODI,4,135,167,4,22,2,33.75,80.84
@@ -21358,14 +21393,14 @@ GK Diviya,Oman,T20I,1,25,36,0,1,0,25.0,69.44
 GK Diviya,Qatar,T20I,1,7,10,1,1,0,7.0,70.0
 GK Diviya,Thailand,T20I,2,8,36,2,0,0,4.0,22.22
 GK Diviya,United Arab Emirates,T20I,1,4,6,1,1,0,4.0,66.67
-GK Ghalley,Bahrain,T20I,8,77,75,7,6,3,11.0,102.67
+GK Ghalley,Bahrain,T20I,10,99,90,8,7,5,12.38,110.0
 GK Ghalley,Cambodia,T20I,1,14,14,0,1,0,14.0,100.0
 GK Ghalley,China,T20I,1,28,21,0,3,1,28.0,133.33
 GK Ghalley,Indonesia,T20I,1,9,13,1,0,1,9.0,69.23
 GK Ghalley,Japan,T20I,1,13,19,1,1,1,13.0,68.42
 GK Ghalley,Kuwait,T20I,1,7,5,1,0,1,7.0,140.0
 GK Ghalley,Malaysia,T20I,3,23,42,3,2,0,7.67,54.76
-GK Ghalley,Maldives,T20I,5,56,62,4,1,3,14.0,90.32
+GK Ghalley,Maldives,T20I,6,58,66,5,1,3,11.6,87.88
 GK Ghalley,Myanmar,T20I,5,44,35,5,0,5,8.8,125.71
 GK Ghalley,Qatar,T20I,2,22,27,2,3,0,11.0,81.48
 GK Ghalley,Saudi Arabia,T20I,1,20,20,1,3,0,20.0,100.0
@@ -21458,11 +21493,13 @@ GP Meade,Guernsey,T20I,1,6,4,1,1,0,6.0,150.0
 GP Meade,Ireland,T20I,3,63,54,3,6,1,21.0,116.67
 GP Meade,Isle of Man,T20I,1,8,6,0,0,0,8.0,133.33
 GP Meade,Jersey,T20I,4,29,43,4,3,0,7.25,67.44
+GP Meade,Kuwait,ODI,1,11,21,0,0,0,11.0,52.38
 GP Meade,Luxembourg,T20I,1,2,3,0,0,0,2.0,66.67
 GP Meade,Namibia,ODI,1,3,13,1,0,0,3.0,23.08
 GP Meade,Scotland,T20I,2,4,9,2,0,0,2.0,44.44
 GP Meade,Spain,T20I,1,27,26,0,1,1,27.0,103.85
 GP Meade,Sweden,T20I,1,5,3,1,1,0,5.0,166.67
+GP Meade,Uganda,ODI,1,15,7,0,0,2,15.0,214.29
 GP Meade,United Arab Emirates,ODI,1,0,1,1,0,0,0.0,0.0
 GP Meade,West Indies,T20I,1,4,8,1,0,0,4.0,50.0
 GP Swann,Australia,ODI,10,109,117,9,9,1,12.11,93.16
@@ -21577,7 +21614,7 @@ GS Sandhu,Hobart Hurricanes,BBL,8,65,55,5,5,1,13.0,118.18
 GS Sandhu,Melbourne Renegades,BBL,2,4,9,1,0,0,4.0,44.44
 GS Sandhu,Melbourne Stars,BBL,4,36,32,1,3,1,36.0,112.5
 GS Sandhu,Perth Scorchers,BBL,6,31,32,0,3,0,31.0,96.88
-GS Sandhu,Sydney Sixers,BBL,4,8,10,1,0,0,8.0,80.0
+GS Sandhu,Sydney Sixers,BBL,5,12,13,2,1,0,6.0,92.31
 GS Sandhu,Sydney Thunder,BBL,1,0,1,0,0,0,0.0,0.0
 GSNFG Jayasuriya,Australia,T20I,1,12,15,1,0,0,12.0,80.0
 GSNFG Jayasuriya,Bangladesh,ODI,1,13,7,1,1,1,13.0,185.71
@@ -21792,7 +21829,7 @@ Gull Feroza,Sri Lanka,ODI,3,145,145,3,20,0,48.33,100.0
 Gull Feroza,Sri Lanka,T20I,7,51,69,7,4,0,7.29,73.91
 Gull Feroza,Thailand,T20I,2,16,17,2,1,0,8.0,94.12
 Gull Feroza,United Arab Emirates,T20I,1,62,55,0,8,0,62.0,112.73
-Gull Feroza,West Indies,ODI,1,2,10,1,0,0,2.0,20.0
+Gull Feroza,West Indies,ODI,2,2,13,2,0,0,1.0,15.38
 Gull Feroza,West Indies,T20I,7,68,94,5,8,0,13.6,72.34
 Gull Feroza,Zimbabwe,ODI,3,256,247,2,34,0,128.0,103.64
 Gull Feroza,Zimbabwe,T20I,2,46,32,2,9,0,23.0,143.75
@@ -21857,7 +21894,7 @@ Gurkeerat Singh,Sunrisers Hyderabad,IPL,5,127,109,4,14,2,31.75,116.51
 Gurnoor Brar,England,ODI,2,25,29,1,1,1,25.0,86.21
 Gurnoor Brar,New Zealand,ODI,1,2,13,1,0,0,2.0,15.38
 Gurnoor Brar,New Zealand,Test,1,10,46,1,1,0,10.0,21.74
-Gurnoor Brar,Sri Lanka,ODI,1,11,6,1,1,1,11.0,183.33
+Gurnoor Brar,Sri Lanka,ODI,2,11,9,2,1,1,5.5,122.22
 Gurnoor Brar,West Indies,ODI,1,8,6,0,1,0,8.0,133.33
 Gurpratap Singh,Estonia,T20I,2,25,14,2,1,3,12.5,178.57
 Gurpratap Singh,Finland,T20I,1,27,15,1,5,0,27.0,180.0
@@ -21903,6 +21940,7 @@ H Bosnic,Bulgaria,T20I,1,2,11,1,0,0,2.0,18.18
 H Bosnic,Serbia,T20I,2,27,58,1,2,0,27.0,46.55
 H Carlyon,Austria,T20I,1,11,6,1,2,0,11.0,183.33
 H Carlyon,Belgium,T20I,1,3,4,1,0,0,3.0,75.0
+H Carlyon,Canada,ODI,1,58,80,1,5,3,58.0,72.5
 H Carlyon,Canada,T20I,1,12,13,1,2,0,12.0,92.31
 H Carlyon,Croatia,T20I,1,83,42,1,5,7,83.0,197.62
 H Carlyon,Cyprus,T20I,1,10,8,1,1,0,10.0,125.0
@@ -22184,7 +22222,7 @@ H Kaur,Pakistan,ODI,4,58,106,4,4,1,14.5,54.72
 H Kaur,Pakistan,T20I,12,206,243,6,15,1,34.33,84.77
 H Kaur,Royal Challengers Bangalore,WPL,3,35,36,3,4,0,11.67,97.22
 H Kaur,Royal Challengers Bengaluru,WPL,4,110,85,4,13,3,27.5,129.41
-H Kaur,South Africa,ODI,19,620,756,12,64,7,51.67,82.01
+H Kaur,South Africa,ODI,20,730,859,13,73,9,56.15,84.98
 H Kaur,South Africa,T20I,14,350,291,10,35,8,35.0,120.27
 H Kaur,South Africa,Test,2,211,364,2,21,1,105.5,57.97
 H Kaur,Sri Lanka,ODI,10,275,343,10,25,3,27.5,80.17
@@ -22330,7 +22368,7 @@ H Lin Oo,Thailand,T20I,2,6,21,1,0,0,6.0,28.57
 H Lin Oo,Timor-Leste,T20I,2,59,37,0,8,0,59.0,159.46
 H Little,Thailand,T20I,1,2,4,1,0,0,2.0,50.0
 H Lui,United Arab Emirates,T20I,1,1,7,1,0,0,1.0,14.29
-H Madavi,Australia,ODI,3,85,134,2,11,0,42.5,63.43
+H Madavi,Australia,ODI,4,86,140,3,11,0,28.67,61.43
 H Madavi,Australia,T20I,6,99,128,4,10,0,24.75,77.34
 H Madavi,Bangladesh,ODI,6,145,193,4,16,2,36.25,75.13
 H Madavi,Bangladesh,T20I,11,425,367,6,41,7,70.83,115.8
@@ -22519,6 +22557,7 @@ H Thaker,Bahrain,T20I,2,31,18,1,4,1,31.0,172.22
 H Thaker,Bermuda,T20I,4,108,87,2,6,3,54.0,124.14
 H Thaker,Cayman Islands,T20I,5,131,99,4,5,8,32.75,132.32
 H Thaker,Italy,ODI,1,20,36,1,1,0,20.0,55.56
+H Thaker,Jersey,ODI,1,22,34,1,3,0,22.0,64.71
 H Thaker,Kuwait,ODI,1,58,98,1,4,1,58.0,59.18
 H Thaker,Namibia,ODI,5,67,140,5,3,0,13.4,47.86
 H Thaker,Namibia,T20I,2,14,25,2,0,0,7.0,56.0
@@ -22742,10 +22781,11 @@ HD Rutherford,Sri Lanka,Test,2,105,195,4,15,0,26.25,53.85
 HD Rutherford,West Indies,Test,5,190,382,8,26,2,23.75,49.74
 HD Weibgen,Adelaide Strikers,BBL,2,38,44,2,1,2,19.0,86.36
 HD Weibgen,Brisbane Heat,BBL,1,11,8,1,0,1,11.0,137.5
+HD Weibgen,Hobart Hurricanes,BBL,1,4,7,1,1,0,4.0,57.14
 HD Weibgen,Melbourne Renegades,BBL,1,38,20,0,4,2,38.0,190.0
 HD Weibgen,Melbourne Stars,BBL,2,12,13,2,1,0,6.0,92.31
 HD Weibgen,Perth Scorchers,BBL,2,15,18,1,0,1,15.0,83.33
-HD Weibgen,Sydney Sixers,BBL,3,33,38,2,0,1,16.5,86.84
+HD Weibgen,Sydney Sixers,BBL,4,62,53,3,4,3,20.67,116.98
 HD Weibgen,Sydney Thunder,BBL,1,30,26,1,2,0,30.0,115.38
 HDJ Siegers,Australia,T20I,1,9,15,1,1,0,9.0,60.0
 HDJ Siegers,Bangladesh,T20I,6,98,85,6,13,0,16.33,115.29
@@ -23089,6 +23129,7 @@ HJ Manenti,Hobart Hurricanes,BBL,1,3,7,1,0,0,3.0,42.86
 HJ Manenti,Ireland,T20I,4,52,53,3,5,0,17.33,98.11
 HJ Manenti,Isle of Man,T20I,1,31,30,1,1,1,31.0,103.33
 HJ Manenti,Jersey,T20I,1,1,2,1,0,0,1.0,50.0
+HJ Manenti,Kuwait,ODI,1,8,13,1,0,0,8.0,61.54
 HJ Manenti,Luxembourg,T20I,1,30,26,0,3,1,30.0,115.38
 HJ Manenti,Melbourne Stars,BBL,1,7,9,1,0,1,7.0,77.78
 HJ Manenti,Namibia,ODI,1,14,10,1,2,1,14.0,140.0
@@ -23100,6 +23141,7 @@ HJ Manenti,Scotland,T20I,3,79,65,3,3,4,26.33,121.54
 HJ Manenti,Sweden,T20I,1,2,3,1,0,0,2.0,66.67
 HJ Manenti,Sydney Sixers,BBL,1,8,3,0,0,1,8.0,266.67
 HJ Manenti,Sydney Thunder,BBL,1,3,3,1,0,0,3.0,100.0
+HJ Manenti,Uganda,ODI,1,106,111,1,6,4,106.0,95.5
 HJ Manenti,United Arab Emirates,ODI,1,35,43,1,2,2,35.0,81.4
 HJ Manenti,West Indies,T20I,1,8,10,1,0,1,8.0,80.0
 HJ Nielsen,Brisbane Heat,BBL,7,149,107,7,17,2,21.29,139.25
@@ -23186,7 +23228,7 @@ HK Matthews,Ireland,ODI,6,401,365,5,53,6,80.2,109.86
 HK Matthews,Ireland,T20I,10,449,340,6,50,15,74.83,132.06
 HK Matthews,New Zealand,ODI,8,263,356,8,31,1,32.88,73.88
 HK Matthews,New Zealand,T20I,12,313,288,12,38,4,26.08,108.68
-HK Matthews,Pakistan,ODI,14,627,778,11,77,1,57.0,80.59
+HK Matthews,Pakistan,ODI,15,655,822,12,79,1,54.58,79.68
 HK Matthews,Pakistan,T20I,16,456,393,16,64,1,28.5,116.03
 HK Matthews,Royal Challengers Bangalore,WPL,5,168,113,4,23,5,42.0,148.67
 HK Matthews,Royal Challengers Bengaluru,WPL,3,90,65,3,16,0,30.0,138.46
@@ -23865,6 +23907,7 @@ Hamza Tariq,Hong Kong,T20I,1,17,13,1,3,0,17.0,130.77
 Hamza Tariq,Ireland,ODI,2,28,56,2,1,1,14.0,50.0
 Hamza Tariq,Ireland,T20I,1,0,1,1,0,0,0.0,0.0
 Hamza Tariq,Italy,ODI,1,4,11,1,0,0,4.0,36.36
+Hamza Tariq,Jersey,ODI,1,22,20,1,4,0,22.0,110.0
 Hamza Tariq,Jersey,T20I,1,0,2,1,0,0,0.0,0.0
 Hamza Tariq,Kenya,ODI,1,0,4,1,0,0,0.0,0.0
 Hamza Tariq,Kenya,T20I,2,26,23,2,0,2,13.0,113.04
@@ -24053,6 +24096,7 @@ Harpreet Singh,Gujarat Titans,IPL,1,14,19,1,0,0,14.0,73.68
 Harpreet Singh,Italy,ODI,1,5,9,1,0,0,5.0,55.56
 Harpreet Singh,Jersey,ODI,1,17,27,0,1,0,17.0,62.96
 Harpreet Singh,Kolkata Knight Riders,IPL,1,6,6,1,0,0,6.0,100.0
+Harpreet Singh,Kuwait,ODI,1,52,81,1,2,1,52.0,64.2
 Harpreet Singh,Lucknow Super Giants,IPL,1,22,22,1,3,0,22.0,100.0
 Harpreet Singh,Malaysia,T20I,2,39,32,2,4,1,19.5,121.88
 Harpreet Singh,Mumbai Indians,IPL,2,54,43,2,6,2,27.0,125.58
@@ -24471,6 +24515,7 @@ I Danladi,Uganda,T20I,9,180,169,9,11,8,20.0,106.51
 I Danladi,United Arab Emirates,T20I,2,23,36,2,1,1,11.5,63.89
 I Danladi,Zambia,T20I,4,211,140,3,16,10,70.33,150.71
 I Danladi,Zimbabwe,T20I,2,29,20,1,2,2,29.0,145.0
+I Dulani,Australia,ODI,1,0,6,1,0,0,0.0,0.0
 I Dulani,Bangladesh,ODI,4,126,203,4,14,0,31.5,62.07
 I Dulani,Bangladesh,T20I,4,113,86,4,17,0,28.25,131.4
 I Dulani,England,ODI,1,5,5,1,1,0,5.0,100.0
@@ -25021,7 +25066,7 @@ IG Holland,Papua New Guinea,ODI,1,3,6,1,0,0,3.0,50.0
 IG Holland,Scotland,ODI,4,84,83,4,4,2,21.0,101.2
 IG Holland,United Arab Emirates,ODI,3,54,83,3,1,1,18.0,65.06
 IG Sharp,Australia,T20I,2,14,11,1,1,1,14.0,127.27
-IG Sharp,Bangladesh,T20I,2,73,50,1,5,4,73.0,146.0
+IG Sharp,Bangladesh,T20I,3,126,85,2,13,4,63.0,148.24
 IG Sharp,England,ODI,1,6,10,1,0,0,6.0,60.0
 IG Sharp,England,T20I,3,26,25,2,1,1,13.0,104.0
 IG Sharp,Ireland,T20I,1,36,28,1,4,0,36.0,128.57
@@ -25411,8 +25456,8 @@ Ibrahim Rahimi,Hungary,T20I,1,38,14,1,1,4,38.0,271.43
 Ibrahim Rahimi,Portugal,T20I,2,9,8,2,0,1,4.5,112.5
 Ibrahim Rahimi,Sweden,T20I,4,84,59,2,1,8,42.0,142.37
 Ibrahim Rahimi,Turkey,T20I,1,5,3,1,1,0,5.0,166.67
-Ibrahim Rizan,Bahrain,T20I,2,8,14,1,0,1,8.0,57.14
-Ibrahim Rizan,Bhutan,T20I,6,39,38,1,3,1,39.0,102.63
+Ibrahim Rizan,Bahrain,T20I,3,15,21,2,1,1,7.5,71.43
+Ibrahim Rizan,Bhutan,T20I,7,53,50,1,4,1,53.0,106.0
 Ibrahim Rizan,Hong Kong,T20I,1,9,15,1,1,0,9.0,60.0
 Ibrahim Rizan,Japan,T20I,1,0,1,1,0,0,0.0,0.0
 Ibrahim Rizan,Kuwait,T20I,4,19,35,2,1,0,9.5,54.29
@@ -25658,7 +25703,7 @@ Imran Ameer,Luxembourg,T20I,1,20,22,1,1,0,20.0,90.91
 Imran Ameer,Portugal,T20I,2,38,43,1,3,0,38.0,88.37
 Imran Ameer,Romania,T20I,4,103,69,1,12,2,103.0,149.28
 Imran Ameer,Switzerland,T20I,1,2,2,0,0,0,2.0,100.0
-Imran Anwar,Bhutan,T20I,5,41,49,5,4,0,8.2,83.67
+Imran Anwar,Bhutan,T20I,7,59,59,6,4,2,9.83,100.0
 Imran Anwar,Cambodia,T20I,1,2,2,0,0,0,2.0,100.0
 Imran Anwar,Canada,T20I,2,61,52,1,2,4,61.0,117.31
 Imran Anwar,Hong Kong,T20I,4,123,95,3,8,8,41.0,129.47
@@ -25666,6 +25711,7 @@ Imran Anwar,Indonesia,T20I,1,0,1,1,0,0,0.0,0.0
 Imran Anwar,Kenya,T20I,2,19,8,1,1,2,19.0,237.5
 Imran Anwar,Kuwait,T20I,11,196,154,8,12,14,24.5,127.27
 Imran Anwar,Malaysia,T20I,5,41,41,5,1,3,8.2,100.0
+Imran Anwar,Maldives,T20I,1,18,8,0,1,2,18.0,225.0
 Imran Anwar,Mongolia,T20I,1,0,1,1,0,0,0.0,0.0
 Imran Anwar,Oman,T20I,4,23,22,4,2,2,5.75,104.55
 Imran Anwar,Philippines,T20I,1,0,1,1,0,0,0.0,0.0
@@ -26021,7 +26067,7 @@ Ishan Kishan,Royal Challengers Bangalore,IPL,12,315,208,12,23,22,26.25,151.44
 Ishan Kishan,Royal Challengers Bengaluru,IPL,4,322,166,3,30,18,107.33,193.98
 Ishan Kishan,South Africa,ODI,3,123,139,3,9,7,41.0,88.49
 Ishan Kishan,South Africa,T20I,6,206,141,6,21,11,34.33,146.1
-Ishan Kishan,Sri Lanka,ODI,5,142,152,4,14,3,35.5,93.42
+Ishan Kishan,Sri Lanka,ODI,6,206,198,5,22,5,41.2,104.04
 Ishan Kishan,Sri Lanka,T20I,7,245,167,5,20,11,49.0,146.71
 Ishan Kishan,Sunrisers Hyderabad,IPL,13,385,276,13,35,20,29.62,139.49
 Ishan Kishan,United States of America,T20I,1,20,16,1,1,2,20.0,125.0
@@ -26049,7 +26095,8 @@ Ismaeel Zia,Croatia,T20I,1,19,22,1,2,0,19.0,86.36
 Ismaeel Zia,Finland,T20I,1,0,5,1,0,0,0.0,0.0
 Ismaeel Zia,Germany,T20I,1,22,18,1,4,0,22.0,122.22
 Ismaeel Zia,Italy,T20I,1,2,9,1,0,0,2.0,22.22
-Ismail Ali,Bhutan,T20I,4,56,43,4,4,3,14.0,130.23
+Ismail Ali,Bahrain,T20I,1,83,43,1,9,6,83.0,193.02
+Ismail Ali,Bhutan,T20I,5,123,78,5,9,10,24.6,157.69
 Ismail Ali,Indonesia,T20I,1,1,7,1,0,0,1.0,14.29
 Ismail Ali,Japan,T20I,1,10,11,1,0,1,10.0,90.91
 Ismail Ali,Kuwait,T20I,1,7,11,1,0,0,7.0,63.64
@@ -26072,7 +26119,7 @@ Ismaila Tanba,Cameroon,T20I,1,3,2,0,0,0,3.0,150.0
 Ismaila Tanba,Eswatini,T20I,1,43,27,1,5,2,43.0,159.26
 Ismaila Tanba,Ghana,T20I,1,7,5,1,1,0,7.0,140.0
 Ismaila Tanba,Kenya,T20I,1,4,4,1,1,0,4.0,100.0
-Ismaila Tanba,Mali,T20I,2,13,19,2,1,0,6.5,68.42
+Ismaila Tanba,Mali,T20I,3,30,40,2,3,0,15.0,75.0
 Ismaila Tanba,Mozambique,T20I,2,27,14,1,5,0,27.0,192.86
 Ismaila Tanba,Sierra Leone,T20I,1,10,11,1,1,0,10.0,90.91
 Ismaila Tanba,Tanzania,T20I,1,22,26,0,2,1,22.0,84.62
@@ -26155,6 +26202,7 @@ J Avendano,Melbourne Renegades,BBL,1,6,9,1,1,0,6.0,66.67
 J Avendano,Melbourne Stars,BBL,1,4,5,1,0,0,4.0,80.0
 J Avendano,Perth Scorchers,BBL,5,38,47,5,4,1,7.6,80.85
 J Avendano,Sydney Thunder,BBL,2,45,41,2,3,3,22.5,109.76
+J Baguma,Italy,ODI,1,1,1,0,0,0,1.0,100.0
 J Baguma,Kenya,T20I,2,13,21,1,1,0,13.0,61.9
 J Baguma,Kuwait,ODI,1,3,7,1,0,0,3.0,42.86
 J Baguma,Namibia,ODI,1,6,15,1,1,0,6.0,40.0
@@ -26481,7 +26529,7 @@ J Edness,Canada,ODI,1,35,47,1,4,0,35.0,74.47
 J Edness,Kenya,ODI,3,84,163,3,9,0,28.0,51.53
 J Edness,Scotland,T20I,1,0,1,1,0,0,0.0,0.0
 J Edwards,Adelaide Strikers,BBL,7,117,102,7,12,1,16.71,114.71
-J Edwards,Brisbane Heat,BBL,9,112,82,8,14,2,14.0,136.59
+J Edwards,Brisbane Heat,BBL,10,167,100,9,18,8,18.56,167.0
 J Edwards,England,ODI,2,48,59,2,3,0,24.0,81.36
 J Edwards,England,T20I,4,55,35,2,4,3,27.5,157.14
 J Edwards,Hobart Hurricanes,BBL,4,63,57,4,8,1,15.75,110.53
@@ -26567,7 +26615,7 @@ J Glasgow,England,ODI,2,53,32,2,11,0,26.5,165.62
 J Glasgow,England,T20I,3,11,17,2,1,0,5.5,64.71
 J Glasgow,Ireland,ODI,2,10,6,2,2,0,5.0,166.67
 J Glasgow,Ireland,T20I,2,43,33,2,7,0,21.5,130.3
-J Glasgow,Pakistan,ODI,1,18,25,1,3,0,18.0,72.0
+J Glasgow,Pakistan,ODI,2,25,40,2,4,0,12.5,62.5
 J Glasgow,Pakistan,T20I,4,62,55,2,7,0,31.0,112.73
 J Glasgow,Scotland,T20I,1,4,6,0,0,0,4.0,66.67
 J Glasgow,South Africa,ODI,3,37,65,3,2,2,12.33,56.92
@@ -26820,7 +26868,7 @@ J Liyanage,Australia,T20I,1,8,9,1,0,0,8.0,88.89
 J Liyanage,Bangladesh,ODI,6,296,329,5,25,6,59.2,89.97
 J Liyanage,England,ODI,8,223,198,7,20,9,31.86,112.63
 J Liyanage,England,T20I,3,19,22,2,2,0,9.5,86.36
-J Liyanage,India,ODI,4,63,85,3,4,2,21.0,74.12
+J Liyanage,India,ODI,5,92,108,4,7,3,23.0,85.19
 J Liyanage,India,T20I,3,22,38,2,0,0,11.0,57.89
 J Liyanage,New Zealand,ODI,5,145,189,4,12,4,36.25,76.72
 J Liyanage,Pakistan,ODI,5,152,183,5,9,3,30.4,83.06
@@ -26926,6 +26974,7 @@ J Merlo,Sydney Thunder,BBL,3,20,17,3,2,0,6.67,117.65
 J Miyaji,Bahrain,T20I,1,6,2,1,0,1,6.0,300.0
 J Miyaji,Botswana,T20I,2,32,26,2,1,2,16.0,123.08
 J Miyaji,Hong Kong,T20I,1,10,13,1,0,0,10.0,76.92
+J Miyaji,Italy,ODI,1,6,2,1,0,1,6.0,300.0
 J Miyaji,Jersey,ODI,1,0,2,1,0,0,0.0,0.0
 J Miyaji,Jersey,T20I,1,26,20,1,0,3,26.0,130.0
 J Miyaji,Kenya,T20I,6,51,28,3,3,4,17.0,182.14
@@ -26957,6 +27006,7 @@ J Mosca,Guernsey,T20I,1,66,37,0,6,3,66.0,178.38
 J Mosca,Ireland,T20I,4,19,24,3,3,0,6.33,79.17
 J Mosca,Isle of Man,T20I,2,30,20,2,4,1,15.0,150.0
 J Mosca,Jersey,T20I,1,49,35,1,7,1,49.0,140.0
+J Mosca,Kuwait,ODI,1,6,20,1,0,0,6.0,30.0
 J Mosca,Luxembourg,T20I,1,28,14,1,3,2,28.0,200.0
 J Mosca,Namibia,ODI,1,2,6,1,0,0,2.0,33.33
 J Mosca,Nepal,ODI,1,28,35,1,2,2,28.0,80.0
@@ -26966,6 +27016,7 @@ J Mosca,Romania,T20I,1,72,30,1,9,4,72.0,240.0
 J Mosca,Scotland,T20I,3,17,21,3,2,0,5.67,80.95
 J Mosca,Sweden,T20I,1,30,21,0,1,2,30.0,142.86
 J Mosca,Turkey,T20I,1,51,33,0,5,0,51.0,154.55
+J Mosca,Uganda,ODI,1,7,21,1,1,0,7.0,33.33
 J Mosca,United Arab Emirates,ODI,1,56,81,1,4,3,56.0,69.14
 J Mosca,West Indies,T20I,1,2,5,1,0,0,2.0,40.0
 J Mubarak,Australia,ODI,4,66,122,4,5,2,16.5,54.1
@@ -27587,6 +27638,7 @@ JA Warrican,Sri Lanka,Test,3,27,80,5,3,0,5.4,33.75
 JA Warrican,St Kitts and Nevis Patriots,CPL,1,4,5,1,0,0,4.0,80.0
 JA Whelan,South Africa,ODI,1,0,2,1,0,0,0.0,0.0
 JAC Cubas,Mexico,T20I,1,2,6,1,0,0,2.0,33.33
+JAD Lawrenson,Canada,ODI,1,52,80,1,6,0,52.0,65.0
 JAD Lawrenson,Denmark,T20I,1,17,15,1,1,0,17.0,113.33
 JAD Lawrenson,Guernsey,T20I,1,22,20,1,2,0,22.0,110.0
 JAD Lawrenson,Ireland,T20I,1,5,12,1,0,0,5.0,41.67
@@ -28410,7 +28462,7 @@ JI Rodrigues,Pakistan,ODI,1,32,37,1,5,0,32.0,86.49
 JI Rodrigues,Pakistan,T20I,7,103,108,4,10,0,25.75,95.37
 JI Rodrigues,Royal Challengers Bangalore,WPL,5,112,85,4,14,1,28.0,131.76
 JI Rodrigues,Royal Challengers Bengaluru,WPL,4,119,88,4,17,2,29.75,135.23
-JI Rodrigues,South Africa,ODI,12,310,358,11,34,1,28.18,86.59
+JI Rodrigues,South Africa,ODI,13,358,403,12,40,1,29.83,88.83
 JI Rodrigues,South Africa,T20I,17,304,264,15,35,5,20.27,115.15
 JI Rodrigues,South Africa,Test,2,57,108,3,8,0,19.0,52.78
 JI Rodrigues,Sri Lanka,ODI,4,81,78,4,7,0,20.25,103.85
@@ -28716,6 +28768,7 @@ JKC Claxton,England,T20I,2,21,35,2,2,0,10.5,60.0
 JKC Claxton,Ireland,ODI,1,30,43,1,2,0,30.0,69.77
 JKC Claxton,Ireland,T20I,2,15,16,1,3,0,15.0,93.75
 JKC Claxton,New Zealand,T20I,1,6,8,0,0,0,6.0,75.0
+JKC Claxton,Pakistan,ODI,1,9,16,1,2,0,9.0,56.25
 JKC Claxton,Pakistan,T20I,4,103,78,4,17,1,25.75,132.05
 JKC Claxton,Scotland,T20I,1,16,9,1,1,1,16.0,177.78
 JKC Claxton,South Africa,ODI,1,43,32,1,4,2,43.0,134.38
@@ -29806,7 +29859,7 @@ JR Newton,Jersey,T20I,1,23,29,1,2,0,23.0,79.31
 JR Newton,Switzerland,T20I,1,2,4,1,0,0,2.0,50.0
 JR Philippe,Adelaide Strikers,BBL,13,323,233,11,35,8,29.36,138.63
 JR Philippe,Bangladesh,T20I,2,19,19,2,1,1,9.5,100.0
-JR Philippe,Brisbane Heat,BBL,16,357,281,13,30,10,27.46,127.05
+JR Philippe,Brisbane Heat,BBL,17,451,331,13,44,11,34.69,136.25
 JR Philippe,Delhi Capitals,IPL,1,12,17,1,1,0,12.0,70.59
 JR Philippe,Hobart Hurricanes,BBL,14,306,229,13,28,9,23.54,133.62
 JR Philippe,Hyderabad Kingsmen,PSL,3,34,23,3,5,0,11.33,147.83
@@ -29977,6 +30030,7 @@ JT Smuts,England,ODI,2,38,49,1,3,1,38.0,77.55
 JT Smuts,England,T20I,6,107,102,6,8,5,17.83,104.9
 JT Smuts,India,T20I,2,16,18,2,3,0,8.0,88.89
 JT Smuts,Ireland,T20I,3,37,29,3,4,2,12.33,127.59
+JT Smuts,Kuwait,ODI,1,4,9,1,0,0,4.0,44.44
 JT Smuts,Namibia,ODI,1,5,5,1,1,0,5.0,100.0
 JT Smuts,Nepal,ODI,1,11,11,1,1,0,11.0,100.0
 JT Smuts,Pakistan,ODI,1,17,18,1,2,0,17.0,94.44
@@ -29985,6 +30039,7 @@ JT Smuts,Scotland,T20I,1,22,11,1,2,2,22.0,200.0
 JT Smuts,Sri Lanka,T20I,3,36,30,3,5,1,12.0,120.0
 JT Smuts,St Lucia Zouks,CPL,1,30,18,1,1,3,30.0,166.67
 JT Smuts,Trinbago Knight Riders,CPL,1,16,14,1,1,1,16.0,114.29
+JT Smuts,Uganda,ODI,1,13,20,1,1,0,13.0,65.0
 JT Smuts,United Arab Emirates,ODI,1,18,20,1,2,0,18.0,90.0
 JT Smuts,West Indies,T20I,1,24,27,1,3,0,24.0,88.89
 JU Goolie,Antigua and Barbuda Falcons,CPL,1,12,18,1,1,0,12.0,66.67
@@ -30041,6 +30096,7 @@ JW Hastings,Sri Lanka,T20I,3,32,18,1,2,1,32.0,177.78
 JW Hastings,Sydney Thunder,BBL,2,13,18,1,1,0,13.0,72.22
 JW Jenner,Austria,T20I,1,29,12,0,0,4,29.0,241.67
 JW Jenner,Belgium,T20I,1,31,13,1,0,4,31.0,238.46
+JW Jenner,Canada,ODI,1,11,12,1,1,0,11.0,91.67
 JW Jenner,Canada,T20I,1,56,32,1,5,3,56.0,175.0
 JW Jenner,Croatia,T20I,1,66,23,0,3,6,66.0,286.96
 JW Jenner,Cyprus,T20I,1,6,10,1,0,0,6.0,60.0
@@ -30314,6 +30370,7 @@ Jaspreet Singh,England,T20I,1,12,10,1,0,1,12.0,120.0
 Jaspreet Singh,Germany,T20I,1,0,1,1,0,0,0.0,0.0
 Jaspreet Singh,Ireland,T20I,2,21,17,2,3,0,10.5,123.53
 Jaspreet Singh,Jersey,T20I,3,13,16,2,1,0,6.5,81.25
+Jaspreet Singh,Kuwait,ODI,1,2,9,1,0,0,2.0,22.22
 Jaspreet Singh,Netherlands,T20I,1,1,1,0,0,0,1.0,100.0
 Jaspreet Singh,Romania,T20I,1,7,2,0,0,1,7.0,350.0
 Jaspreet Singh,Scotland,T20I,1,7,8,1,1,0,7.0,87.5
@@ -30637,6 +30694,7 @@ Junaid Siddique,India,T20I,2,41,25,2,2,3,20.5,164.0
 Junaid Siddique,India,Test,1,62,157,2,5,0,31.0,39.49
 Junaid Siddique,Ireland,ODI,3,22,28,3,2,1,7.33,78.57
 Junaid Siddique,Ireland,T20I,3,19,14,2,4,0,9.5,135.71
+Junaid Siddique,Kuwait,ODI,1,1,5,0,0,0,1.0,20.0
 Junaid Siddique,Kuwait,T20I,2,1,2,1,0,0,1.0,50.0
 Junaid Siddique,Namibia,ODI,4,15,30,4,0,2,3.75,50.0
 Junaid Siddique,Nepal,ODI,10,38,55,6,1,3,6.33,69.09
@@ -30963,7 +31021,7 @@ K Goud,Gujarat Giants,WPL,2,1,4,1,0,0,1.0,25.0
 K Goud,Mumbai Indians,WPL,2,6,3,0,1,0,6.0,200.0
 K Goud,Pakistan,ODI,1,8,4,1,2,0,8.0,200.0
 K Goud,Royal Challengers Bengaluru,WPL,1,2,2,0,0,0,2.0,100.0
-K Goud,South Africa,ODI,1,0,1,0,0,0,0.0,0.0
+K Goud,South Africa,ODI,2,1,2,0,0,0,1.0,50.0
 K Goud,South Africa,T20I,2,4,7,2,1,0,2.0,57.14
 K Goud,South Africa,Test,1,2,5,1,0,0,2.0,40.0
 K Goud,Sri Lanka,ODI,1,0,1,0,0,0,0.0,0.0
@@ -31093,6 +31151,7 @@ K Kato-Stafford,Maldives,T20I,1,13,9,0,2,0,13.0,144.44
 K Kato-Stafford,Mongolia,T20I,2,12,5,0,2,0,12.0,240.0
 K Kato-Stafford,Thailand,T20I,1,4,11,1,0,0,4.0,36.36
 K Kaur,Netherlands,T20I,1,0,3,1,0,0,0.0,0.0
+K Kavindi,Australia,ODI,1,6,16,1,1,0,6.0,37.5
 K Kavindi,India,T20I,2,3,7,2,0,0,1.5,42.86
 K Kavindi,Indonesia,T20I,1,15,19,0,1,0,15.0,78.95
 K Kavindi,New Zealand,ODI,1,15,31,1,1,0,15.0,48.39
@@ -31668,6 +31727,7 @@ K Waiswa,Bahrain,T20I,1,7,5,0,1,0,7.0,140.0
 K Waiswa,Botswana,T20I,4,26,36,3,1,1,8.67,72.22
 K Waiswa,Ghana,T20I,1,8,7,1,0,1,8.0,114.29
 K Waiswa,Hong Kong,T20I,2,7,12,2,0,0,3.5,58.33
+K Waiswa,Italy,ODI,1,1,2,1,0,0,1.0,50.0
 K Waiswa,Jersey,ODI,1,1,3,0,0,0,1.0,33.33
 K Waiswa,Jersey,T20I,1,17,15,1,0,1,17.0,113.33
 K Waiswa,Kenya,T20I,12,162,129,8,12,6,20.25,125.58
@@ -32780,7 +32840,7 @@ KL Rahul,Scotland,T20I,1,50,19,1,6,3,50.0,263.16
 KL Rahul,South Africa,ODI,9,313,363,8,25,5,39.12,86.23
 KL Rahul,South Africa,T20I,3,117,98,2,7,9,58.5,119.39
 KL Rahul,South Africa,Test,9,437,1057,17,60,6,25.71,41.34
-KL Rahul,Sri Lanka,ODI,12,354,418,11,31,2,32.18,84.69
+KL Rahul,Sri Lanka,ODI,13,388,445,12,33,3,32.33,87.19
 KL Rahul,Sri Lanka,T20I,8,301,216,8,28,10,37.62,139.35
 KL Rahul,Sri Lanka,Test,9,489,835,14,51,5,34.93,58.56
 KL Rahul,Sunrisers Hyderabad,IPL,16,519,419,15,45,15,34.6,123.87
@@ -33569,6 +33629,7 @@ Kainat Qazi,Uganda,T20I,2,14,31,2,1,0,7.0,45.16
 Kainat Qazi,United States of America,T20I,4,30,51,2,3,0,15.0,58.82
 Kaleem Sana,Bermuda,T20I,1,2,5,1,0,0,2.0,40.0
 Kaleem Sana,Italy,ODI,1,18,14,1,1,1,18.0,128.57
+Kaleem Sana,Jersey,ODI,1,18,20,1,2,1,18.0,90.0
 Kaleem Sana,Kuwait,ODI,1,3,7,1,0,0,3.0,42.86
 Kaleem Sana,Namibia,ODI,4,21,43,1,0,2,21.0,48.84
 Kaleem Sana,Namibia,T20I,1,6,7,0,1,0,6.0,85.71
@@ -33808,7 +33869,7 @@ Karanveer Singh,Kolkata Knight Riders,IPL,1,1,1,0,0,0,1.0,100.0
 Karanveer Singh,Rajasthan Royals,IPL,1,5,4,0,1,0,5.0,125.0
 Karanveer Singh,Royal Challengers Bangalore,IPL,1,4,7,1,0,0,4.0,57.14
 Karma Dorji,Bahrain,T20I,1,0,3,1,0,0,0.0,0.0
-Karma Dorji,Maldives,T20I,1,4,2,0,1,0,4.0,200.0
+Karma Dorji,Maldives,T20I,2,12,8,1,2,0,12.0,150.0
 Karma Dorji,Myanmar,T20I,2,10,4,0,2,0,10.0,250.0
 Karma Dorji,Qatar,T20I,1,0,1,0,0,0,0.0,0.0
 Karma Dorji,Saudi Arabia,T20I,1,1,1,0,0,0,1.0,100.0
@@ -34244,6 +34305,7 @@ Khushi Sharma,United States of America,T20I,2,25,28,1,1,0,25.0,89.29
 Khushi Sharma,Vanuatu,T20I,1,1,2,1,0,0,1.0,50.0
 Khushi Sharma,Zimbabwe,T20I,3,14,26,3,1,0,4.67,53.85
 Khuzaima Tanveer,Canada,ODI,1,8,6,1,0,1,8.0,133.33
+Khuzaima Tanveer,Kuwait,ODI,1,7,7,1,1,0,7.0,100.0
 Khuzaima Tanveer,Malaysia,T20I,2,70,33,1,4,7,70.0,212.12
 Khuzaima Tanveer,Namibia,ODI,1,0,5,1,0,0,0.0,0.0
 Khuzaima Tanveer,Nepal,ODI,3,65,56,3,2,6,21.67,116.07
@@ -35121,7 +35183,7 @@ L Samani,Japan,T20I,1,2,5,1,0,0,2.0,40.0
 L Samani,Papua New Guinea,T20I,1,0,4,1,0,0,0.0,0.0
 L Sanogo,Botswana,T20I,2,1,2,1,0,0,1.0,50.0
 L Sanogo,Cameroon,T20I,2,15,22,1,2,0,15.0,68.18
-L Sanogo,Gambia,T20I,1,3,2,0,0,0,3.0,150.0
+L Sanogo,Gambia,T20I,2,3,3,1,0,0,3.0,100.0
 L Sanogo,Ghana,T20I,1,0,1,1,0,0,0.0,0.0
 L Sanogo,Kenya,T20I,2,4,5,1,1,0,4.0,80.0
 L Sanogo,Lesotho,T20I,1,2,4,0,0,0,2.0,50.0
@@ -35135,8 +35197,9 @@ L Scott,Melbourne Renegades,BBL,2,19,16,1,2,0,19.0,118.75
 L Scott,Melbourne Stars,BBL,3,51,44,2,5,1,25.5,115.91
 L Scott,Perth Scorchers,BBL,5,114,87,5,7,6,22.8,131.03
 L Scott,Sydney Sixers,BBL,2,61,44,2,4,3,30.5,138.64
-L Scott,Sydney Thunder,BBL,1,49,32,0,7,0,49.0,153.12
+L Scott,Sydney Thunder,BBL,2,84,59,0,9,2,84.0,142.37
 L Senokwane,Zimbabwe,Test,1,3,36,1,0,0,3.0,8.33
+L Shafeeg,Bahrain,T20I,1,1,1,0,0,0,1.0,100.0
 L Shafeeg,Bhutan,T20I,2,11,9,2,1,0,5.5,122.22
 L Shafeeg,Kuwait,T20I,2,14,24,0,1,0,14.0,58.33
 L Shafeeg,Nepal,T20I,1,19,11,0,2,1,19.0,172.73
@@ -35145,7 +35208,7 @@ L Shafeeg,Saudi Arabia,T20I,1,2,5,1,0,0,2.0,40.0
 L Shafeeg,Singapore,T20I,1,10,10,0,0,0,10.0,100.0
 L Shafeeg,Thailand,T20I,2,7,6,2,1,0,3.5,116.67
 L Shaw,Adelaide Strikers,BBL,1,32,21,1,3,0,32.0,152.38
-L Shaw,Brisbane Heat,BBL,1,17,12,1,1,1,17.0,141.67
+L Shaw,Brisbane Heat,BBL,2,32,22,2,3,1,16.0,145.45
 L Shaw,England,T20I,4,25,39,4,2,0,6.25,64.1
 L Shaw,Hobart Hurricanes,BBL,2,54,38,1,7,1,54.0,142.11
 L Shaw,Melbourne Stars,BBL,1,24,14,0,2,1,24.0,171.43
@@ -35390,7 +35453,7 @@ L Wolvaardt,England,ODI,16,796,1051,15,97,4,53.07,75.74
 L Wolvaardt,England,T20I,12,295,259,11,32,1,26.82,113.9
 L Wolvaardt,England,Test,2,101,247,4,15,0,25.25,40.89
 L Wolvaardt,Gujarat Giants,WPL,3,133,85,2,13,4,66.5,156.47
-L Wolvaardt,India,ODI,19,818,1067,18,96,4,45.44,76.66
+L Wolvaardt,India,ODI,20,826,1073,19,98,4,43.47,76.98
 L Wolvaardt,India,T20I,18,540,387,14,72,11,38.57,139.53
 L Wolvaardt,India,Test,2,235,522,4,37,0,58.75,45.02
 L Wolvaardt,Ireland,ODI,9,580,663,7,74,0,82.86,87.48
@@ -36868,7 +36931,7 @@ M Biu,Vanuatu,T20I,2,8,17,2,0,0,4.0,47.06
 M Brasier,Denmark,T20I,1,1,3,0,0,0,1.0,33.33
 M Brasier,Norway,T20I,1,0,1,1,0,0,0.0,0.0
 M Bryant,Adelaide Strikers,BBL,13,252,170,13,26,9,19.38,148.24
-M Bryant,Hobart Hurricanes,BBL,9,226,152,9,27,8,25.11,148.68
+M Bryant,Hobart Hurricanes,BBL,10,233,155,9,28,8,25.89,150.32
 M Bryant,Islamabad United,PSL,1,4,3,0,1,0,4.0,133.33
 M Bryant,Karachi Kings,PSL,1,7,5,1,1,0,7.0,140.0
 M Bryant,Lahore Qalandars,PSL,1,0,1,1,0,0,0.0,0.0
@@ -36877,7 +36940,7 @@ M Bryant,Melbourne Stars,BBL,10,330,204,5,30,18,66.0,161.76
 M Bryant,Multan Sultans,PSL,1,38,20,0,5,1,38.0,190.0
 M Bryant,Perth Scorchers,BBL,14,316,225,13,25,16,24.31,140.44
 M Bryant,Quetta Gladiators,PSL,1,0,1,1,0,0,0.0,0.0
-M Bryant,Sydney Sixers,BBL,13,235,192,13,23,7,18.08,122.4
+M Bryant,Sydney Sixers,BBL,14,255,202,14,24,9,18.21,126.24
 M Bryant,Sydney Thunder,BBL,13,220,154,11,20,12,20.0,142.86
 M Campopiano,Canada,ODI,1,2,10,1,0,0,2.0,20.0
 M Campopiano,Croatia,T20I,1,0,2,1,0,0,0.0,0.0
@@ -36889,12 +36952,14 @@ M Campopiano,Germany,T20I,2,19,29,2,1,0,9.5,65.52
 M Campopiano,Ireland,T20I,3,28,27,2,3,0,14.0,103.7
 M Campopiano,Isle of Man,T20I,2,42,31,0,3,1,42.0,135.48
 M Campopiano,Jersey,T20I,1,44,22,1,3,3,44.0,200.0
+M Campopiano,Kuwait,ODI,1,63,82,1,2,2,63.0,76.83
 M Campopiano,Luxembourg,T20I,1,26,18,1,3,1,26.0,144.44
 M Campopiano,Netherlands,T20I,1,2,7,1,0,0,2.0,28.57
 M Campopiano,Romania,T20I,1,7,5,1,1,0,7.0,140.0
 M Campopiano,Scotland,T20I,2,9,7,2,2,0,4.5,128.57
 M Campopiano,Spain,T20I,2,106,75,1,9,4,106.0,141.33
 M Campopiano,Sweden,T20I,1,62,49,1,4,3,62.0,126.53
+M Campopiano,Uganda,ODI,1,43,39,1,2,2,43.0,110.26
 M Campopiano,United Arab Emirates,ODI,1,18,31,1,3,0,18.0,58.06
 M Cargouet,Germany,T20I,2,2,14,2,0,0,1.0,14.29
 M Cargouet,Netherlands,T20I,1,0,2,1,0,0,0.0,0.0
@@ -37097,7 +37162,7 @@ M Gaur,Sri Lanka,T20I,1,0,1,1,0,0,0.0,0.0
 M Gaur,Thailand,T20I,1,5,5,1,0,0,5.0,100.0
 M Gherasim,Bulgaria,T20I,1,0,3,0,0,0,0.0,0.0
 M Gherasim,Cyprus,T20I,1,2,3,1,0,0,2.0,66.67
-M Gilkes,Adelaide Strikers,BBL,7,170,126,7,16,6,24.29,134.92
+M Gilkes,Adelaide Strikers,BBL,8,189,139,8,17,7,23.62,135.97
 M Gilkes,Brisbane Heat,BBL,10,257,192,9,22,9,28.56,133.85
 M Gilkes,Hobart Hurricanes,BBL,10,100,72,10,17,1,10.0,138.89
 M Gilkes,Melbourne Renegades,BBL,7,129,120,5,10,2,25.8,107.5
@@ -37249,7 +37314,7 @@ M Jobarteh,Cameroon,T20I,1,8,11,0,1,0,8.0,72.73
 M Jobarteh,Eswatini,T20I,1,6,4,1,1,0,6.0,150.0
 M Jobarteh,Ghana,T20I,1,1,3,1,0,0,1.0,33.33
 M Jobarteh,Lesotho,T20I,1,20,13,1,2,1,20.0,153.85
-M Jobarteh,Mali,T20I,2,40,33,0,4,1,40.0,121.21
+M Jobarteh,Mali,T20I,3,45,39,1,4,1,45.0,115.38
 M Jobarteh,Mozambique,T20I,2,13,16,1,0,1,13.0,81.25
 M Jobarteh,Nigeria,T20I,1,2,5,1,0,0,2.0,40.0
 M Jobarteh,Tanzania,T20I,1,1,3,1,0,0,1.0,33.33
@@ -37317,7 +37382,7 @@ M Kapp,England,ODI,18,376,409,16,41,6,23.5,91.93
 M Kapp,England,T20I,9,139,126,8,15,0,17.38,110.32
 M Kapp,England,Test,2,271,373,3,49,0,90.33,72.65
 M Kapp,Gujarat Giants,WPL,6,57,52,1,7,1,57.0,109.62
-M Kapp,India,ODI,19,485,577,14,40,6,34.64,84.06
+M Kapp,India,ODI,20,492,585,15,40,7,32.8,84.1
 M Kapp,India,T20I,6,192,126,5,21,6,38.4,152.38
 M Kapp,India,Test,2,185,390,4,21,1,46.25,47.44
 M Kapp,Ireland,ODI,2,15,13,1,2,0,15.0,115.38
@@ -37465,7 +37530,7 @@ M Labuschagne,Bangladesh,ODI,3,85,136,2,4,0,42.5,62.5
 M Labuschagne,Bangladesh,Test,2,36,88,3,3,0,12.0,40.91
 M Labuschagne,England,ODI,12,377,415,9,30,3,41.89,90.84
 M Labuschagne,England,Test,19,1275,2491,34,156,7,37.5,51.18
-M Labuschagne,Hobart Hurricanes,BBL,5,116,89,5,11,2,23.2,130.34
+M Labuschagne,Hobart Hurricanes,BBL,6,160,130,6,14,3,26.67,123.08
 M Labuschagne,India,ODI,13,474,579,12,40,2,39.5,81.87
 M Labuschagne,India,Test,15,1007,2300,26,119,0,38.73,43.78
 M Labuschagne,Islamabad United,PSL,3,105,90,2,11,1,52.5,116.67
@@ -37488,7 +37553,7 @@ M Labuschagne,South Africa,ODI,12,498,569,11,49,2,45.27,87.52
 M Labuschagne,South Africa,Test,7,279,593,10,38,0,27.9,47.05
 M Labuschagne,Sri Lanka,ODI,7,171,263,7,7,0,24.43,65.02
 M Labuschagne,Sri Lanka,Test,6,290,513,8,29,0,36.25,56.53
-M Labuschagne,Sydney Sixers,BBL,5,44,54,5,3,0,8.8,81.48
+M Labuschagne,Sydney Sixers,BBL,6,69,68,6,4,2,11.5,101.47
 M Labuschagne,Sydney Thunder,BBL,3,105,80,3,10,2,35.0,131.25
 M Labuschagne,West Indies,ODI,1,26,33,1,3,1,26.0,78.79
 M Labuschagne,West Indies,Test,4,521,830,6,52,3,86.83,62.77
@@ -39188,7 +39253,7 @@ MD Shanaka,England,Test,2,31,70,4,3,0,7.75,44.29
 MD Shanaka,Gujarat Titans,IPL,2,19,20,2,2,0,9.5,95.0
 MD Shanaka,Guyana Amazon Warriors,CPL,1,20,20,1,1,1,20.0,100.0
 MD Shanaka,Hong Kong,T20I,1,6,3,0,1,0,6.0,200.0
-MD Shanaka,India,ODI,9,211,223,7,20,6,30.14,94.62
+MD Shanaka,India,ODI,10,231,251,8,21,7,28.88,92.03
 MD Shanaka,India,T20I,21,452,319,15,25,30,30.13,141.69
 MD Shanaka,India,Test,2,25,43,3,2,2,8.33,58.14
 MD Shanaka,Ireland,ODI,2,6,9,2,0,0,3.0,66.67
@@ -40025,7 +40090,7 @@ MJ North,Sydney Sixers,BBL,3,104,110,2,13,0,52.0,94.55
 MJ North,Sydney Thunder,BBL,1,39,30,0,3,0,39.0,130.0
 MJ North,West Indies,Test,3,166,361,5,17,0,33.2,45.98
 MJ Owen,Adelaide Strikers,BBL,5,104,46,5,9,8,20.8,226.09
-MJ Owen,Brisbane Heat,BBL,3,55,34,3,1,6,18.33,161.76
+MJ Owen,Brisbane Heat,BBL,4,70,45,3,2,7,23.33,155.56
 MJ Owen,England,T20I,2,32,23,2,4,1,16.0,139.13
 MJ Owen,India,ODI,2,37,27,2,2,3,18.5,137.04
 MJ Owen,India,T20I,2,14,11,2,0,1,7.0,127.27
@@ -40284,7 +40349,7 @@ MKGCP Lakshitha,England,ODI,1,4,6,1,0,0,4.0,66.67
 ML Bojang,Cameroon,T20I,1,6,7,1,0,0,6.0,85.71
 ML Bojang,Eswatini,T20I,1,10,14,1,1,0,10.0,71.43
 ML Bojang,Ghana,T20I,1,11,5,1,1,1,11.0,220.0
-ML Bojang,Mali,T20I,2,43,41,2,6,0,21.5,104.88
+ML Bojang,Mali,T20I,3,51,64,2,7,0,25.5,79.69
 ML Bojang,Mozambique,T20I,2,6,6,2,0,0,3.0,100.0
 ML Bojang,Nigeria,T20I,1,0,3,1,0,0,0.0,0.0
 ML Bojang,Sierra Leone,T20I,1,0,2,1,0,0,0.0,0.0
@@ -40310,7 +40375,7 @@ ML Cummins,Sri Lanka,Test,3,24,80,2,2,0,12.0,30.0
 ML Green,Australia,ODI,10,209,253,8,16,5,26.12,82.61
 ML Green,Australia,T20I,23,380,332,15,26,12,25.33,114.46
 ML Green,Bangladesh,ODI,3,89,102,1,8,0,89.0,87.25
-ML Green,Bangladesh,T20I,7,221,145,2,24,2,110.5,152.41
+ML Green,Bangladesh,T20I,8,253,167,3,29,2,84.33,151.5
 ML Green,England,ODI,19,484,773,16,48,1,30.25,62.61
 ML Green,England,T20I,24,321,349,19,29,3,16.89,91.98
 ML Green,India,ODI,13,265,361,12,28,0,22.08,73.41
@@ -40732,6 +40797,7 @@ MNK Fernando,Zimbabwe,T20I,2,8,12,2,0,0,4.0,66.67
 MNM Aslam,Bahrain,T20I,6,67,61,5,8,1,13.4,109.84
 MNM Aslam,Canada,ODI,1,9,31,0,0,0,9.0,29.03
 MNM Aslam,Hong Kong,T20I,9,261,208,7,25,7,37.29,125.48
+MNM Aslam,Italy,ODI,1,6,23,1,0,0,6.0,26.09
 MNM Aslam,Japan,T20I,1,4,3,1,1,0,4.0,133.33
 MNM Aslam,Jersey,ODI,1,64,110,1,2,0,64.0,58.18
 MNM Aslam,Malaysia,T20I,5,57,60,5,4,2,11.4,95.0
@@ -41253,6 +41319,7 @@ MS Chapman,Scotland,T20I,4,151,113,4,9,9,37.75,133.63
 MS Chapman,South Africa,T20I,3,61,41,3,7,2,20.33,148.78
 MS Chapman,Sri Lanka,ODI,6,257,261,5,26,6,51.4,98.47
 MS Chapman,Sri Lanka,T20I,8,124,100,9,7,6,13.78,124.0
+MS Chapman,Sydney Thunder,BBL,1,49,17,0,5,3,49.0,288.24
 MS Chapman,Trinbago Knight Riders,CPL,1,6,6,1,1,0,6.0,100.0
 MS Chapman,United Arab Emirates,ODI,1,124,116,0,11,2,124.0,106.9
 MS Chapman,United Arab Emirates,T20I,4,158,113,4,11,6,39.5,139.82
@@ -41644,7 +41711,7 @@ MW Harvey,Hobart Hurricanes,BBL,6,72,65,5,3,4,14.4,110.77
 MW Harvey,Melbourne Stars,BBL,8,192,140,5,20,5,38.4,137.14
 MW Harvey,Perth Scorchers,BBL,7,120,108,7,11,1,17.14,111.11
 MW Harvey,Sydney Sixers,BBL,5,58,52,4,7,1,14.5,111.54
-MW Harvey,Sydney Thunder,BBL,6,61,60,6,9,0,10.17,101.67
+MW Harvey,Sydney Thunder,BBL,7,75,72,7,9,1,10.71,104.17
 MW Hill,Adelaide Strikers,BBL,3,65,54,3,5,3,21.67,120.37
 MW Hill,Brisbane Heat,BBL,1,26,19,1,4,0,26.0,136.84
 MW Hill,Hobart Hurricanes,BBL,1,40,29,0,5,1,40.0,137.93
@@ -41694,7 +41761,7 @@ MW Short,South Africa,T20I,3,86,42,3,9,5,28.67,204.76
 MW Short,Sri Lanka,ODI,2,2,10,2,0,0,1.0,20.0
 MW Short,Sunrisers Hyderabad,IPL,2,35,33,2,3,0,17.5,106.06
 MW Short,Sydney Sixers,BBL,12,252,195,11,24,9,22.91,129.23
-MW Short,Sydney Thunder,BBL,15,371,264,14,26,19,26.5,140.53
+MW Short,Sydney Thunder,BBL,16,449,304,15,33,24,29.93,147.7
 MW Short,West Indies,ODI,1,41,55,1,2,1,41.0,74.55
 MW Tromp,Jamaica Kingsmen,CPL,1,0,4,1,0,0,0.0,0.0
 MW Tromp,St Lucia Kings,CPL,1,15,26,1,0,0,15.0,57.69
@@ -41782,6 +41849,8 @@ Maaz Sadaqat,Sri Lanka,ODI,2,13,18,2,2,0,6.5,72.22
 Maaz Sadaqat,Sri Lanka,T20I,3,146,83,3,10,10,48.67,175.9
 Maaz Sadaqat,St Kitts and Nevis Patriots,CPL,1,2,6,1,0,0,2.0,33.33
 Maaz Sadaqat,Trinbago Knight Riders,CPL,1,12,10,1,3,0,12.0,120.0
+Mabsar Abdulla,Bahrain,T20I,1,6,6,1,1,0,6.0,100.0
+Mabsar Abdulla,Bhutan,T20I,1,3,6,1,0,0,3.0,50.0
 Mabsar Abdulla,Hong Kong,T20I,1,11,21,1,0,0,11.0,52.38
 Mabsar Abdulla,Thailand,T20I,1,5,11,1,0,0,5.0,45.45
 Maddelyn Fernanda,Argentina,T20I,2,0,5,2,0,0,0.0,0.0
@@ -42267,6 +42336,7 @@ Meet Bhavsar,Bahrain,T20I,12,343,271,11,28,12,31.18,126.57
 Meet Bhavsar,Cambodia,T20I,1,35,22,0,5,0,35.0,159.09
 Meet Bhavsar,Canada,ODI,1,68,82,1,7,1,68.0,82.93
 Meet Bhavsar,Hong Kong,T20I,11,204,164,10,15,12,20.4,124.39
+Meet Bhavsar,Italy,ODI,1,0,1,1,0,0,0.0,0.0
 Meet Bhavsar,Japan,T20I,1,29,24,1,3,1,29.0,120.83
 Meet Bhavsar,Jersey,ODI,1,8,22,1,2,0,8.0,36.36
 Meet Bhavsar,Malaysia,T20I,5,180,143,4,14,6,45.0,125.87
@@ -42282,6 +42352,7 @@ Meet Bhavsar,Singapore,T20I,2,23,11,2,1,2,11.5,209.09
 Meet Bhavsar,Tanzania,T20I,1,11,11,0,1,0,11.0,100.0
 Meet Bhavsar,Thailand,T20I,1,5,10,0,0,0,5.0,50.0
 Meet Bhavsar,Uganda,ODI,1,38,54,1,0,2,38.0,70.37
+Meet Bhavsar,United Arab Emirates,ODI,1,37,25,0,2,2,37.0,148.0
 Meet Bhavsar,United Arab Emirates,T20I,5,145,119,5,13,4,29.0,121.85
 Meet Bhavsar,Vanuatu,T20I,2,57,38,2,7,1,28.5,150.0
 Meet Patel,Scotland,ODI,1,11,22,1,1,0,11.0,50.0
@@ -42416,7 +42487,7 @@ Mian Mehmood,Spain,T20I,2,6,10,1,0,0,6.0,60.0
 Micheal Das,Gibraltar,T20I,1,17,13,1,3,0,17.0,130.77
 Micheal Das,Sweden,T20I,1,2,4,0,0,0,2.0,50.0
 Micheal Das,Switzerland,T20I,1,14,12,1,1,1,14.0,116.67
-Micheal Demba,Mali,T20I,2,16,24,2,2,0,8.0,66.67
+Micheal Demba,Mali,T20I,3,16,25,3,2,0,5.33,64.0
 Miguel Silva,Bahamas,T20I,1,0,1,1,0,0,0.0,0.0
 Miguel Silva,Belize,T20I,1,5,4,0,0,0,5.0,125.0
 Mihir Patel,Cayman Islands,T20I,1,2,2,1,0,0,2.0,100.0
@@ -43467,7 +43538,7 @@ Mohammed Siraj,Rajasthan Royals,IPL,3,20,18,2,3,0,10.0,111.11
 Mohammed Siraj,Royal Challengers Bengaluru,IPL,1,5,13,1,1,0,5.0,38.46
 Mohammed Siraj,South Africa,T20I,2,7,8,1,1,0,7.0,87.5
 Mohammed Siraj,South Africa,Test,6,17,73,8,2,0,2.12,23.29
-Mohammed Siraj,Sri Lanka,ODI,4,21,56,1,0,0,21.0,37.5
+Mohammed Siraj,Sri Lanka,ODI,5,21,57,1,0,0,21.0,36.84
 Mohammed Siraj,Sri Lanka,T20I,1,0,1,1,0,0,0.0,0.0
 Mohammed Siraj,Sri Lanka,Test,2,16,50,2,0,1,8.0,32.0
 Mohammed Siraj,Sunrisers Hyderabad,IPL,4,17,22,1,1,0,17.0,77.27
@@ -43794,6 +43865,7 @@ Muhammad Naeem,United Arab Emirates,T20I,1,27,22,1,0,2,27.0,122.73
 Muhammad Riazullah,Quetta Gladiators,PSL,1,6,9,1,0,0,6.0,66.67
 Muhammad Rohid,Canada,ODI,1,0,4,1,0,0,0.0,0.0
 Muhammad Rohid,India,T20I,1,2,2,0,0,0,2.0,100.0
+Muhammad Rohid,Kuwait,ODI,1,2,3,1,0,0,2.0,66.67
 Muhammad Rohid,Nepal,ODI,1,0,3,0,0,0,0.0,0.0
 Muhammad Rohid,Pakistan,T20I,1,2,1,1,0,0,2.0,200.0
 Muhammad Rohid,United States of America,ODI,2,14,19,0,2,0,14.0,73.68
@@ -43815,6 +43887,7 @@ Muhammad Saqlain,Romania,T20I,1,0,4,1,0,0,0.0,0.0
 Muhammad Saqlain,Switzerland,T20I,1,4,1,0,1,0,4.0,400.0
 Muhammad Shahdad,Canada,ODI,2,20,38,2,1,0,10.0,52.63
 Muhammad Shahdad,Italy,ODI,1,23,38,1,3,0,23.0,60.53
+Muhammad Shahdad,Kuwait,ODI,1,30,44,1,2,0,30.0,68.18
 Muhammad Shahdad,Namibia,ODI,1,22,45,1,3,0,22.0,48.89
 Muhammad Shahdad,Nepal,ODI,5,217,315,5,15,5,43.4,68.89
 Muhammad Shahdad,Netherlands,ODI,2,14,22,2,2,0,7.0,63.64
@@ -43860,6 +43933,7 @@ Muhammad Tanveer,Thailand,T20I,1,48,33,1,5,2,48.0,145.45
 Muhammad Tanveer,United Arab Emirates,T20I,4,118,101,4,9,4,29.5,116.83
 Muhammad Umar,Bahrain,T20I,2,99,53,2,5,9,49.5,186.79
 Muhammad Umar,Hong Kong,T20I,6,80,69,5,2,7,16.0,115.94
+Muhammad Umar,Italy,ODI,1,45,59,1,5,2,45.0,76.27
 Muhammad Umar,Malaysia,T20I,2,27,17,1,0,2,27.0,158.82
 Muhammad Umar,Maldives,T20I,1,30,12,0,1,3,30.0,250.0
 Muhammad Umar,Mongolia,T20I,1,9,4,1,0,1,9.0,225.0
@@ -43955,6 +44029,7 @@ Muhammed Manga,Cameroon,T20I,1,59,57,0,1,3,59.0,103.51
 Muhammed Manga,Eswatini,T20I,1,21,33,1,3,0,21.0,63.64
 Muhammed Manga,Ghana,T20I,1,3,6,1,0,0,3.0,50.0
 Muhammed Manga,Lesotho,T20I,1,10,18,1,0,0,10.0,55.56
+Muhammed Manga,Mali,T20I,2,1,6,2,0,0,0.5,16.67
 Muhammed Manga,Mozambique,T20I,3,35,43,3,5,0,11.67,81.4
 Muhammed Manga,Nigeria,T20I,1,0,3,1,0,0,0.0,0.0
 Muhammed Manga,Sierra Leone,T20I,1,31,41,1,0,1,31.0,75.61
@@ -44063,7 +44138,7 @@ Muneeba Ali,Sri Lanka,T20I,14,269,284,14,35,3,19.21,94.72
 Muneeba Ali,Thailand,ODI,1,18,33,1,3,0,18.0,54.55
 Muneeba Ali,Thailand,T20I,4,112,106,3,9,1,37.33,105.66
 Muneeba Ali,United Arab Emirates,T20I,2,80,75,1,9,1,80.0,106.67
-Muneeba Ali,West Indies,ODI,13,391,605,13,51,0,30.08,64.63
+Muneeba Ali,West Indies,ODI,14,428,651,14,55,0,30.57,65.75
 Muneeba Ali,West Indies,T20I,15,230,240,14,22,0,16.43,95.83
 Muneeba Ali,Zimbabwe,ODI,2,23,41,1,3,0,23.0,56.1
 Muneeba Ali,Zimbabwe,T20I,4,111,102,3,12,0,37.0,108.82
@@ -44290,7 +44365,7 @@ Mustapha Suwareh,Eswatini,T20I,1,1,3,1,0,0,1.0,33.33
 Mustapha Suwareh,Ghana,T20I,1,3,5,1,0,0,3.0,60.0
 Mustapha Suwareh,Kenya,T20I,1,3,10,1,0,0,3.0,30.0
 Mustapha Suwareh,Lesotho,T20I,1,2,4,1,0,0,2.0,50.0
-Mustapha Suwareh,Mali,T20I,1,13,18,1,2,0,13.0,72.22
+Mustapha Suwareh,Mali,T20I,3,46,57,2,4,1,23.0,80.7
 Mustapha Suwareh,Mozambique,T20I,1,7,10,1,1,0,7.0,70.0
 Mustapha Suwareh,Nigeria,T20I,1,0,15,1,0,0,0.0,0.0
 Mustapha Suwareh,Sierra Leone,T20I,1,5,10,1,1,0,5.0,50.0
@@ -44502,12 +44577,12 @@ N Chantam,West Indies,ODI,1,66,98,1,7,0,66.0,67.35
 N Chantam,West Indies,T20I,1,9,9,1,2,0,9.0,100.0
 N Chantam,Zimbabwe,ODI,3,77,95,3,14,0,25.67,81.05
 N Chantam,Zimbabwe,T20I,10,247,242,8,32,4,30.88,102.07
-N Chejay,Bahrain,T20I,4,54,78,3,4,1,18.0,69.23
+N Chejay,Bahrain,T20I,6,58,91,5,4,1,11.6,63.74
 N Chejay,Indonesia,T20I,1,7,6,1,1,0,7.0,116.67
 N Chejay,Japan,T20I,1,18,25,1,1,0,18.0,72.0
 N Chejay,Kuwait,T20I,1,20,23,1,1,1,20.0,86.96
 N Chejay,Malaysia,T20I,1,0,4,1,0,0,0.0,0.0
-N Chejay,Maldives,T20I,3,49,67,3,2,1,16.33,73.13
+N Chejay,Maldives,T20I,4,60,77,4,4,1,15.0,77.92
 N Chejay,Myanmar,T20I,3,78,82,2,5,2,39.0,95.12
 N Chejay,Qatar,T20I,1,16,22,1,0,1,16.0,72.73
 N Chejay,Saudi Arabia,T20I,1,0,4,1,0,0,0.0,0.0
@@ -44839,7 +44914,7 @@ N Mlaba,Bangladesh,ODI,1,0,1,1,0,0,0.0,0.0
 N Mlaba,Bangladesh,T20I,1,1,1,0,0,0,1.0,100.0
 N Mlaba,England,ODI,4,23,46,3,3,0,7.67,50.0
 N Mlaba,England,Test,2,22,25,3,5,0,7.33,88.0
-N Mlaba,India,ODI,4,8,12,4,0,1,2.0,66.67
+N Mlaba,India,ODI,5,12,19,5,1,1,2.4,63.16
 N Mlaba,India,T20I,3,9,7,2,0,1,4.5,128.57
 N Mlaba,India,Test,2,22,43,2,1,0,11.0,51.16
 N Mlaba,New Zealand,ODI,2,13,12,2,2,0,6.5,108.33
@@ -45097,7 +45172,7 @@ N Shree Charani,England,Test,1,3,1,0,0,0,3.0,300.0
 N Shree Charani,Mumbai Indians,WPL,2,13,10,0,2,0,13.0,130.0
 N Shree Charani,Pakistan,ODI,1,1,5,1,0,0,1.0,20.0
 N Shree Charani,Royal Challengers Bengaluru,WPL,1,11,11,0,1,0,11.0,100.0
-N Shree Charani,South Africa,ODI,2,6,4,1,0,1,6.0,150.0
+N Shree Charani,South Africa,ODI,3,10,7,2,1,1,5.0,142.86
 N Shree Charani,South Africa,T20I,2,8,5,0,0,1,8.0,160.0
 N Shree Charani,Thailand,T20I,1,6,8,0,0,0,6.0,75.0
 N Sibanda,Bangladesh,ODI,1,0,3,0,0,0,0.0,0.0
@@ -45269,7 +45344,7 @@ N de Klerk,England,ODI,8,118,126,5,17,0,23.6,93.65
 N de Klerk,England,T20I,6,95,76,2,10,1,47.5,125.0
 N de Klerk,England,Test,2,9,42,2,1,0,4.5,21.43
 N de Klerk,Gujarat Giants,WPL,2,30,18,1,2,2,30.0,166.67
-N de Klerk,India,ODI,11,222,251,8,21,8,27.75,88.45
+N de Klerk,India,ODI,12,226,255,9,21,8,25.11,88.63
 N de Klerk,India,T20I,15,144,161,10,11,1,14.4,89.44
 N de Klerk,India,Test,1,100,229,2,14,1,50.0,43.67
 N de Klerk,Ireland,ODI,2,7,8,1,1,0,7.0,87.5
@@ -45324,12 +45399,12 @@ NA Maiolo,Germany,T20I,1,1,5,1,0,0,1.0,20.0
 NA Maiolo,Guernsey,T20I,1,7,10,1,0,0,7.0,70.0
 NA Maiolo,Jersey,T20I,1,1,5,1,0,0,1.0,20.0
 NA McSweeney,Adelaide Strikers,BBL,4,159,107,3,17,4,53.0,148.6
-NA McSweeney,Hobart Hurricanes,BBL,3,59,45,3,8,0,19.67,131.11
+NA McSweeney,Hobart Hurricanes,BBL,4,72,59,4,9,0,18.0,122.03
 NA McSweeney,India,Test,3,72,212,5,11,0,14.4,33.96
 NA McSweeney,Melbourne Renegades,BBL,3,47,51,3,2,1,15.67,92.16
 NA McSweeney,Melbourne Stars,BBL,3,72,66,3,8,1,24.0,109.09
 NA McSweeney,Perth Scorchers,BBL,5,64,68,5,5,1,12.8,94.12
-NA McSweeney,Sydney Sixers,BBL,10,308,259,6,28,6,51.33,118.92
+NA McSweeney,Sydney Sixers,BBL,11,315,269,7,28,6,45.0,117.1
 NA McSweeney,Sydney Thunder,BBL,4,121,98,4,9,2,30.25,123.47
 NA Moodley,Pakistan,ODI,1,5,9,1,1,0,5.0,55.56
 NA Moodley,Pakistan,T20I,3,22,43,2,0,0,11.0,51.16
@@ -45596,7 +45671,7 @@ NJ Ferraby,Nigeria,T20I,1,20,11,1,4,0,20.0,181.82
 NJ Ferraby,Norway,T20I,1,19,24,1,3,0,19.0,79.17
 NJ Ferraby,Oman,T20I,1,41,33,1,4,0,41.0,124.24
 NJ Ferraby,United Arab Emirates,T20I,1,11,10,1,2,0,11.0,110.0
-NJ Maddinson,Adelaide Strikers,BBL,12,218,164,11,14,13,19.82,132.93
+NJ Maddinson,Adelaide Strikers,BBL,13,219,167,12,14,13,18.25,131.14
 NJ Maddinson,Barbados Tridents,CPL,2,66,60,2,9,1,33.0,110.0
 NJ Maddinson,Brisbane Heat,BBL,17,324,258,15,27,14,21.6,125.58
 NJ Maddinson,Chennai Super Kings,IPL,1,4,7,1,1,0,4.0,57.14
@@ -45983,6 +46058,7 @@ NM Lyon,Sydney Thunder,BBL,3,13,17,2,0,0,6.5,76.47
 NM Lyon,West Indies,ODI,1,4,5,0,1,0,4.0,80.0
 NM Lyon,West Indies,Test,9,182,353,7,21,1,26.0,51.56
 NM Lyon,Zimbabwe,ODI,1,8,3,0,0,1,8.0,266.67
+NM Meepage,Australia,ODI,1,1,3,0,0,0,1.0,33.33
 NM Meepage,Bangladesh,ODI,1,0,1,0,0,0,0.0,0.0
 NM Meepage,Pakistan,ODI,1,1,1,0,0,0,1.0,100.0
 NM Meepage,West Indies,T20I,1,1,2,0,0,0,1.0,50.0
@@ -46079,7 +46155,7 @@ NN Saidi,Thailand,T20I,1,15,30,1,0,0,15.0,50.0
 NN Saidi,Uganda,T20I,6,44,71,4,1,0,11.0,61.97
 NN Saidi,United Arab Emirates,T20I,1,4,11,1,0,0,4.0,36.36
 NN Saidi,Zimbabwe,T20I,2,6,11,1,0,0,6.0,54.55
-NND de Silva,Australia,ODI,3,34,77,3,3,0,11.33,44.16
+NND de Silva,Australia,ODI,4,36,81,4,3,0,9.0,44.44
 NND de Silva,Australia,T20I,6,74,86,4,5,0,18.5,86.05
 NND de Silva,Bangladesh,ODI,5,54,81,4,2,2,13.5,66.67
 NND de Silva,Bangladesh,T20I,10,246,220,5,13,6,49.2,111.82
@@ -46185,7 +46261,7 @@ NPAN Sakarini,United Arab Emirates,T20I,2,47,77,2,5,1,23.5,61.04
 NPAN Sakarini,Vanuatu,T20I,2,29,46,2,4,0,14.5,63.04
 NR Ferreira,New Zealand,Test,1,21,99,2,3,0,10.5,21.21
 NR Hobson,Adelaide Strikers,BBL,6,41,45,6,3,1,6.83,91.11
-NR Hobson,Brisbane Heat,BBL,5,182,99,2,10,12,91.0,183.84
+NR Hobson,Brisbane Heat,BBL,6,188,103,3,11,12,62.67,182.52
 NR Hobson,Hobart Hurricanes,BBL,3,33,30,2,4,0,16.5,110.0
 NR Hobson,Melbourne Renegades,BBL,8,61,68,7,4,1,8.71,89.71
 NR Hobson,Melbourne Stars,BBL,4,120,78,2,13,4,60.0,153.85
@@ -46203,6 +46279,7 @@ NR Kirton,Bermuda,T20I,3,34,23,2,2,2,17.0,147.83
 NR Kirton,Cayman Islands,T20I,4,114,93,4,4,5,28.5,122.58
 NR Kirton,Ireland,T20I,2,49,36,1,3,2,49.0,136.11
 NR Kirton,Italy,ODI,1,53,61,1,4,1,53.0,86.89
+NR Kirton,Jersey,ODI,1,48,39,1,6,1,48.0,123.08
 NR Kirton,Jersey,T20I,1,21,21,1,1,1,21.0,100.0
 NR Kirton,Namibia,ODI,5,117,140,4,8,4,29.25,83.57
 NR Kirton,Namibia,T20I,3,63,44,3,6,2,21.0,143.18
@@ -46617,7 +46694,7 @@ Nahida Akter,Ireland,ODI,1,18,17,0,2,0,18.0,105.88
 Nahida Akter,Ireland,T20I,5,9,11,2,0,0,4.5,81.82
 Nahida Akter,Netherlands,T20I,1,2,2,1,0,0,2.0,100.0
 Nahida Akter,New Zealand,ODI,3,29,44,2,4,0,14.5,65.91
-Nahida Akter,New Zealand,T20I,6,30,48,3,3,0,10.0,62.5
+Nahida Akter,New Zealand,T20I,7,33,50,3,3,0,11.0,66.0
 Nahida Akter,Pakistan,ODI,5,30,82,3,3,0,10.0,36.59
 Nahida Akter,Pakistan,T20I,5,23,25,4,3,0,5.75,92.0
 Nahida Akter,Papua New Guinea,T20I,1,7,7,0,1,0,7.0,100.0
@@ -46693,7 +46770,7 @@ Najiha Alvi,New Zealand,ODI,3,58,68,2,4,0,29.0,85.29
 Najiha Alvi,South Africa,ODI,1,36,46,1,1,0,36.0,78.26
 Najiha Alvi,Sri Lanka,ODI,3,51,64,2,7,0,25.5,79.69
 Najiha Alvi,Sri Lanka,T20I,1,5,10,1,0,0,5.0,50.0
-Najiha Alvi,West Indies,ODI,3,54,72,3,4,0,18.0,75.0
+Najiha Alvi,West Indies,ODI,4,116,140,3,8,0,38.67,82.86
 Najiha Alvi,West Indies,T20I,6,16,21,4,1,0,4.0,76.19
 Najiha Alvi,Zimbabwe,ODI,1,56,30,0,8,1,56.0,186.67
 Najjam Shahzad,Austria,T20I,1,4,9,1,0,0,4.0,44.44
@@ -46727,12 +46804,12 @@ Naman Dhir,Royal Challengers Bengaluru,IPL,3,59,40,3,6,3,19.67,147.5
 Naman Dhir,Sunrisers Hyderabad,IPL,4,52,43,4,5,2,13.0,120.93
 Naman Dhir,West Indies,ODI,1,30,21,1,3,2,30.0,142.86
 Naman Dhir,West Indies,T20I,4,38,13,2,2,4,19.0,292.31
-Namgay Thinley,Bahrain,T20I,7,67,68,7,5,2,9.57,98.53
+Namgay Thinley,Bahrain,T20I,9,72,80,9,6,2,8.0,90.0
 Namgay Thinley,China,T20I,1,5,7,1,0,0,5.0,71.43
 Namgay Thinley,Indonesia,T20I,2,15,21,2,0,0,7.5,71.43
 Namgay Thinley,Japan,T20I,1,8,6,1,2,0,8.0,133.33
 Namgay Thinley,Malaysia,T20I,3,35,59,2,1,1,17.5,59.32
-Namgay Thinley,Maldives,T20I,7,22,46,4,1,1,5.5,47.83
+Namgay Thinley,Maldives,T20I,8,54,77,5,3,2,10.8,70.13
 Namgay Thinley,Myanmar,T20I,6,200,116,4,17,13,50.0,172.41
 Namgay Thinley,Qatar,T20I,1,0,1,1,0,0,0.0,0.0
 Namgay Thinley,Saudi Arabia,T20I,3,22,33,1,1,0,22.0,66.67
@@ -47189,7 +47266,7 @@ Nigar Sultana,Maldives,T20I,1,113,65,0,14,3,113.0,173.85
 Nigar Sultana,Namibia,T20I,1,21,29,1,3,0,21.0,72.41
 Nigar Sultana,Netherlands,T20I,6,160,134,5,16,1,32.0,119.4
 Nigar Sultana,New Zealand,ODI,4,107,201,3,6,1,35.67,53.23
-Nigar Sultana,New Zealand,T20I,7,119,127,7,15,0,17.0,93.7
+Nigar Sultana,New Zealand,T20I,8,129,138,8,16,0,16.12,93.48
 Nigar Sultana,Pakistan,ODI,9,234,483,7,17,0,33.43,48.45
 Nigar Sultana,Pakistan,T20I,13,195,248,9,19,1,21.67,78.63
 Nigar Sultana,Papua New Guinea,T20I,3,23,23,1,2,0,23.0,100.0
@@ -47217,7 +47294,7 @@ Nikhil,Thailand,T20I,1,4,8,1,1,0,4.0,50.0
 Nikhil Chaudhary,Adelaide Strikers,BBL,5,87,74,5,8,2,17.4,117.57
 Nikhil Chaudhary,Antigua and Barbuda Falcons,CPL,1,15,15,1,2,0,15.0,100.0
 Nikhil Chaudhary,Bangladesh,T20I,1,8,6,1,0,0,8.0,133.33
-Nikhil Chaudhary,Brisbane Heat,BBL,3,110,82,3,9,3,36.67,134.15
+Nikhil Chaudhary,Brisbane Heat,BBL,4,128,94,4,10,4,32.0,136.17
 Nikhil Chaudhary,England,T20I,5,145,110,5,12,4,29.0,131.82
 Nikhil Chaudhary,Jamaica Kingsmen,CPL,1,18,13,1,1,1,18.0,138.46
 Nikhil Chaudhary,Melbourne Renegades,BBL,4,136,81,4,11,7,34.0,167.9
@@ -47237,6 +47314,7 @@ Nilusha Waruwangodage,Greece,T20I,1,0,4,1,0,0,0.0,0.0
 Nilusha Waruwangodage,Malta,T20I,1,1,9,0,0,0,1.0,11.11
 Nimish Lathief,Bahrain,T20I,1,9,4,1,2,0,9.0,225.0
 Nimish Lathief,Hong Kong,T20I,3,15,13,1,0,1,15.0,115.38
+Nimish Lathief,Italy,ODI,1,44,67,1,5,0,44.0,65.67
 Nimish Lathief,Jersey,ODI,1,26,83,1,0,0,26.0,31.33
 Nimish Lathief,Malaysia,T20I,2,18,35,2,1,0,9.0,51.43
 Nimish Lathief,Mongolia,T20I,1,2,3,1,0,0,2.0,66.67
@@ -47293,7 +47371,7 @@ Nithish Kumar Reddy,Punjab Kings,IPL,4,130,76,2,7,10,65.0,171.05
 Nithish Kumar Reddy,Rajasthan Royals,IPL,6,213,118,5,12,18,42.6,180.51
 Nithish Kumar Reddy,Royal Challengers Bengaluru,IPL,4,47,38,3,1,4,15.67,123.68
 Nithish Kumar Reddy,South Africa,Test,1,10,21,2,1,0,5.0,47.62
-Nithish Kumar Reddy,Sri Lanka,ODI,1,2,4,1,0,0,2.0,50.0
+Nithish Kumar Reddy,Sri Lanka,ODI,2,31,28,2,0,1,15.5,110.71
 Nithish Kumar Reddy,West Indies,ODI,1,9,16,1,0,0,9.0,56.25
 Nithish Kumar Reddy,West Indies,T20I,2,62,34,2,4,4,31.0,182.35
 Nithish Kumar Reddy,West Indies,Test,1,43,54,1,4,2,43.0,79.63
@@ -47608,7 +47686,7 @@ O Davidson,United Arab Emirates,ODI,1,14,33,1,0,0,14.0,42.42
 O Davidson,United States of America,ODI,1,9,25,1,0,0,9.0,36.0
 O Davidson,West Indies,T20I,1,0,1,1,0,0,0.0,0.0
 O Davies,Adelaide Strikers,BBL,8,146,106,7,10,5,20.86,137.74
-O Davies,Brisbane Heat,BBL,5,84,70,5,5,4,16.8,120.0
+O Davies,Brisbane Heat,BBL,6,119,100,6,6,6,19.83,119.0
 O Davies,Hobart Hurricanes,BBL,8,181,137,8,12,8,22.62,132.12
 O Davies,Melbourne Renegades,BBL,5,93,52,4,6,6,23.25,178.85
 O Davies,Melbourne Stars,BBL,6,80,84,6,5,2,13.33,95.24
@@ -47818,8 +47896,8 @@ O Sow,Rwanda,T20I,1,0,6,1,0,0,0.0,0.0
 O Stewart,Argentina,T20I,1,0,1,1,0,0,0.0,0.0
 O Stewart,Bermuda,T20I,1,12,7,1,1,1,12.0,171.43
 O Stewart,Panama,T20I,1,0,1,1,0,0,0.0,0.0
-O Theekshana,Bahrain,T20I,1,7,11,1,0,0,7.0,63.64
-O Theekshana,Bhutan,T20I,1,0,1,1,0,0,0.0,0.0
+O Theekshana,Bahrain,T20I,2,7,12,2,0,0,3.5,58.33
+O Theekshana,Bhutan,T20I,2,0,3,2,0,0,0.0,0.0
 O Theekshana,Thailand,T20I,2,59,47,2,4,4,29.5,125.53
 O Thomas,Australia,ODI,4,9,19,0,1,0,9.0,47.37
 O Thomas,Bangladesh,ODI,2,6,13,0,0,0,6.0,46.15
@@ -48147,6 +48225,7 @@ OU Ranasinghe,West Indies,ODI,1,20,46,1,2,0,20.0,43.48
 OU Ranasinghe,West Indies,T20I,3,3,9,3,0,0,1.0,33.33
 OV Anderson,Ireland,ODI,1,46,89,0,4,0,46.0,51.69
 Olipa Gerald,Botswana,T20I,2,43,18,2,1,5,21.5,238.89
+Olipa Gerald,Italy,ODI,1,53,71,1,3,2,53.0,74.65
 Olipa Gerald,Jersey,ODI,1,19,18,1,2,1,19.0,105.56
 Olipa Gerald,Kenya,T20I,3,148,93,3,12,10,49.33,159.14
 Olipa Gerald,Kuwait,ODI,1,27,36,1,2,1,27.0,75.0
@@ -48374,7 +48453,7 @@ P Donkaew,Singapore,T20I,1,1,3,0,0,0,1.0,33.33
 P Dubey,Mumbai Indians,IPL,1,7,13,0,0,0,7.0,53.85
 P Dubey,Punjab Kings,IPL,1,16,20,1,2,0,16.0,80.0
 P Faye,Lesotho,T20I,1,6,10,0,0,0,6.0,60.0
-P Faye,Mali,T20I,1,12,15,0,1,0,12.0,80.0
+P Faye,Mali,T20I,2,18,18,1,1,1,18.0,100.0
 P Faye,Mozambique,T20I,1,2,11,1,0,0,2.0,18.18
 P Faye,Nigeria,T20I,1,0,1,1,0,0,0.0,0.0
 P Faye,Zambia,T20I,1,1,5,1,0,0,1.0,20.0
@@ -48392,8 +48471,8 @@ P Gheewala,Finland,T20I,1,0,1,1,0,0,0.0,0.0
 P Gheewala,Guernsey,T20I,1,7,3,0,0,1,7.0,233.33
 P Gheewala,Switzerland,T20I,1,2,8,1,0,0,2.0,25.0
 P Gopalkrishnan,Hong Kong,T20I,1,0,2,1,0,0,0.0,0.0
-P Gunathilake,Bahrain,T20I,1,1,2,1,0,0,1.0,50.0
-P Gunathilake,Bhutan,T20I,1,11,9,0,1,0,11.0,122.22
+P Gunathilake,Bahrain,T20I,2,7,12,2,0,0,3.5,58.33
+P Gunathilake,Bhutan,T20I,2,15,15,0,1,0,15.0,100.0
 P Gunathilake,Thailand,T20I,1,1,3,1,0,0,1.0,33.33
 P Gundecha,Tanzania,T20I,1,1,11,0,0,0,1.0,9.09
 P Haryanti,Papua New Guinea,T20I,1,0,2,1,0,0,0.0,0.0
@@ -48504,7 +48583,7 @@ P Kumbhare,Indonesia,T20I,3,0,5,3,0,0,0.0,0.0
 P Kumbhare,Papua New Guinea,T20I,2,7,12,1,0,0,7.0,58.33
 P Kumbhare,Philippines,T20I,1,0,1,0,0,0,0.0,0.0
 P Kumbhare,Vanuatu,T20I,2,8,9,1,0,0,8.0,88.89
-P Kurup,Bhutan,T20I,5,124,118,5,17,2,24.8,105.08
+P Kurup,Bhutan,T20I,7,156,147,7,21,2,22.29,106.12
 P Kurup,Germany,T20I,1,42,31,1,6,1,42.0,135.48
 P Kurup,Hong Kong,T20I,3,66,77,3,7,0,22.0,85.71
 P Kurup,Indonesia,T20I,8,264,192,6,22,13,44.0,137.5
@@ -48513,7 +48592,7 @@ P Kurup,Kenya,T20I,2,59,56,2,7,0,29.5,105.36
 P Kurup,Kuwait,T20I,4,74,76,3,8,1,24.67,97.37
 P Kurup,Malawi,T20I,7,256,242,5,28,2,51.2,105.79
 P Kurup,Malaysia,T20I,8,159,153,8,12,4,19.88,103.92
-P Kurup,Maldives,T20I,1,7,5,0,1,0,7.0,140.0
+P Kurup,Maldives,T20I,2,23,24,1,3,0,23.0,95.83
 P Kurup,Myanmar,T20I,1,21,19,1,2,0,21.0,110.53
 P Kurup,Oman,T20I,1,5,8,1,0,0,5.0,62.5
 P Kurup,Philippines,T20I,1,74,48,0,6,2,74.0,154.17
@@ -48544,6 +48623,7 @@ P Litchfield,Royal Challengers Bengaluru,WPL,2,50,32,1,6,2,50.0,156.25
 P Litchfield,South Africa,ODI,4,36,69,4,4,0,9.0,52.17
 P Litchfield,South Africa,T20I,4,72,42,3,13,1,24.0,171.43
 P Litchfield,South Africa,Test,1,4,6,1,1,0,4.0,66.67
+P Litchfield,Sri Lanka,ODI,1,59,41,1,10,2,59.0,143.9
 P Litchfield,Sri Lanka,T20I,1,9,9,0,1,0,9.0,100.0
 P Litchfield,UP Warriorz,WPL,3,47,40,2,5,1,23.5,117.5
 P Litchfield,West Indies,ODI,5,234,232,4,29,3,58.5,100.86
@@ -48742,7 +48822,7 @@ P Nissanka,England,T20I,9,242,164,8,16,16,30.25,147.56
 P Nissanka,England,Test,2,217,217,3,27,2,72.33,100.0
 P Nissanka,Gujarat Titans,IPL,1,41,24,1,6,1,41.0,170.83
 P Nissanka,Hong Kong,T20I,1,68,44,0,6,2,68.0,154.55
-P Nissanka,India,ODI,8,190,247,8,28,2,23.75,76.92
+P Nissanka,India,ODI,9,233,283,9,32,5,25.89,82.33
 P Nissanka,India,T20I,10,389,290,11,41,12,35.36,134.14
 P Nissanka,India,Test,1,67,152,1,12,0,67.0,44.08
 P Nissanka,Ireland,ODI,1,20,26,1,4,0,20.0,76.92
@@ -48816,7 +48896,7 @@ P Raho,Ireland,T20I,2,10,6,0,0,1,10.0,166.67
 P Rathnayake,Australia,T20I,1,28,15,0,6,0,28.0,186.67
 P Rathnayake,England,ODI,8,489,433,7,50,6,69.86,112.93
 P Rathnayake,England,T20I,3,53,38,3,6,1,17.67,139.47
-P Rathnayake,India,ODI,1,119,87,1,17,1,119.0,136.78
+P Rathnayake,India,ODI,2,127,94,2,18,1,63.5,135.11
 P Rathnayake,Ireland,T20I,1,5,9,1,0,0,5.0,55.56
 P Rathnayake,New Zealand,T20I,1,10,18,1,0,0,10.0,55.56
 P Rathnayake,Oman,T20I,1,60,28,1,8,1,60.0,214.29
@@ -48826,6 +48906,7 @@ P Rathnayake,West Indies,ODI,1,24,38,1,0,1,24.0,63.16
 P Rathnayake,West Indies,T20I,3,5,12,3,1,0,1.67,41.67
 P Rathnayake,Zimbabwe,T20I,1,44,25,1,3,2,44.0,176.0
 P Rawat,Mumbai Indians,WPL,1,8,4,0,2,0,8.0,200.0
+P Rawat,South Africa,ODI,1,1,2,1,0,0,1.0,50.0
 P Rawat,South Africa,T20I,1,3,2,0,0,0,3.0,150.0
 P Rawat,Thailand,T20I,1,6,5,1,1,0,6.0,120.0
 P Rawat,Zimbabwe,T20I,1,4,2,0,1,0,4.0,200.0
@@ -49226,6 +49307,7 @@ PADLR Sandakan,South Africa,Test,1,31,64,2,4,0,15.5,48.44
 PADLR Sandakan,West Indies,ODI,4,21,32,2,2,0,10.5,65.62
 PADLR Sandakan,West Indies,T20I,1,1,1,0,0,0,1.0,100.0
 PARP Perera,South Africa,ODI,2,33,58,2,2,0,16.5,56.9
+PB Gouge,Canada,ODI,1,21,38,1,2,0,21.0,55.26
 PB Gouge,Croatia,T20I,1,58,29,1,4,4,58.0,200.0
 PB Gouge,Cyprus,T20I,1,37,20,1,1,3,37.0,185.0
 PB Gouge,Denmark,T20I,1,0,1,1,0,0,0.0,0.0
@@ -50166,7 +50248,7 @@ PVD Chameera,England,ODI,4,44,73,2,4,1,22.0,60.27
 PVD Chameera,England,T20I,6,19,38,6,1,1,3.17,50.0
 PVD Chameera,England,Test,1,2,9,2,0,0,1.0,22.22
 PVD Chameera,Gujarat Titans,IPL,1,1,1,0,0,0,1.0,100.0
-PVD Chameera,India,ODI,5,27,35,4,2,1,6.75,77.14
+PVD Chameera,India,ODI,6,27,36,5,2,1,5.4,75.0
 PVD Chameera,India,T20I,8,51,51,5,5,1,10.2,100.0
 PVD Chameera,India,Test,1,4,10,1,1,0,4.0,40.0
 PVD Chameera,Ireland,T20I,1,1,1,0,0,0,1.0,100.0
@@ -50259,7 +50341,7 @@ PWH de Silva,England,T20I,9,104,99,9,9,2,11.56,105.05
 PWH de Silva,England,Test,1,31,40,2,4,0,15.5,77.5
 PWH de Silva,Guyana Amazon Warriors,CPL,1,4,6,1,0,0,4.0,66.67
 PWH de Silva,Hong Kong,T20I,1,20,9,0,2,1,20.0,222.22
-PWH de Silva,India,ODI,9,111,120,8,10,6,13.88,92.5
+PWH de Silva,India,ODI,10,169,159,9,18,8,18.78,106.29
 PWH de Silva,India,T20I,10,80,60,8,8,2,10.0,133.33
 PWH de Silva,Ireland,ODI,1,4,5,1,0,0,4.0,80.0
 PWH de Silva,Ireland,T20I,2,72,49,1,10,1,72.0,146.94
@@ -50496,7 +50578,7 @@ Pratika Rawal,Ireland,ODI,3,310,286,3,38,3,103.33,108.39
 Pratika Rawal,New Zealand,ODI,1,122,134,1,13,2,122.0,91.04
 Pratika Rawal,Pakistan,ODI,1,31,37,1,5,0,31.0,83.78
 Pratika Rawal,Pakistan,T20I,1,4,3,1,1,0,4.0,133.33
-Pratika Rawal,South Africa,ODI,3,116,152,3,12,1,38.67,76.32
+Pratika Rawal,South Africa,ODI,4,116,153,4,12,1,29.0,75.82
 Pratika Rawal,Sri Lanka,ODI,4,152,209,3,15,2,50.67,72.73
 Pratika Rawal,Thailand,T20I,1,22,18,1,2,1,22.0,122.22
 Pratika Rawal,West Indies,ODI,3,134,178,3,18,1,44.67,75.28
@@ -50989,6 +51071,7 @@ R Chopra,Ireland,T20I,1,8,12,1,0,0,8.0,66.67
 R Chopra,Italy,ODI,1,11,8,1,2,0,11.0,137.5
 R Chopra,Japan,T20I,1,14,6,0,0,2,14.0,233.33
 R Chopra,Jersey,ODI,1,6,13,0,0,0,6.0,46.15
+R Chopra,Kuwait,ODI,1,36,50,1,1,0,36.0,72.0
 R Chopra,Kuwait,T20I,1,28,17,1,3,1,28.0,164.71
 R Chopra,Malaysia,T20I,2,20,28,1,0,0,20.0,71.43
 R Chopra,Namibia,ODI,3,45,91,3,3,0,15.0,49.45
@@ -51845,6 +51928,7 @@ R Sandaruwan,Cambodia,T20I,1,61,33,1,3,7,61.0,184.85
 R Sandaruwan,Canada,ODI,1,36,30,1,6,1,36.0,120.0
 R Sandaruwan,Hong Kong,T20I,11,259,189,9,24,16,28.78,137.04
 R Sandaruwan,Iran,T20I,1,7,8,1,1,0,7.0,87.5
+R Sandaruwan,Italy,ODI,1,15,22,1,1,1,15.0,68.18
 R Sandaruwan,Japan,T20I,1,4,5,1,1,0,4.0,80.0
 R Sandaruwan,Jersey,ODI,1,7,6,1,1,0,7.0,116.67
 R Sandaruwan,Malaysia,T20I,6,36,35,6,4,1,6.0,102.86
@@ -51860,6 +51944,7 @@ R Sandaruwan,Singapore,T20I,2,84,50,2,5,6,42.0,168.0
 R Sandaruwan,Tanzania,T20I,1,4,3,1,1,0,4.0,133.33
 R Sandaruwan,Thailand,T20I,1,53,19,0,3,6,53.0,278.95
 R Sandaruwan,Uganda,ODI,1,30,33,1,5,1,30.0,90.91
+R Sandaruwan,United Arab Emirates,ODI,1,17,30,1,2,0,17.0,56.67
 R Sandaruwan,United Arab Emirates,T20I,6,96,85,6,7,5,16.0,112.94
 R Sandaruwan,Vanuatu,T20I,2,70,55,2,6,3,35.0,127.27
 R Sandeep,Botswana,T20I,1,10,9,1,0,1,10.0,111.11
@@ -52200,7 +52285,7 @@ RA Jadeja,Royal Challengers Bengaluru,IPL,5,193,128,1,14,7,193.0,150.78
 RA Jadeja,South Africa,ODI,9,247,214,6,24,5,41.17,115.42
 RA Jadeja,South Africa,T20I,5,51,41,4,3,2,12.75,124.39
 RA Jadeja,South Africa,Test,10,434,722,15,36,9,28.93,60.11
-RA Jadeja,Sri Lanka,ODI,19,408,495,11,20,7,37.09,82.42
+RA Jadeja,Sri Lanka,ODI,20,414,501,11,20,7,37.64,82.63
 RA Jadeja,Sri Lanka,T20I,6,82,54,2,10,1,41.0,151.85
 RA Jadeja,Sri Lanka,Test,8,391,609,8,36,7,48.88,64.2
 RA Jadeja,Sunrisers Hyderabad,IPL,21,338,264,10,31,5,33.8,128.03
@@ -52702,7 +52787,7 @@ RG Sharma,Scotland,T20I,1,30,16,1,5,1,30.0,187.5
 RG Sharma,South Africa,ODI,28,952,1107,25,101,26,38.08,86.0
 RG Sharma,South Africa,T20I,17,429,330,16,51,16,26.81,130.0
 RG Sharma,South Africa,Test,11,738,1143,19,86,22,38.84,64.57
-RG Sharma,Sri Lanka,ODI,53,2067,2128,44,199,61,46.98,97.13
+RG Sharma,Sri Lanka,ODI,54,2246,2250,45,215,72,49.91,99.82
 RG Sharma,Sri Lanka,T20I,17,411,285,17,37,19,24.18,144.21
 RG Sharma,Sri Lanka,Test,7,509,807,10,47,9,50.9,63.07
 RG Sharma,Sunrisers Hyderabad,IPL,25,535,393,22,51,25,24.32,136.13
@@ -53132,13 +53217,13 @@ RM Burns,Bangladesh,T20I,2,20,23,2,3,0,10.0,86.96
 RM D'Souza,Hong Kong,T20I,1,2,5,1,0,0,2.0,40.0
 RM D'Souza,Singapore,T20I,1,1,3,1,0,0,1.0,33.33
 RM D'Souza,Thailand,T20I,1,0,1,1,0,0,0.0,0.0
-RM Dorji,Bahrain,T20I,8,136,133,6,11,3,22.67,102.26
+RM Dorji,Bahrain,T20I,10,216,194,8,19,6,27.0,111.34
 RM Dorji,Cambodia,T20I,1,1,2,1,0,0,1.0,50.0
 RM Dorji,Indonesia,T20I,3,76,59,3,4,5,25.33,128.81
 RM Dorji,Japan,T20I,1,17,10,1,1,1,17.0,170.0
 RM Dorji,Kuwait,T20I,1,7,15,1,0,0,7.0,46.67
 RM Dorji,Malaysia,T20I,2,1,15,1,0,0,1.0,6.67
-RM Dorji,Maldives,T20I,7,135,119,7,10,4,19.29,113.45
+RM Dorji,Maldives,T20I,8,167,140,8,15,5,20.88,119.29
 RM Dorji,Mongolia,T20I,1,15,13,1,1,1,15.0,115.38
 RM Dorji,Myanmar,T20I,6,137,100,6,12,7,22.83,137.0
 RM Dorji,Nepal,T20I,1,27,23,1,0,4,27.0,117.39
@@ -53177,7 +53262,7 @@ RM Ghosh,New Zealand,ODI,6,150,130,4,12,6,37.5,115.38
 RM Ghosh,New Zealand,T20I,2,24,28,2,2,0,12.0,85.71
 RM Ghosh,Pakistan,ODI,2,36,25,1,3,2,36.0,144.0
 RM Ghosh,Pakistan,T20I,4,91,51,3,11,4,30.33,178.43
-RM Ghosh,South Africa,ODI,8,214,161,6,22,10,35.67,132.92
+RM Ghosh,South Africa,ODI,9,217,169,7,22,10,31.0,128.4
 RM Ghosh,South Africa,T20I,8,149,103,4,20,3,37.25,144.66
 RM Ghosh,South Africa,Test,2,184,209,3,33,0,61.33,88.04
 RM Ghosh,Sri Lanka,ODI,5,76,83,5,5,4,15.2,91.57
@@ -53239,7 +53324,7 @@ RM Patidar,Rajasthan Royals,IPL,5,172,123,5,10,10,34.4,139.84
 RM Patidar,South Africa,ODI,1,22,16,1,3,1,22.0,137.5
 RM Patidar,Sunrisers Hyderabad,IPL,6,212,130,6,15,12,35.33,163.08
 RM Scott,Ireland,T20I,2,19,19,2,3,0,9.5,100.0
-RM Sheillani,Gambia,T20I,1,0,1,1,0,0,0.0,0.0
+RM Sheillani,Gambia,T20I,3,7,9,2,1,0,3.5,77.78
 RM Siri,Bahamas,T20I,1,18,15,1,2,0,18.0,120.0
 RM Siri,Belize,T20I,1,21,19,1,1,1,21.0,110.53
 RM Siri,Canada,T20I,1,16,16,1,2,0,16.0,100.0
@@ -53272,6 +53357,7 @@ RMAU Grimmond,Australia,ODI,1,20,31,1,1,1,20.0,64.52
 RMAU Grimmond,England,ODI,2,53,74,2,4,2,26.5,71.62
 RMAU Grimmond,England,T20I,2,19,24,1,2,0,19.0,79.17
 RMAU Grimmond,Ireland,ODI,3,105,152,3,13,0,35.0,69.08
+RMAU Grimmond,Pakistan,ODI,1,4,12,1,0,0,4.0,33.33
 RMAU Grimmond,Pakistan,T20I,2,18,21,2,1,1,9.0,85.71
 RMAU Grimmond,South Africa,ODI,2,20,38,2,3,0,10.0,52.63
 RMAU Grimmond,South Africa,T20I,2,9,13,1,2,0,9.0,69.23
@@ -53311,6 +53397,7 @@ RMS Eranga,New Zealand,Test,3,62,98,2,8,0,31.0,63.27
 RMS Eranga,Pakistan,Test,3,56,156,3,7,0,18.67,35.9
 RMS Eranga,South Africa,ODI,1,7,8,0,0,0,7.0,87.5
 RMS Eranga,South Africa,Test,1,1,13,1,0,0,1.0,7.69
+RMVD Gunaratne,Australia,ODI,1,87,99,1,13,2,87.0,87.88
 RMVD Gunaratne,Australia,T20I,2,24,43,2,1,0,12.0,55.81
 RMVD Gunaratne,Bangladesh,ODI,3,28,48,3,4,0,9.33,58.33
 RMVD Gunaratne,Bangladesh,T20I,7,93,115,7,10,1,13.29,80.87
@@ -53494,7 +53581,7 @@ RP Magar,Netherlands,T20I,1,0,1,1,0,0,0.0,0.0
 RP Magar,Papua New Guinea,T20I,1,7,19,1,0,0,7.0,36.84
 RP Meredith,Adelaide Strikers,BBL,3,11,9,2,1,0,5.5,122.22
 RP Meredith,Bangladesh,ODI,1,2,4,0,0,0,2.0,50.0
-RP Meredith,Brisbane Heat,BBL,3,3,6,1,0,0,3.0,50.0
+RP Meredith,Brisbane Heat,BBL,4,15,19,1,1,0,15.0,78.95
 RP Meredith,England,ODI,1,17,28,0,0,1,17.0,60.71
 RP Meredith,England,T20I,2,1,4,0,0,0,1.0,25.0
 RP Meredith,Gujarat Titans,IPL,1,0,2,0,0,0,0.0,0.0
@@ -54219,7 +54306,7 @@ Rabeya Khan,Ireland,T20I,2,6,12,1,0,0,6.0,50.0
 Rabeya Khan,Namibia,T20I,1,11,5,0,1,1,11.0,220.0
 Rabeya Khan,Netherlands,T20I,2,1,2,1,0,0,1.0,50.0
 Rabeya Khan,New Zealand,ODI,2,29,46,1,2,0,29.0,63.04
-Rabeya Khan,New Zealand,T20I,3,32,38,3,2,1,10.67,84.21
+Rabeya Khan,New Zealand,T20I,4,40,43,4,3,1,10.0,93.02
 Rabeya Khan,Pakistan,ODI,3,14,27,1,1,0,14.0,51.85
 Rabeya Khan,Pakistan,T20I,4,30,38,2,1,0,15.0,78.95
 Rabeya Khan,Scotland,T20I,2,3,4,0,0,0,3.0,75.0
@@ -54271,6 +54358,7 @@ Rafiullah,Scotland,T20I,1,0,3,1,0,0,0.0,0.0
 Rafiullah,United Arab Emirates,T20I,1,11,13,1,2,0,11.0,84.62
 Raghav Dhawan,Bahrain,T20I,2,48,38,2,7,0,24.0,126.32
 Raghav Dhawan,Botswana,T20I,3,61,54,2,8,1,30.5,112.96
+Raghav Dhawan,Italy,ODI,1,21,19,1,3,1,21.0,110.53
 Raghav Dhawan,Jersey,ODI,1,92,127,1,7,3,92.0,72.44
 Raghav Dhawan,Kenya,T20I,2,73,85,2,2,2,36.5,85.88
 Raghav Dhawan,Kuwait,ODI,1,115,139,1,8,3,115.0,82.73
@@ -54398,7 +54486,9 @@ Rakibul Hasan,Germany,T20I,1,4,7,1,0,0,4.0,57.14
 Rakibul Hasan,Guernsey,T20I,1,5,3,1,1,0,5.0,166.67
 Rakibul Hasan,India,T20I,1,14,6,1,2,1,14.0,233.33
 Rakibul Hasan,Jersey,T20I,1,0,2,1,0,0,0.0,0.0
+Rakibul Hasan,Kuwait,ODI,1,42,55,0,4,0,42.0,76.36
 Rakibul Hasan,Pakistan,T20I,1,4,1,0,1,0,4.0,400.0
+Rakibul Hasan,Uganda,ODI,1,0,1,0,0,0,0.0,0.0
 Ramaal Lewis,Barbados Tridents,CPL,2,29,25,2,1,2,14.5,116.0
 Ramaal Lewis,Guyana Amazon Warriors,CPL,1,1,3,1,0,0,1.0,33.33
 Ramaal Lewis,St Kitts and Nevis Patriots,CPL,1,4,6,1,0,0,4.0,66.67
@@ -54731,6 +54821,7 @@ Riazat Ali Shah,Bahrain,T20I,1,3,5,1,0,0,3.0,60.0
 Riazat Ali Shah,Botswana,T20I,9,207,156,5,18,9,41.4,132.69
 Riazat Ali Shah,Ghana,T20I,3,84,58,1,10,2,84.0,144.83
 Riazat Ali Shah,Hong Kong,T20I,2,42,57,1,2,0,42.0,73.68
+Riazat Ali Shah,Italy,ODI,1,82,99,1,5,3,82.0,82.83
 Riazat Ali Shah,Jersey,ODI,1,15,11,1,1,1,15.0,136.36
 Riazat Ali Shah,Jersey,T20I,1,1,4,1,0,0,1.0,25.0
 Riazat Ali Shah,Kenya,T20I,14,373,289,12,26,19,31.08,129.07
@@ -54783,7 +54874,7 @@ Rinitha Rajith,Vanuatu,T20I,1,9,11,1,1,0,9.0,81.82
 Rinitha Rajith,Zimbabwe,ODI,4,88,115,3,7,0,29.33,76.52
 Rinitha Rajith,Zimbabwe,T20I,5,34,29,4,3,0,8.5,117.24
 Rishad Hossain,Australia,T20I,2,18,18,2,1,1,9.0,100.0
-Rishad Hossain,Brisbane Heat,BBL,1,1,1,0,0,0,1.0,100.0
+Rishad Hossain,Brisbane Heat,BBL,2,1,4,1,0,0,1.0,25.0
 Rishad Hossain,India,ODI,1,18,12,1,1,2,18.0,150.0
 Rishad Hossain,India,T20I,5,46,32,5,4,4,9.2,143.75
 Rishad Hossain,Ireland,T20I,2,8,10,2,0,1,4.0,80.0
@@ -54848,7 +54939,7 @@ Ritu Moni,Malaysia,T20I,1,2,4,0,0,0,2.0,50.0
 Ritu Moni,Namibia,T20I,1,6,8,1,0,0,6.0,75.0
 Ritu Moni,Netherlands,T20I,2,17,13,2,1,0,8.5,130.77
 Ritu Moni,New Zealand,ODI,3,51,69,3,4,1,17.0,73.91
-Ritu Moni,New Zealand,T20I,6,41,78,4,2,0,10.25,52.56
+Ritu Moni,New Zealand,T20I,7,46,87,5,2,0,9.2,52.87
 Ritu Moni,Pakistan,ODI,6,142,211,6,15,0,23.67,67.3
 Ritu Moni,Pakistan,T20I,9,66,99,6,3,0,11.0,66.67
 Ritu Moni,Papua New Guinea,T20I,2,8,8,1,0,0,8.0,100.0
@@ -55011,6 +55102,7 @@ Rohit Kumar,Israel,T20I,1,47,29,0,9,0,47.0,162.07
 Rohit Kumar,Malta,T20I,1,26,18,0,5,0,26.0,144.44
 Rohit Kumar,Serbia,T20I,1,7,10,1,0,0,7.0,70.0
 Rohit Kumar,Turkey,T20I,2,30,37,1,4,0,30.0,81.08
+Rohit Limbu,Bahrain,T20I,2,16,17,2,3,0,8.0,94.12
 Rohit Limbu,Mongolia,T20I,1,0,2,1,0,0,0.0,0.0
 Rohit Limbu,Myanmar,T20I,1,12,25,1,1,0,12.0,48.0
 Rohit Sharma,Singapore,T20I,1,0,1,1,0,0,0.0,0.0
@@ -55491,10 +55583,10 @@ S Choden,United Arab Emirates,T20I,2,8,12,2,1,0,4.0,66.67
 S Cholasseri,Greece,T20I,1,20,22,1,4,0,20.0,90.91
 S Cholasseri,Isle of Man,T20I,2,10,21,2,1,0,5.0,47.62
 S Cholasseri,Romania,T20I,1,37,39,0,3,0,37.0,94.87
-S Chophel,Bahrain,T20I,2,24,28,2,2,1,12.0,85.71
+S Chophel,Bahrain,T20I,3,26,33,3,2,1,8.67,78.79
 S Chophel,Kuwait,T20I,1,1,2,1,0,0,1.0,50.0
 S Chophel,Malaysia,T20I,1,1,3,1,0,0,1.0,33.33
-S Chophel,Maldives,T20I,1,21,10,1,2,1,21.0,210.0
+S Chophel,Maldives,T20I,2,23,16,2,2,1,11.5,143.75
 S Chophel,Mongolia,T20I,1,58,39,1,10,0,58.0,148.72
 S Chophel,Myanmar,T20I,2,19,18,2,1,0,9.5,105.56
 S Chophel,Nepal,T20I,1,2,5,0,0,0,2.0,40.0
@@ -55678,8 +55770,8 @@ S Dhawan,West Indies,ODI,30,1012,1165,29,122,14,34.9,86.87
 S Dhawan,West Indies,T20I,9,193,165,8,21,2,24.12,116.97
 S Dhawan,West Indies,Test,5,194,313,6,25,1,32.33,61.98
 S Dhawan,Zimbabwe,ODI,8,367,440,7,44,3,52.43,83.41
-S Dinesh,Bahrain,T20I,1,0,2,1,0,0,0.0,0.0
-S Dinesh,Bhutan,T20I,1,12,9,1,2,0,12.0,133.33
+S Dinesh,Bahrain,T20I,2,13,12,2,2,0,6.5,108.33
+S Dinesh,Bhutan,T20I,2,24,16,2,2,2,12.0,150.0
 S Dinesh,Thailand,T20I,2,30,31,2,1,2,15.0,96.77
 S Divya,Denmark,T20I,1,1,2,1,0,0,1.0,50.0
 S Divya,Estonia,T20I,1,1,3,1,0,0,1.0,33.33
@@ -56050,7 +56142,7 @@ S Jafta,Bangladesh,T20I,1,0,1,0,0,0,0.0,0.0
 S Jafta,England,ODI,3,23,41,3,3,0,7.67,56.1
 S Jafta,England,T20I,5,30,22,2,3,2,15.0,136.36
 S Jafta,England,Test,2,12,58,3,1,0,4.0,20.69
-S Jafta,India,ODI,4,78,99,3,9,0,26.0,78.79
+S Jafta,India,ODI,5,87,116,4,10,0,21.75,75.0
 S Jafta,India,T20I,5,57,39,4,6,0,14.25,146.15
 S Jafta,India,Test,1,15,40,2,2,0,7.5,37.5
 S Jafta,New Zealand,ODI,8,94,138,6,13,2,15.67,68.12
@@ -56165,7 +56257,7 @@ S Kalyan,Netherlands,ODI,2,25,61,2,0,1,12.5,40.98
 S Kalyan,Scotland,ODI,2,30,61,2,1,0,15.0,49.18
 S Kamate,Botswana,T20I,2,0,9,2,0,0,0.0,0.0
 S Kamate,Cameroon,T20I,2,12,16,2,2,0,6.0,75.0
-S Kamate,Gambia,T20I,1,4,5,1,0,0,4.0,80.0
+S Kamate,Gambia,T20I,3,31,41,2,3,0,15.5,75.61
 S Kamate,Ghana,T20I,1,0,1,1,0,0,0.0,0.0
 S Kamate,Ivory Coast,T20I,1,9,7,1,2,0,9.0,128.57
 S Kamate,Kenya,T20I,2,0,9,2,0,0,0.0,0.0
@@ -56314,7 +56406,7 @@ S Kolcunova,Gibraltar,T20I,2,12,23,1,0,0,12.0,52.17
 S Kollery,Ghana,T20I,1,2,2,0,0,0,2.0,100.0
 S Kollery,Uganda,T20I,1,29,41,1,4,0,29.0,70.73
 S Kommula,Brazil,T20I,1,0,6,1,0,0,0.0,0.0
-S Konstas,Adelaide Strikers,BBL,2,58,33,2,8,2,29.0,175.76
+S Konstas,Adelaide Strikers,BBL,3,72,47,3,10,2,24.0,153.19
 S Konstas,Brisbane Heat,BBL,1,63,45,1,8,0,63.0,140.0
 S Konstas,Hobart Hurricanes,BBL,3,32,35,3,2,1,10.67,91.43
 S Konstas,India,Test,2,113,138,4,13,2,28.25,81.88
@@ -56487,7 +56579,7 @@ S Luus,Bangladesh,T20I,5,109,107,4,13,0,27.25,101.87
 S Luus,England,ODI,15,157,253,14,13,1,11.21,62.06
 S Luus,England,T20I,16,138,144,7,14,2,19.71,95.83
 S Luus,England,Test,2,94,259,4,10,0,23.5,36.29
-S Luus,India,ODI,19,355,551,17,38,3,20.88,64.43
+S Luus,India,ODI,20,410,613,18,42,4,22.78,66.88
 S Luus,India,T20I,16,454,404,13,50,7,34.92,112.38
 S Luus,India,Test,2,296,654,4,39,1,74.0,45.26
 S Luus,Ireland,ODI,7,400,444,6,42,2,66.67,90.09
@@ -56576,7 +56668,7 @@ S Mandhana,New Zealand,ODI,13,592,671,12,66,8,49.33,88.23
 S Mandhana,New Zealand,T20I,3,25,28,3,4,0,8.33,89.29
 S Mandhana,Pakistan,ODI,3,77,116,3,7,1,25.67,66.38
 S Mandhana,Pakistan,T20I,10,301,267,9,42,5,33.44,112.73
-S Mandhana,South Africa,ODI,14,720,780,13,90,8,55.38,92.31
+S Mandhana,South Africa,ODI,15,760,820,14,97,8,54.29,92.68
 S Mandhana,South Africa,T20I,18,383,312,15,54,11,25.53,122.76
 S Mandhana,South Africa,Test,2,278,342,3,45,2,92.67,81.29
 S Mandhana,Sri Lanka,ODI,11,435,458,9,59,5,48.33,94.98
@@ -56679,6 +56771,7 @@ S Molineux,New Zealand,T20I,6,42,34,5,6,0,8.4,123.53
 S Molineux,Pakistan,ODI,2,27,27,2,1,1,13.5,100.0
 S Molineux,Pakistan,T20I,1,5,3,1,1,0,5.0,166.67
 S Molineux,South Africa,Test,1,33,67,1,4,0,33.0,49.25
+S Molineux,Sri Lanka,ODI,1,4,1,0,1,0,4.0,400.0
 S Molineux,UP Warriorz,WPL,1,9,9,0,1,0,9.0,100.0
 S Molineux,West Indies,ODI,1,47,66,1,3,1,47.0,71.21
 S Molineux,West Indies,T20I,1,25,12,1,2,2,25.0,208.33
@@ -56696,7 +56789,7 @@ S Mostary,Kenya,T20I,1,2,9,1,0,0,2.0,22.22
 S Mostary,Namibia,T20I,1,27,23,1,1,2,27.0,117.39
 S Mostary,Netherlands,T20I,5,62,59,3,7,1,20.67,105.08
 S Mostary,New Zealand,ODI,2,15,32,2,1,0,7.5,46.88
-S Mostary,New Zealand,T20I,4,15,32,4,2,0,3.75,46.88
+S Mostary,New Zealand,T20I,5,33,47,5,4,0,6.6,70.21
 S Mostary,Pakistan,ODI,4,64,89,3,12,0,21.33,71.91
 S Mostary,Pakistan,T20I,8,86,108,8,11,0,10.75,79.63
 S Mostary,Papua New Guinea,T20I,1,34,24,0,2,2,34.0,141.67
@@ -57073,7 +57166,7 @@ S Randiv,Zimbabwe,ODI,1,9,9,0,1,0,9.0,100.0
 S Rani,England,T20I,1,7,9,1,1,0,7.0,77.78
 S Rani,India,T20I,4,37,43,4,6,0,9.25,86.05
 S Rani,Netherlands,T20I,1,2,4,1,0,0,2.0,50.0
-S Rani,New Zealand,T20I,2,38,51,2,4,1,19.0,74.51
+S Rani,New Zealand,T20I,3,38,52,3,4,1,12.67,73.08
 S Rani,Pakistan,T20I,2,24,35,2,4,0,12.0,68.57
 S Rani,Scotland,T20I,1,29,32,1,3,0,29.0,90.62
 S Rani,South Africa,T20I,1,19,30,1,1,1,19.0,63.33
@@ -57251,7 +57344,7 @@ S Sesazi,West Indies,T20I,1,4,3,1,1,0,4.0,133.33
 S Sesazi,Zimbabwe,T20I,1,1,2,0,0,0,1.0,50.0
 S Shailesh,Botswana,T20I,1,9,10,1,2,0,9.0,90.0
 S Shailesh,Cameroon,T20I,1,5,6,1,1,0,5.0,83.33
-S Shailesh,Gambia,T20I,2,15,25,1,1,0,15.0,60.0
+S Shailesh,Gambia,T20I,4,20,33,3,2,0,6.67,60.61
 S Shailesh,Ivory Coast,T20I,1,4,10,0,0,0,4.0,40.0
 S Shailesh,Kenya,T20I,1,7,14,1,1,0,7.0,50.0
 S Shailesh,Rwanda,T20I,1,2,18,1,0,0,2.0,11.11
@@ -57753,12 +57846,12 @@ S Williams,Tanzania,T20I,1,22,17,0,3,0,22.0,129.41
 S Yenamandra,Czech Republic,T20I,2,8,22,2,0,0,4.0,36.36
 S Yenamandra,Portugal,T20I,3,11,23,2,1,0,5.5,47.83
 S Yenamandra,Switzerland,T20I,2,2,12,2,0,0,1.0,16.67
-S Yeshi,Bahrain,T20I,6,17,19,4,2,1,4.25,89.47
+S Yeshi,Bahrain,T20I,7,18,22,4,2,1,4.5,81.82
 S Yeshi,Indonesia,T20I,1,1,1,0,0,0,1.0,100.0
 S Yeshi,Japan,T20I,1,7,5,1,0,1,7.0,140.0
 S Yeshi,Kuwait,T20I,1,1,1,0,0,0,1.0,100.0
 S Yeshi,Malaysia,T20I,2,1,6,1,0,0,1.0,16.67
-S Yeshi,Maldives,T20I,2,3,7,1,0,0,3.0,42.86
+S Yeshi,Maldives,T20I,3,5,11,2,0,0,2.5,45.45
 S Yeshi,Myanmar,T20I,1,11,7,0,1,0,11.0,157.14
 S Yeshi,Qatar,T20I,2,3,7,1,0,0,3.0,42.86
 S Yeshi,Saudi Arabia,T20I,2,0,4,2,0,0,0.0,0.0
@@ -57852,7 +57945,7 @@ SA Campbelle,Ireland,ODI,5,47,64,3,3,0,15.67,73.44
 SA Campbelle,Ireland,T20I,6,86,90,5,9,0,17.2,95.56
 SA Campbelle,New Zealand,ODI,2,31,65,2,4,0,15.5,47.69
 SA Campbelle,New Zealand,T20I,3,102,76,1,7,3,102.0,134.21
-SA Campbelle,Pakistan,ODI,10,230,343,8,19,0,28.75,67.06
+SA Campbelle,Pakistan,ODI,11,301,433,9,23,1,33.44,69.52
 SA Campbelle,Pakistan,T20I,14,373,364,10,25,8,37.3,102.47
 SA Campbelle,Scotland,ODI,1,9,20,1,1,0,9.0,45.0
 SA Campbelle,Scotland,T20I,2,38,31,2,4,0,19.0,122.58
@@ -58074,6 +58167,7 @@ SA Yadav,United States of America,T20I,2,134,98,0,12,6,134.0,136.73
 SA Yadav,West Indies,ODI,9,212,234,8,22,4,26.5,90.6
 SA Yadav,West Indies,T20I,12,426,264,10,36,25,42.6,161.36
 SA Yadav,Zimbabwe,T20I,2,94,38,1,9,6,94.0,247.37
+SA van Breda,Canada,ODI,1,2,4,0,0,0,2.0,50.0
 SA van Breda,Guernsey,T20I,1,3,8,1,0,0,3.0,37.5
 SA van Breda,Namibia,ODI,1,2,13,1,0,0,2.0,15.38
 SA van Breda,Nepal,ODI,1,0,3,1,0,0,0.0,0.0
@@ -58401,6 +58495,7 @@ SD Hope,Bangladesh,T20I,5,215,118,4,16,14,53.75,182.2
 SD Hope,Bangladesh,Test,4,139,331,7,6,1,19.86,41.99
 SD Hope,Barbados Royals,CPL,9,448,280,8,32,26,56.0,160.0
 SD Hope,Barbados Tridents,CPL,1,0,2,1,0,0,0.0,0.0
+SD Hope,Brisbane Heat,BBL,1,35,20,1,1,3,35.0,175.0
 SD Hope,England,ODI,21,750,856,18,55,22,41.67,87.62
 SD Hope,England,T20I,18,330,272,15,27,17,22.0,121.32
 SD Hope,England,Test,10,613,1350,18,88,0,34.06,45.41
@@ -58748,7 +58843,7 @@ SG Borthwick,Ireland,ODI,1,15,9,1,1,1,15.0,166.67
 SG Borthwick,West Indies,T20I,1,14,16,0,2,0,14.0,87.5
 SG Diaby,Botswana,T20I,2,1,2,1,0,0,1.0,50.0
 SG Diaby,Cameroon,T20I,1,6,7,0,1,0,6.0,85.71
-SG Diaby,Gambia,T20I,1,5,4,1,1,0,5.0,125.0
+SG Diaby,Gambia,T20I,2,5,5,2,1,0,2.5,100.0
 SG Diaby,Kenya,T20I,2,0,2,2,0,0,0.0,0.0
 SG Diaby,Lesotho,T20I,1,8,13,1,0,0,8.0,61.54
 SG Diaby,Rwanda,T20I,1,0,2,1,0,0,0.0,0.0
@@ -58766,6 +58861,7 @@ SG Satghare,Delhi Capitals,WPL,2,10,12,1,0,0,10.0,83.33
 SG Satghare,England,Test,1,19,54,1,4,0,19.0,35.19
 SG Satghare,Ireland,ODI,1,2,3,0,0,0,2.0,66.67
 SG Satghare,Mumbai Indians,WPL,2,13,12,1,2,0,13.0,108.33
+SG Satghare,South Africa,ODI,1,5,4,1,1,0,5.0,125.0
 SG Satghare,South Africa,Test,1,35,66,0,6,0,35.0,53.03
 SG Satghare,Zimbabwe,ODI,1,3,3,0,0,0,3.0,100.0
 SG Whittingham,Ireland,ODI,2,4,6,1,0,0,4.0,66.67
@@ -58783,7 +58879,7 @@ SH Johnson,Pakistan,T20I,1,0,1,1,0,0,0.0,0.0
 SH Johnson,Perth Scorchers,BBL,2,6,13,1,1,0,6.0,46.15
 SH Johnson,Royal Challengers Bengaluru,IPL,1,1,1,0,0,0,1.0,100.0
 SH Johnson,Sri Lanka,ODI,1,0,2,1,0,0,0.0,0.0
-SH Johnson,Sydney Sixers,BBL,2,11,8,2,2,0,5.5,137.5
+SH Johnson,Sydney Sixers,BBL,3,16,11,2,3,0,8.0,145.45
 SH Johnson,Sydney Thunder,BBL,2,4,3,1,1,0,4.0,133.33
 SH Johnson,Zimbabwe,ODI,1,7,13,0,0,0,7.0,53.85
 SH Lawlor,Austria,T20I,2,31,68,1,1,0,31.0,45.59
@@ -59401,6 +59497,7 @@ SL Rainbird,Sydney Sixers,BBL,4,2,7,3,0,0,0.67,28.57
 SL Stewart,Australia,ODI,2,10,16,2,1,0,5.0,62.5
 SL Stewart,Bangladesh,ODI,2,16,43,2,1,0,8.0,37.21
 SL Verma,Botswana,T20I,1,29,30,0,1,2,29.0,96.67
+SL Verma,Italy,ODI,1,22,25,1,2,1,22.0,88.0
 SL Verma,Jersey,ODI,1,64,57,1,6,2,64.0,112.28
 SL Verma,Kuwait,ODI,1,26,30,1,4,1,26.0,86.67
 SL Verma,Lesotho,T20I,1,20,22,0,0,1,20.0,90.91
@@ -60355,7 +60452,7 @@ SR Taylor,New Zealand,ODI,9,370,507,8,36,2,46.25,72.98
 SR Taylor,New Zealand,T20I,8,221,205,7,20,6,31.57,107.8
 SR Taylor,Oman,ODI,3,99,94,3,12,1,33.0,105.32
 SR Taylor,Oman,T20I,2,6,12,2,1,0,3.0,50.0
-SR Taylor,Pakistan,ODI,14,659,883,12,66,5,54.92,74.63
+SR Taylor,Pakistan,ODI,15,696,937,13,70,6,53.54,74.28
 SR Taylor,Pakistan,T20I,11,258,273,9,22,5,28.67,94.51
 SR Taylor,Papua New Guinea,ODI,7,318,383,7,32,11,45.43,83.03
 SR Taylor,Papua New Guinea,T20I,1,2,5,1,0,0,2.0,40.0
@@ -60966,7 +61063,7 @@ SW Bates,Sri Lanka,ODI,8,364,418,5,41,2,72.8,87.08
 SW Bates,Sri Lanka,T20I,13,450,423,13,51,0,34.62,106.38
 SW Bates,West Indies,ODI,9,376,419,6,39,0,62.67,89.74
 SW Bates,West Indies,T20I,12,274,307,11,28,1,24.91,89.25
-SW Billings,Adelaide Strikers,BBL,8,192,140,7,14,7,27.43,137.14
+SW Billings,Adelaide Strikers,BBL,9,196,144,8,14,7,24.5,136.11
 SW Billings,Australia,ODI,7,289,328,7,24,6,41.29,88.11
 SW Billings,Australia,T20I,4,45,43,4,5,1,11.25,104.65
 SW Billings,Australia,Test,1,30,57,2,6,0,15.0,52.63
@@ -61268,7 +61365,7 @@ Sadaf Shamas,South Africa,T20I,1,2,8,1,0,0,2.0,25.0
 Sadaf Shamas,Sri Lanka,ODI,3,41,50,2,7,0,20.5,82.0
 Sadaf Shamas,Sri Lanka,T20I,1,8,11,1,1,0,8.0,72.73
 Sadaf Shamas,Thailand,T20I,2,57,52,2,5,2,28.5,109.62
-Sadaf Shamas,West Indies,ODI,2,19,35,2,1,0,9.5,54.29
+Sadaf Shamas,West Indies,ODI,3,53,95,3,5,0,17.67,55.79
 Sadaf Shamas,West Indies,T20I,3,58,47,3,10,0,19.33,123.4
 Sadaf Shamas,Zimbabwe,ODI,3,289,340,3,40,1,96.33,85.0
 Sadaf Shamas,Zimbabwe,T20I,1,7,9,1,1,0,7.0,77.78
@@ -62333,7 +62430,7 @@ Shafali Verma,Pakistan,ODI,1,0,6,1,0,0,0.0,0.0
 Shafali Verma,Pakistan,T20I,6,139,109,6,16,4,23.17,127.52
 Shafali Verma,Royal Challengers Bangalore,WPL,5,201,122,5,18,12,40.2,164.75
 Shafali Verma,Royal Challengers Bengaluru,WPL,5,178,106,4,20,8,44.5,167.92
-Shafali Verma,South Africa,ODI,5,192,213,4,23,2,48.0,90.14
+Shafali Verma,South Africa,ODI,6,223,249,5,29,2,44.6,89.56
 Shafali Verma,South Africa,T20I,15,438,312,14,53,17,31.29,140.38
 Shafali Verma,South Africa,Test,2,244,246,2,27,9,122.0,99.19
 Shafali Verma,Sri Lanka,ODI,3,155,161,2,10,3,77.5,96.27
@@ -62962,8 +63059,8 @@ Shanzeen Shahzad,Tanzania,T20I,1,16,21,1,2,0,16.0,76.19
 Shanzeen Shahzad,Thailand,T20I,6,47,88,5,4,0,9.4,53.41
 Shanzeen Shahzad,Uganda,T20I,4,42,47,4,5,1,10.5,89.36
 Shanzeen Shahzad,United Arab Emirates,T20I,10,63,130,9,3,0,7.0,48.46
-Shaof Hassan,Bahrain,T20I,1,8,14,1,1,0,8.0,57.14
-Shaof Hassan,Bhutan,T20I,5,69,60,3,2,5,23.0,115.0
+Shaof Hassan,Bahrain,T20I,2,18,23,2,2,1,9.0,78.26
+Shaof Hassan,Bhutan,T20I,6,71,66,4,2,5,17.75,107.58
 Shaof Hassan,Indonesia,T20I,1,36,29,0,5,0,36.0,124.14
 Shaof Hassan,Japan,T20I,1,1,3,1,0,0,1.0,33.33
 Shaof Hassan,Qatar,T20I,1,21,7,1,0,3,21.0,300.0
@@ -63117,6 +63214,7 @@ Shayan Jahangir,United Arab Emirates,ODI,5,86,91,4,12,0,21.5,94.51
 Shayan Jahangir,United Arab Emirates,T20I,2,80,41,2,8,4,40.0,195.12
 Shayan Jahangir,West Indies,ODI,1,39,49,1,3,1,39.0,79.59
 Sheel Patel,Italy,ODI,1,10,19,1,0,0,10.0,52.63
+Sheel Patel,Jersey,ODI,1,10,15,0,0,0,10.0,66.67
 Sheel Patel,Nepal,ODI,3,19,34,2,0,0,9.5,55.88
 Sheel Patel,Oman,ODI,2,20,19,2,2,0,10.0,105.26
 Sheel Patel,United Arab Emirates,ODI,1,26,26,0,4,0,26.0,100.0
@@ -63150,6 +63248,8 @@ Sher Sahak,Slovenia,T20I,1,6,5,0,1,0,6.0,120.0
 Sher Sahak,Spain,T20I,2,12,17,2,1,0,6.0,70.59
 Sher Sahak,Switzerland,T20I,1,20,11,1,1,2,20.0,181.82
 Sher Sahak,Turkey,T20I,1,7,7,0,1,0,7.0,100.0
+Sheraz Iqbal,Bahrain,T20I,1,25,27,1,3,1,25.0,92.59
+Sheraz Iqbal,Bhutan,T20I,1,46,36,1,3,3,46.0,127.78
 Sheraz Iqbal,Malaysia,T20I,1,47,36,1,1,4,47.0,130.56
 Sheraz Iqbal,Saudi Arabia,T20I,1,8,9,1,0,0,8.0,88.89
 Sheraz Iqbal,Singapore,T20I,1,40,34,1,1,3,40.0,117.65
@@ -63179,6 +63279,7 @@ Sherul Mehta,Malta,T20I,1,40,56,1,4,0,40.0,71.43
 Shiraz Khan,Bahrain,T20I,6,127,79,1,3,12,127.0,160.76
 Shiraz Khan,Canada,ODI,1,27,49,1,2,0,27.0,55.1
 Shiraz Khan,Hong Kong,T20I,4,31,45,3,1,0,10.33,68.89
+Shiraz Khan,Italy,ODI,1,51,71,1,3,1,51.0,71.83
 Shiraz Khan,Japan,T20I,1,1,1,0,0,0,1.0,100.0
 Shiraz Khan,Jersey,ODI,1,11,12,0,0,1,11.0,91.67
 Shiraz Khan,Malaysia,T20I,3,33,42,3,0,1,11.0,78.57
@@ -63398,7 +63499,7 @@ Shorna Akter,Ireland,T20I,4,26,31,4,1,0,6.5,83.87
 Shorna Akter,Namibia,T20I,1,23,18,1,2,0,23.0,127.78
 Shorna Akter,Netherlands,T20I,4,50,41,2,4,0,25.0,121.95
 Shorna Akter,New Zealand,ODI,1,1,4,1,0,0,1.0,25.0
-Shorna Akter,New Zealand,T20I,1,31,22,1,4,0,31.0,140.91
+Shorna Akter,New Zealand,T20I,2,45,39,2,5,0,22.5,115.38
 Shorna Akter,Pakistan,ODI,3,5,20,3,0,0,1.67,25.0
 Shorna Akter,Pakistan,T20I,7,112,120,3,7,1,37.33,93.33
 Shorna Akter,Papua New Guinea,T20I,1,37,14,1,1,4,37.0,264.29
@@ -63461,7 +63562,7 @@ Shubman Gill,Royal Challengers Bengaluru,IPL,7,119,97,7,10,5,17.0,122.68
 Shubman Gill,South Africa,ODI,4,103,114,4,17,1,25.75,90.35
 Shubman Gill,South Africa,T20I,5,40,39,5,8,0,8.0,102.56
 Shubman Gill,South Africa,Test,3,78,118,4,14,0,19.5,66.1
-Shubman Gill,Sri Lanka,ODI,10,404,405,9,54,4,44.89,99.75
+Shubman Gill,Sri Lanka,ODI,11,456,455,10,60,5,45.6,100.22
 Shubman Gill,Sri Lanka,T20I,6,135,100,6,14,4,22.5,135.0
 Shubman Gill,Sri Lanka,Test,2,74,156,3,9,0,24.67,47.44
 Shubman Gill,Sunrisers Hyderabad,IPL,15,540,413,11,60,11,49.09,130.75
@@ -63522,7 +63623,7 @@ Sidra Ameen,Sri Lanka,T20I,6,57,77,6,6,0,9.5,74.03
 Sidra Ameen,Thailand,ODI,1,80,105,1,9,0,80.0,76.19
 Sidra Ameen,Thailand,T20I,1,56,64,0,6,0,56.0,87.5
 Sidra Ameen,United Arab Emirates,T20I,1,2,6,1,0,0,2.0,33.33
-Sidra Ameen,West Indies,ODI,11,285,499,11,24,0,25.91,57.11
+Sidra Ameen,West Indies,ODI,12,295,514,12,26,0,24.58,57.39
 Sidra Ameen,West Indies,T20I,10,258,267,9,30,0,28.67,96.63
 Sidra Ameen,Zimbabwe,ODI,2,126,117,1,15,0,126.0,107.69
 Sidra Nawaz,Australia,ODI,9,40,119,5,3,0,8.0,33.61
@@ -63777,7 +63878,7 @@ Sohail Ahmad,Hungary,T20I,2,8,15,2,0,0,4.0,53.33
 Sohail Ahmad,Serbia,T20I,1,1,3,1,0,0,1.0,33.33
 Sohail Ahmad,Sweden,T20I,1,6,7,1,0,0,6.0,85.71
 Sohail Ahmad,Turkey,T20I,1,20,16,1,0,2,20.0,125.0
-Sohail Ahmed,Bhutan,T20I,6,148,142,2,12,5,74.0,104.23
+Sohail Ahmed,Bhutan,T20I,8,174,168,3,13,5,58.0,103.57
 Sohail Ahmed,Canada,T20I,2,111,53,0,11,6,111.0,209.43
 Sohail Ahmed,Germany,T20I,1,49,27,0,3,3,49.0,181.48
 Sohail Ahmed,Hong Kong,T20I,5,64,71,4,2,2,16.0,90.14
@@ -63787,6 +63888,7 @@ Sohail Ahmed,Kenya,T20I,2,26,33,1,1,0,26.0,78.79
 Sohail Ahmed,Kuwait,T20I,4,57,68,3,4,0,19.0,83.82
 Sohail Ahmed,Malawi,T20I,4,143,82,1,11,8,143.0,174.39
 Sohail Ahmed,Malaysia,T20I,10,357,323,7,19,14,51.0,110.53
+Sohail Ahmed,Maldives,T20I,1,45,31,0,3,3,45.0,145.16
 Sohail Ahmed,Oman,T20I,3,58,50,2,2,4,29.0,116.0
 Sohail Ahmed,Qatar,T20I,7,206,163,4,12,10,51.5,126.38
 Sohail Ahmed,Rwanda,T20I,4,66,63,1,5,2,66.0,104.76
@@ -64038,6 +64140,7 @@ Suhrawadi Shuvo,West Indies,Test,1,15,40,2,1,0,7.5,37.5
 Suhrawadi Shuvo,Zimbabwe,ODI,3,39,53,2,3,0,19.5,73.58
 Sukhdeep Singh,Nigeria,T20I,1,13,15,1,1,0,13.0,86.67
 Sukhjinder Singh,Italy,ODI,1,1,8,1,0,0,1.0,12.5
+Sukhjinder Singh,Jersey,ODI,1,1,5,1,0,0,1.0,20.0
 Sukhjinder Singh,Kuwait,ODI,1,39,68,0,4,2,39.0,57.35
 Sukhjinder Singh,Nepal,ODI,3,20,24,2,3,0,10.0,83.33
 Sukhjinder Singh,Oman,ODI,2,3,7,2,0,0,1.5,42.86
@@ -64447,7 +64550,7 @@ T Brits,Bangladesh,ODI,5,180,238,5,12,3,36.0,75.63
 T Brits,Bangladesh,T20I,7,198,187,6,21,1,33.0,105.88
 T Brits,England,ODI,5,91,128,5,15,1,18.2,71.09
 T Brits,England,T20I,8,245,246,8,26,2,30.62,99.59
-T Brits,India,ODI,7,219,295,7,23,5,31.29,74.24
+T Brits,India,ODI,8,234,323,8,25,5,29.25,72.45
 T Brits,India,T20I,12,288,266,10,32,6,28.8,108.27
 T Brits,Ireland,ODI,3,59,66,3,9,0,19.67,89.39
 T Brits,Ireland,T20I,3,28,22,3,5,0,9.33,127.27
@@ -64500,6 +64603,8 @@ T Chetty,Sri Lanka,ODI,5,136,183,4,16,0,34.0,74.32
 T Chetty,Sri Lanka,T20I,7,155,166,5,14,0,31.0,93.37
 T Chetty,West Indies,ODI,4,195,310,4,13,0,48.75,62.9
 T Chetty,West Indies,T20I,6,51,81,6,4,0,8.5,62.96
+T Chopel,Bahrain,T20I,1,0,1,1,0,0,0.0,0.0
+T Chopel,Maldives,T20I,1,0,1,0,0,0,0.0,0.0
 T Chopel,Saudi Arabia,T20I,1,0,1,1,0,0,0.0,0.0
 T Chopel,Thailand,T20I,1,1,2,0,0,0,1.0,50.0
 T Chopra,Bangladesh,T20I,1,10,10,1,1,0,10.0,100.0
@@ -65372,6 +65477,7 @@ TA Blundell,Sri Lanka,ODI,1,4,3,1,1,0,4.0,133.33
 TA Blundell,Sri Lanka,Test,4,143,221,6,13,3,23.83,64.71
 TA Blundell,West Indies,Test,6,197,374,6,24,1,32.83,52.67
 TA Blundell,Zimbabwe,Test,1,2,6,1,0,0,2.0,33.33
+TA Boult,Adelaide Strikers,BBL,1,1,1,0,0,0,1.0,100.0
 TA Boult,Australia,ODI,15,55,64,5,5,2,11.0,85.94
 TA Boult,Australia,T20I,3,23,18,1,2,1,23.0,127.78
 TA Boult,Australia,Test,7,124,164,7,13,6,17.71,75.61
@@ -65478,6 +65584,7 @@ TB Robinson,Australia,T20I,2,119,76,1,7,6,119.0,156.58
 TB Robinson,Bangladesh,T20I,2,23,15,1,2,1,23.0,153.33
 TB Robinson,Barbados Royals,CPL,1,19,19,1,2,0,19.0,100.0
 TB Robinson,England,T20I,2,9,9,2,0,1,4.5,100.0
+TB Robinson,Hobart Hurricanes,BBL,1,19,12,0,2,1,19.0,158.33
 TB Robinson,India,T20I,1,21,15,1,2,1,21.0,140.0
 TB Robinson,Jamaica Kingsmen,CPL,1,40,30,1,2,2,40.0,133.33
 TB Robinson,Pakistan,T20I,4,101,74,3,10,3,33.67,136.49
@@ -65486,6 +65593,7 @@ TB Robinson,Sri Lanka,ODI,3,48,47,3,7,0,16.0,102.13
 TB Robinson,Sri Lanka,T20I,5,92,71,5,7,4,18.4,129.58
 TB Robinson,St Kitts and Nevis Patriots,CPL,1,0,2,1,0,0,0.0,0.0
 TB Robinson,St Lucia Kings,CPL,3,63,41,3,5,4,21.0,153.66
+TB Robinson,Sydney Sixers,BBL,1,50,33,1,3,2,50.0,151.52
 TB Robinson,Trinbago Knight Riders,CPL,1,34,28,1,4,0,34.0,121.43
 TB Robinson,West Indies,T20I,4,134,91,4,16,5,33.5,147.25
 TB Robinson,Zimbabwe,T20I,1,10,9,1,0,1,10.0,111.11
@@ -65629,6 +65737,7 @@ TD Smartt,South Africa,T20I,1,3,3,0,0,0,3.0,100.0
 TD Smartt,Sri Lanka,ODI,2,11,7,0,0,1,11.0,157.14
 TD Smartt,Sri Lanka,T20I,1,8,7,1,1,0,8.0,114.29
 TE Albert,Italy,ODI,1,2,9,1,0,0,2.0,22.22
+TE Albert,Jersey,ODI,1,49,73,1,4,1,49.0,67.12
 TE Albert,Kuwait,ODI,1,18,27,1,4,0,18.0,66.67
 TE Albert,Namibia,ODI,1,6,15,1,1,0,6.0,40.0
 TE Albert,United Arab Emirates,ODI,1,10,10,1,1,0,10.0,100.0
@@ -65731,7 +65840,7 @@ TH David,Antigua and Barbuda Falcons,CPL,2,48,36,2,2,4,24.0,133.33
 TH David,Bangladesh,T20I,2,57,29,1,2,6,57.0,196.55
 TH David,Barbados Royals,CPL,5,138,87,5,11,9,27.6,158.62
 TH David,Bermuda,T20I,1,15,20,1,1,0,15.0,75.0
-TH David,Brisbane Heat,BBL,8,166,123,7,15,6,23.71,134.96
+TH David,Brisbane Heat,BBL,9,203,155,8,18,8,25.38,130.97
 TH David,Chennai Super Kings,IPL,8,157,77,4,5,17,39.25,203.9
 TH David,Delhi Capitals,IPL,8,223,110,4,14,19,55.75,202.73
 TH David,England,T20I,10,96,80,10,8,4,9.6,120.0
@@ -66016,7 +66125,7 @@ TL Seifert,Australia,T20I,10,104,106,9,12,4,11.56,98.11
 TL Seifert,Bangladesh,T20I,3,44,29,3,6,1,14.67,151.72
 TL Seifert,Barbados Royals,CPL,7,118,99,5,11,5,23.6,119.19
 TL Seifert,Barbados Tridents,CPL,2,11,19,2,1,0,5.5,57.89
-TL Seifert,Brisbane Heat,BBL,2,102,57,2,9,6,51.0,178.95
+TL Seifert,Brisbane Heat,BBL,3,110,66,3,9,7,36.67,166.67
 TL Seifert,Canada,T20I,1,6,10,1,1,0,6.0,60.0
 TL Seifert,England,T20I,13,329,234,12,27,17,27.42,140.6
 TL Seifert,Gujarat Titans,IPL,2,22,19,2,2,1,11.0,115.79
@@ -66229,7 +66338,7 @@ TM Head,Zimbabwe,ODI,3,122,95,3,17,3,40.67,128.42
 TM Head,Zimbabwe,T20I,2,65,57,2,6,0,32.5,114.04
 TM Macalou,Botswana,T20I,2,9,25,2,0,0,4.5,36.0
 TM Macalou,Cameroon,T20I,2,3,19,2,0,0,1.5,15.79
-TM Macalou,Gambia,T20I,2,21,47,2,2,0,10.5,44.68
+TM Macalou,Gambia,T20I,4,24,62,4,2,0,6.0,38.71
 TM Macalou,Ghana,T20I,1,0,1,1,0,0,0.0,0.0
 TM Macalou,Ivory Coast,T20I,1,28,36,0,2,0,28.0,77.78
 TM Macalou,Kenya,T20I,2,15,34,1,2,0,15.0,44.12
@@ -66260,6 +66369,7 @@ TM McGrath,Royal Challengers Bengaluru,WPL,1,0,4,1,0,0,0.0,0.0
 TM McGrath,South Africa,ODI,3,98,96,3,13,1,32.67,102.08
 TM McGrath,South Africa,T20I,6,148,142,5,20,1,29.6,104.23
 TM McGrath,South Africa,Test,1,0,4,1,0,0,0.0,0.0
+TM McGrath,Sri Lanka,ODI,1,30,38,1,5,0,30.0,78.95
 TM McGrath,West Indies,ODI,1,24,37,1,1,0,24.0,64.86
 TM McGrath,West Indies,T20I,6,145,91,3,20,5,48.33,159.34
 TM Odoyo,Asia XI,ODI,2,51,50,1,4,2,51.0,102.0
@@ -66951,17 +67061,17 @@ Tasaduq Hussain,Germany,T20I,2,2,6,2,0,0,1.0,33.33
 Tashi Dorji,Bahrain,T20I,4,15,20,3,0,1,5.0,75.0
 Tashi Dorji,Japan,T20I,1,0,2,1,0,0,0.0,0.0
 Tashi Dorji,Kuwait,T20I,1,0,2,1,0,0,0.0,0.0
-Tashi Dorji,Maldives,T20I,1,47,16,1,2,5,47.0,293.75
+Tashi Dorji,Maldives,T20I,2,69,29,2,4,7,34.5,237.93
 Tashi Dorji,Mongolia,T20I,1,14,5,0,1,1,14.0,280.0
 Tashi Dorji,Myanmar,T20I,5,60,28,4,1,7,15.0,214.29
 Tashi Dorji,Qatar,T20I,1,2,6,1,0,0,2.0,33.33
 Tashi Dorji,Saudi Arabia,T20I,1,2,4,1,0,0,2.0,50.0
 Tashi Dorji,Thailand,T20I,5,40,38,3,1,3,13.33,105.26
-Tashi Phuntsho,Bahrain,T20I,6,58,91,4,4,0,14.5,63.74
+Tashi Phuntsho,Bahrain,T20I,8,88,134,5,5,0,17.6,65.67
 Tashi Phuntsho,Indonesia,T20I,1,15,20,1,0,0,15.0,75.0
 Tashi Phuntsho,Japan,T20I,1,3,11,1,0,0,3.0,27.27
 Tashi Phuntsho,Kuwait,T20I,1,6,10,1,0,0,6.0,60.0
-Tashi Phuntsho,Maldives,T20I,3,46,53,2,1,1,23.0,86.79
+Tashi Phuntsho,Maldives,T20I,4,61,69,3,2,1,20.33,88.41
 Tashi Phuntsho,Myanmar,T20I,3,15,20,1,0,0,15.0,75.0
 Tashi Phuntsho,Qatar,T20I,1,7,13,0,0,0,7.0,53.85
 Tashi Phuntsho,Saudi Arabia,T20I,1,1,3,1,0,0,1.0,33.33
@@ -67047,14 +67157,14 @@ Tejwinder Singh,Isle of Man,T20I,2,3,5,2,0,0,1.5,60.0
 Tejwinder Singh,Romania,T20I,1,20,6,1,1,2,20.0,333.33
 Tejwinder Singh,Serbia,T20I,1,12,7,1,0,1,12.0,171.43
 Tejwinder Singh,Turkey,T20I,1,22,9,0,2,1,22.0,244.44
-Tenjin Rabgey,Bahrain,T20I,4,42,75,4,2,1,10.5,56.0
+Tenjin Rabgey,Bahrain,T20I,5,42,78,5,2,1,8.4,53.85
 Tenjin Rabgey,Cambodia,T20I,1,23,22,1,2,0,23.0,104.55
 Tenjin Rabgey,China,T20I,1,50,47,0,4,0,50.0,106.38
 Tenjin Rabgey,Indonesia,T20I,3,96,104,2,5,5,48.0,92.31
 Tenjin Rabgey,Japan,T20I,1,4,4,1,1,0,4.0,100.0
 Tenjin Rabgey,Kuwait,T20I,1,0,4,1,0,0,0.0,0.0
 Tenjin Rabgey,Malaysia,T20I,2,20,31,2,1,1,10.0,64.52
-Tenjin Rabgey,Maldives,T20I,8,56,75,8,6,0,7.0,74.67
+Tenjin Rabgey,Maldives,T20I,9,58,80,9,6,0,6.44,72.5
 Tenjin Rabgey,Mongolia,T20I,1,108,58,1,12,4,108.0,186.21
 Tenjin Rabgey,Myanmar,T20I,7,184,169,7,15,7,26.29,108.88
 Tenjin Rabgey,Qatar,T20I,2,24,20,2,4,1,12.0,120.0
@@ -67105,7 +67215,7 @@ Theertha Satish,Zimbabwe,T20I,8,254,203,7,33,1,36.29,125.12
 Thilina Silva,Ghana,T20I,1,12,28,1,1,0,12.0,42.86
 Thilina Silva,Tanzania,T20I,1,2,19,0,0,0,2.0,10.53
 Thomas Balkin,Adelaide Strikers,BBL,2,1,4,1,0,0,1.0,25.0
-Thomas Balkin,Sydney Sixers,BBL,1,9,12,0,0,0,9.0,75.0
+Thomas Balkin,Sydney Sixers,BBL,2,9,14,1,0,0,9.0,64.29
 Thuya Aung,Bhutan,T20I,6,31,71,5,2,0,6.2,43.66
 Thuya Aung,Cambodia,T20I,1,13,34,1,1,0,13.0,38.24
 Thuya Aung,China,T20I,1,4,11,1,0,0,4.0,36.36
@@ -67188,7 +67298,7 @@ Towhid Hridoy,Zimbabwe,Test,1,12,33,2,1,0,6.0,36.36
 Tripti Gore,Switzerland,T20I,1,0,3,1,0,0,0.0,0.0
 Tshering Choden,Hong Kong,T20I,2,21,27,2,1,0,10.5,77.78
 Tshering Choden,Nepal,T20I,2,1,5,1,0,0,1.0,20.0
-Tshering Tashi,Bahrain,T20I,7,79,99,5,6,3,15.8,79.8
+Tshering Tashi,Bahrain,T20I,9,90,124,7,6,3,12.86,72.58
 Tshering Tashi,Kuwait,T20I,1,16,41,1,1,0,16.0,39.02
 Tshering Tashi,Maldives,T20I,1,0,3,0,0,0,0.0,0.0
 Tshering Tashi,Myanmar,T20I,3,14,23,3,2,0,4.67,60.87
@@ -67353,7 +67463,7 @@ UT Khawaja,Brisbane Heat,BBL,8,160,140,7,21,1,22.86,114.29
 UT Khawaja,Delhi Daredevils,IPL,2,49,40,2,6,1,24.5,122.5
 UT Khawaja,England,ODI,1,23,29,1,1,0,23.0,79.31
 UT Khawaja,England,Test,23,1554,3408,41,181,7,37.9,45.6
-UT Khawaja,Hobart Hurricanes,BBL,12,317,245,12,39,4,26.42,129.39
+UT Khawaja,Hobart Hurricanes,BBL,13,322,249,13,40,4,24.77,129.32
 UT Khawaja,Hyderabad Kingsmen,PSL,2,68,48,1,9,0,68.0,141.67
 UT Khawaja,India,ODI,9,539,625,9,54,5,59.89,86.24
 UT Khawaja,India,T20I,1,26,16,1,6,0,26.0,162.5
@@ -67383,7 +67493,7 @@ UT Khawaja,Sri Lanka,ODI,4,19,39,4,2,0,4.75,48.72
 UT Khawaja,Sri Lanka,T20I,2,42,37,2,2,2,21.0,113.51
 UT Khawaja,Sri Lanka,Test,10,659,1162,13,61,3,50.69,56.71
 UT Khawaja,Sunrisers Hyderabad,IPL,1,11,8,1,2,0,11.0,137.5
-UT Khawaja,Sydney Sixers,BBL,10,222,195,8,28,3,27.75,113.85
+UT Khawaja,Sydney Sixers,BBL,11,239,204,9,29,4,26.56,117.16
 UT Khawaja,Sydney Thunder,BBL,2,172,103,2,17,6,86.0,166.99
 UT Khawaja,West Indies,ODI,7,180,240,5,16,3,36.0,75.0
 UT Khawaja,West Indies,Test,8,634,1211,15,61,3,42.27,52.35
@@ -67434,6 +67544,7 @@ Ubaid Shah,Multan Sultans,PSL,1,0,2,1,0,0,0.0,0.0
 Ubaid Shah,Peshawar Zalmi,PSL,3,10,25,2,1,0,5.0,40.0
 Ubaid Shah,Quetta Gladiators,PSL,1,1,3,1,0,0,1.0,33.33
 Ubaid Shah,West Indies,Test,1,0,2,1,0,0,0.0,0.0
+Ugyen Dorji,Bahrain,T20I,2,29,40,1,2,1,29.0,72.5
 Ugyen Dorji,Myanmar,T20I,1,0,5,1,0,0,0.0,0.0
 Umaid Asif,Islamabad United,PSL,6,68,44,4,6,4,17.0,154.55
 Umaid Asif,Karachi Kings,PSL,1,7,5,1,0,1,7.0,140.0
@@ -67490,8 +67601,8 @@ Umair Tariq,Hungary,T20I,1,0,2,1,0,0,0.0,0.0
 Umair Tariq,Scotland,T20I,1,3,3,1,0,0,3.0,100.0
 Umair Tariq,Slovenia,T20I,2,25,18,0,4,0,25.0,138.89
 Umair Tariq,Sweden,T20I,1,7,5,0,1,0,7.0,140.0
-Umar Adam,Bahrain,T20I,2,39,30,2,1,2,19.5,130.0
-Umar Adam,Bhutan,T20I,9,190,133,8,12,13,23.75,142.86
+Umar Adam,Bahrain,T20I,3,41,33,3,1,2,13.67,124.24
+Umar Adam,Bhutan,T20I,10,206,143,9,12,15,22.89,144.06
 Umar Adam,Hong Kong,T20I,1,26,15,1,2,2,26.0,173.33
 Umar Adam,Japan,T20I,1,40,26,1,5,2,40.0,153.85
 Umar Adam,Kuwait,T20I,4,67,42,4,3,5,16.75,159.52
@@ -67792,6 +67903,7 @@ Usman Rafiq,Ireland,ODI,1,28,37,0,4,0,28.0,75.68
 Usman Rafiq,Zimbabwe,ODI,1,0,3,0,0,0,0.0,0.0
 Usman Salahuddin,England,Test,1,37,120,2,2,0,18.5,30.83
 Usman Salahuddin,West Indies,ODI,2,13,28,1,0,0,13.0,46.43
+Usman Saleem,Bhutan,T20I,1,1,6,1,0,0,1.0,16.67
 Usman Shinwari,Adelaide Strikers,BBL,1,3,2,0,0,0,3.0,150.0
 Usman Shinwari,Australia,ODI,3,6,6,2,0,1,3.0,100.0
 Usman Shinwari,India,ODI,1,0,1,1,0,0,0.0,0.0
@@ -67860,6 +67972,7 @@ V Aravind,Ireland,ODI,3,42,74,3,5,1,14.0,56.76
 V Aravind,Ireland,T20I,6,195,150,4,21,4,48.75,130.0
 V Aravind,Italy,ODI,1,87,148,0,8,0,87.0,58.78
 V Aravind,Jersey,ODI,2,73,113,2,8,1,36.5,64.6
+V Aravind,Kuwait,ODI,1,16,42,1,1,0,16.0,38.1
 V Aravind,Kuwait,T20I,2,40,39,1,2,0,40.0,102.56
 V Aravind,Namibia,ODI,7,294,308,5,32,4,58.8,95.45
 V Aravind,Namibia,T20I,1,21,32,1,2,0,21.0,65.62
@@ -68048,7 +68161,7 @@ V Kohli,Scotland,T20I,1,2,2,0,0,0,2.0,100.0
 V Kohli,South Africa,ODI,32,1806,2012,23,145,29,78.52,89.76
 V Kohli,South Africa,T20I,13,394,296,10,32,12,39.4,133.11
 V Kohli,South Africa,Test,15,1408,2459,26,184,6,54.15,57.26
-V Kohli,Sri Lanka,ODI,55,2788,2927,45,272,33,61.96,95.25
+V Kohli,Sri Lanka,ODI,56,2799,2939,46,273,33,60.85,95.24
 V Kohli,Sri Lanka,T20I,7,339,245,5,33,9,67.8,138.37
 V Kohli,Sri Lanka,Test,11,1085,1589,16,100,6,67.81,68.28
 V Kohli,Sunrisers Hyderabad,IPL,26,894,618,23,91,34,38.87,144.66
@@ -68763,7 +68876,7 @@ Vaishnave Mahesh,Zimbabwe,T20I,3,9,7,2,1,0,4.5,128.57
 Vaishnavi Sharma,Australia,ODI,1,10,5,0,2,0,10.0,200.0
 Vamshi Reddy,Botswana,T20I,1,5,7,1,1,0,5.0,71.43
 Vamshi Reddy,Cameroon,T20I,1,18,32,1,2,0,18.0,56.25
-Vamshi Reddy,Gambia,T20I,2,10,14,2,2,0,5.0,71.43
+Vamshi Reddy,Gambia,T20I,4,37,49,4,6,0,9.25,75.51
 Vamshi Reddy,Ivory Coast,T20I,1,6,6,1,1,0,6.0,100.0
 Vamshi Reddy,Kenya,T20I,1,12,20,0,2,0,12.0,60.0
 Vamshi Reddy,Rwanda,T20I,1,1,6,1,0,0,1.0,16.67
@@ -69439,7 +69552,7 @@ WIA Fernando,Bangladesh,ODI,6,132,142,6,15,3,22.0,92.96
 WIA Fernando,Bangladesh,T20I,5,17,34,4,1,0,4.25,50.0
 WIA Fernando,England,ODI,5,210,188,5,27,5,42.0,111.7
 WIA Fernando,England,T20I,3,19,28,3,1,0,6.33,67.86
-WIA Fernando,India,ODI,11,381,455,11,40,5,34.64,83.74
+WIA Fernando,India,ODI,12,404,477,12,43,6,33.67,84.7
 WIA Fernando,India,T20I,6,81,80,6,11,1,13.5,101.25
 WIA Fernando,Ireland,T20I,1,0,1,1,0,0,0.0,0.0
 WIA Fernando,Islamabad United,PSL,1,32,21,1,2,1,32.0,152.38
@@ -69473,7 +69586,7 @@ WJ Cope,Slovenia,T20I,1,14,11,1,3,0,14.0,127.27
 WJ Cope,Spain,T20I,1,0,1,1,0,0,0.0,0.0
 WJ Cope,Switzerland,T20I,2,0,3,2,0,0,0.0,0.0
 WJ Lubbe,Pakistan,T20I,2,16,10,2,4,0,8.0,160.0
-WJ Malinda,Bahrain,T20I,1,0,4,1,0,0,0.0,0.0
+WJ Malinda,Bahrain,T20I,2,0,5,2,0,0,0.0,0.0
 WJ Malinda,Kuwait,T20I,1,2,6,1,0,0,2.0,33.33
 WJ Malinda,Qatar,T20I,1,5,7,1,0,0,5.0,71.43
 WJ Malinda,Saudi Arabia,T20I,2,6,6,0,0,0,6.0,100.0
@@ -69486,6 +69599,7 @@ WK Bitis,Italy,T20I,1,1,5,0,0,0,1.0,20.0
 WK Bitis,Serbia,T20I,1,32,27,0,5,1,32.0,118.52
 WK Bitis,Sweden,T20I,1,0,2,1,0,0,0.0,0.0
 WK Bitis,Turkey,T20I,1,1,5,1,0,0,1.0,20.0
+WK Dilhari,Australia,ODI,1,11,13,1,2,0,11.0,84.62
 WK Dilhari,Australia,T20I,1,5,6,1,0,0,5.0,83.33
 WK Dilhari,Bangladesh,ODI,5,91,113,3,7,1,30.33,80.53
 WK Dilhari,Bangladesh,T20I,7,62,49,4,7,1,15.5,126.53
@@ -69546,10 +69660,12 @@ WL Madsen,Germany,T20I,1,42,33,1,3,2,42.0,127.27
 WL Madsen,Ireland,T20I,3,110,88,2,13,0,55.0,125.0
 WL Madsen,Jersey,T20I,1,52,30,1,4,3,52.0,173.33
 WL Madsen,Karachi Kings,PSL,1,0,3,1,0,0,0.0,0.0
+WL Madsen,Kuwait,ODI,1,4,10,1,1,0,4.0,40.0
 WL Madsen,Lahore Qalandars,PSL,1,5,16,1,0,0,5.0,31.25
 WL Madsen,Namibia,ODI,1,31,29,1,3,1,31.0,106.9
 WL Madsen,Nepal,ODI,1,57,74,0,3,1,57.0,77.03
 WL Madsen,Scotland,T20I,1,1,3,1,0,0,1.0,33.33
+WL Madsen,Uganda,ODI,1,12,11,1,2,0,12.0,109.09
 WL Madsen,United Arab Emirates,ODI,1,22,30,1,3,0,22.0,73.33
 WM Delgado,Mexico,T20I,2,5,8,2,1,0,2.5,62.5
 WNA Bucuane,Botswana,T20I,5,25,60,4,2,0,6.25,41.67
@@ -69977,6 +70093,7 @@ Waqas Khan,United Arab Emirates,T20I,1,2,5,0,0,0,2.0,40.0
 Waqas Maqsood,Lahore Qalandars,PSL,3,13,17,3,2,0,4.33,76.47
 Waqas Maqsood,Multan Sultans,PSL,1,1,1,0,0,0,1.0,100.0
 Waqas Maqsood,Peshawar Zalmi,PSL,1,7,7,1,0,1,7.0,100.0
+Warren Campbell,Jersey,ODI,1,25,30,1,2,1,25.0,83.33
 Waseem Muhammad,Bahrain,T20I,6,160,115,5,10,8,32.0,139.13
 Waseem Muhammad,Bangladesh,T20I,5,178,118,4,19,10,44.5,150.85
 Waseem Muhammad,Bhutan,T20I,1,46,24,1,4,4,46.0,191.67
@@ -70073,7 +70190,7 @@ Washington Sundar,Royal Challengers Bengaluru,IPL,4,89,69,2,7,2,44.5,128.99
 Washington Sundar,South Africa,ODI,3,28,36,3,2,1,9.33,77.78
 Washington Sundar,South Africa,T20I,2,15,12,2,1,1,7.5,125.0
 Washington Sundar,South Africa,Test,2,124,310,4,8,2,31.0,40.0
-Washington Sundar,Sri Lanka,ODI,3,50,69,3,3,3,16.67,72.46
+Washington Sundar,Sri Lanka,ODI,4,62,78,4,5,3,15.5,79.49
 Washington Sundar,Sri Lanka,T20I,3,32,22,2,2,2,16.0,145.45
 Washington Sundar,Sunrisers Hyderabad,IPL,8,155,117,7,15,4,22.14,132.48
 Washington Sundar,West Indies,ODI,2,57,75,2,3,1,28.5,76.0
@@ -70511,6 +70628,7 @@ YS Samra,Bahamas,T20I,4,101,44,2,8,8,50.5,229.55
 YS Samra,Bermuda,T20I,2,74,49,2,5,4,37.0,151.02
 YS Samra,Cayman Islands,T20I,3,114,64,2,10,8,57.0,178.12
 YS Samra,Italy,ODI,1,86,99,1,4,5,86.0,86.87
+YS Samra,Jersey,ODI,1,1,4,1,0,0,1.0,25.0
 YS Samra,Kuwait,ODI,1,6,9,1,1,0,6.0,66.67
 YS Samra,Namibia,ODI,4,138,189,4,19,4,34.5,73.02
 YS Samra,Namibia,T20I,3,57,53,3,4,3,19.0,107.55
@@ -70631,6 +70749,7 @@ Yasim Murtaza,United Arab Emirates,T20I,4,71,61,2,8,1,35.5,116.39
 Yasin Patel,Bahrain,T20I,5,40,49,4,2,0,10.0,81.63
 Yasin Patel,Canada,ODI,1,11,22,1,2,0,11.0,50.0
 Yasin Patel,Hong Kong,T20I,5,25,37,3,1,0,8.33,67.57
+Yasin Patel,Italy,ODI,1,34,25,0,3,1,34.0,136.0
 Yasin Patel,Japan,T20I,1,40,28,1,1,3,40.0,142.86
 Yasin Patel,Jersey,ODI,1,0,8,1,0,0,0.0,0.0
 Yasin Patel,Malaysia,T20I,3,38,43,1,2,0,38.0,88.37
@@ -71072,7 +71191,7 @@ Z Khan,Zimbabwe,ODI,1,13,8,0,2,0,13.0,162.5
 Z Khan,Zimbabwe,Test,1,13,14,0,0,1,13.0,92.86
 Z Makadji,Botswana,T20I,1,0,2,1,0,0,0.0,0.0
 Z Makadji,Cameroon,T20I,2,11,18,2,1,0,5.5,61.11
-Z Makadji,Gambia,T20I,1,8,15,1,1,0,8.0,53.33
+Z Makadji,Gambia,T20I,2,13,19,1,2,0,13.0,68.42
 Z Makadji,Kenya,T20I,1,0,5,0,0,0,0.0,0.0
 Z Makadji,Malawi,T20I,1,0,4,1,0,0,0.0,0.0
 Z Makadji,Rwanda,T20I,2,1,4,2,0,0,0.5,25.0
@@ -71190,6 +71309,7 @@ ZL Win,Singapore,T20I,9,54,83,7,3,0,7.71,65.06
 ZL Win,Thailand,T20I,3,7,13,3,1,0,2.33,53.85
 ZM Hamisi,Rwanda,T20I,2,8,19,2,0,0,4.0,42.11
 ZM Tribe,Belgium,T20I,1,9,10,1,0,0,9.0,90.0
+ZM Tribe,Canada,ODI,1,52,45,1,2,4,52.0,115.56
 ZM Tribe,Croatia,T20I,1,2,2,0,0,0,2.0,100.0
 ZM Tribe,Cyprus,T20I,1,18,18,1,2,0,18.0,100.0
 ZM Tribe,Denmark,T20I,4,19,35,3,1,0,6.33,54.29
@@ -71310,6 +71430,7 @@ Zahid Mahmood,Quetta Gladiators,PSL,1,3,6,0,0,0,3.0,50.0
 Zahid Shah,Bangladesh,ODI,1,5,9,0,1,0,5.0,55.56
 Zahid Shah,Sri Lanka,ODI,1,6,11,0,1,0,6.0,54.55
 Zahid Shirzad,Italy,ODI,1,1,1,0,0,0,1.0,100.0
+Zahid Shirzad,Jersey,ODI,1,18,8,1,1,2,18.0,225.0
 Zahid Shirzad,Kuwait,ODI,1,4,15,1,0,0,4.0,26.67
 Zahid Shirzad,Nepal,ODI,2,2,7,1,0,0,2.0,28.57
 Zahid Shirzad,Oman,ODI,1,0,1,1,0,0,0.0,0.0
