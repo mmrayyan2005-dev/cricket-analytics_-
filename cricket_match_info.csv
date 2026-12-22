@@ -667,6 +667,8 @@ match_id,date,format,team1,team2,venue
 1545501,2026-12-17,BBL,Hobart Hurricanes,Brisbane Heat,"Bellerive Oval, Hobart"
 1545502,2026-12-18,BBL,Adelaide Strikers,Melbourne Stars,Melbourne Cricket Ground
 1545503,2026-12-19,BBL,Sydney Thunder,Sydney Sixers,Sydney Showground Stadium
+1545504,2026-12-20,BBL,Hobart Hurricanes,Perth Scorchers,Perth Stadium
+1545505,2026-12-21,BBL,Melbourne Stars,Brisbane Heat,"Junction Oval, Melbourne"
 635215,2013-07-30,CPL,Barbados Tridents,St Lucia Zouks,"Kensington Oval, Bridgetown"
 635216,2013-07-31,CPL,Guyana Amazon Warriors,Trinidad & Tobago Red Steel,Providence Stadium
 635217,2013-08-01,CPL,Barbados Tridents,Antigua Hawksbills,"Kensington Oval, Bridgetown"
@@ -5632,6 +5634,13 @@ match_id,date,format,team1,team2,venue
 1563432,2026-12-18,ODI,Australia,Sri Lanka,Rangiri Dambulla International Stadium
 1529237,2026-12-19,ODI,Sri Lanka,India,"Narendra Modi Stadium, Ahmedabad"
 1543894,2026-12-19,ODI,India,South Africa,"Newlands, Cape Town"
+1561124,2026-12-20,ODI,United Arab Emirates,Namibia,"Tribhuvan University International Cricket Ground, Kirtipur"
+1561125,2026-12-20,ODI,Jersey,Italy,Mulpani Cricket Ground
+1563433,2026-12-20,ODI,Australia,Sri Lanka,Rangiri Dambulla International Stadium
+1564613,2026-12-20,ODI,Pakistan,West Indies,"Windsor Park, Roseau, Dominica"
+1539525,2026-12-21,ODI,Bangladesh,New Zealand,"Bay Oval, Mount Maunganui"
+1561126,2026-12-21,ODI,Nepal,Kuwait,"Tribhuvan University International Cricket Ground, Kirtipur"
+1561127,2026-12-21,ODI,Canada,Uganda,Mulpani Cricket Ground
 959175,2016-02-04,PSL,Islamabad United,Quetta Gladiators,Dubai International Cricket Stadium
 959177,2016-02-05,PSL,Lahore Qalandars,Karachi Kings,Dubai International Cricket Stadium
 959179,2016-02-05,PSL,Peshawar Zalmi,Islamabad United,Dubai International Cricket Stadium
@@ -11764,6 +11773,9 @@ match_id,date,format,team1,team2,venue
 1565668,2026-12-19,T20I,Bahrain,Bhutan,Gelephu International Cricket Ground
 1566846,2026-12-19,T20I,Singapore,Philippines,"Terdthai Cricket Ground, Bangkok"
 1566847,2026-12-19,T20I,Singapore,Thailand,"Terdthai Cricket Ground, Bangkok"
+1566848,2026-12-20,T20I,Philippines,Thailand,"Terdthai Cricket Ground, Bangkok"
+1566849,2026-12-20,T20I,Singapore,Philippines,"Terdthai Cricket Ground, Bangkok"
+1566850,2026-12-21,T20I,Thailand,Philippines,"Terdthai Cricket Ground, Bangkok"
 63963,2001-12-19,Test,England,India,"M Chinnaswamy Stadium, Bangalore"
 64012,2002-12-26,Test,Australia,England,Melbourne Cricket Ground
 64022,2002-12-26,Test,South Africa,Pakistan,"Kingsmead, Durban"
@@ -12696,6 +12708,8 @@ match_id,date,format,team1,team2,venue
 1539443,2026-11-27,Test,New Zealand,India,"Hagley Oval, Christchurch"
 1528711,2026-12-09,Test,Australia,New Zealand,Perth Stadium
 1543896,2026-12-09,Test,South Africa,India,"St George's Park, Gqeberha"
+1525671,2026-12-17,Test,England,South Africa,"The Wanderers Stadium, Johannesburg"
+1528712,2026-12-17,Test,New Zealand,Australia,Adelaide Oval
 1358929,2023-03-04,WPL,Mumbai Indians,Gujarat Giants,"Dr DY Patil Sports Academy, Mumbai"
 1358930,2023-03-05,WPL,Delhi Capitals,Royal Challengers Bangalore,"Brabourne Stadium, Mumbai"
 1358931,2023-03-05,WPL,Gujarat Giants,UP Warriorz,"Dr DY Patil Sports Academy, Mumbai"
