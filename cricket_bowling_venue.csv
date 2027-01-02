@@ -2209,7 +2209,7 @@ A Zampa,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",T20I,
 A Zampa,Boland Park,ODI,1,60,48.0,0,25,4.8,48.0,41.67
 A Zampa,"Brisbane Cricket Ground, Woolloongabba",BBL,3,49,68.0,1,12,8.33,68.0,24.49
 A Zampa,"Brisbane Cricket Ground, Woolloongabba",T20I,2,49,42.0,4,20,5.14,10.5,40.82
-A Zampa,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,2,48,75.0,1,14,9.38,75.0,29.17
+A Zampa,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,3,72,100.0,1,21,8.33,100.0,29.17
 A Zampa,"Brisbane Cricket Ground, Woolloongabba, Brisbane",T20I,3,54,64.0,5,18,7.11,12.8,33.33
 A Zampa,Carrara Oval,BBL,5,102,132.0,9,31,7.76,14.67,30.39
 A Zampa,Carrara Oval,T20I,3,66,109.0,3,18,9.91,36.33,27.27
@@ -8664,6 +8664,7 @@ B Stanlake,"Bellerive Oval, Hobart",BBL,9,180,226.0,10,61,7.53,22.6,33.89
 B Stanlake,"Brisbane Cricket Ground, Woolloongabba",BBL,2,43,80.0,2,13,11.16,40.0,30.23
 B Stanlake,"Brisbane Cricket Ground, Woolloongabba",ODI,1,18,13.0,0,13,4.33,13.0,72.22
 B Stanlake,"Brisbane Cricket Ground, Woolloongabba",T20I,2,43,50.0,3,22,6.98,16.67,51.16
+B Stanlake,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,1,18,26.0,0,7,8.67,26.0,38.89
 B Stanlake,"Brisbane Cricket Ground, Woolloongabba, Brisbane",T20I,1,24,46.0,0,8,11.5,46.0,33.33
 B Stanlake,Carrara Oval,BBL,3,60,97.0,1,24,9.7,97.0,40.0
 B Stanlake,Carrara Oval,T20I,1,12,23.0,1,5,11.5,23.0,41.67
@@ -9015,7 +9016,7 @@ BAD Manenti,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",T20I,3,72,96.
 BAD Manenti,"International Sports Stadium, Coffs Harbour",BBL,2,12,14.0,0,5,7.0,14.0,41.67
 BAD Manenti,"Junction Oval, Melbourne",BBL,1,12,17.0,0,2,8.5,17.0,16.67
 BAD Manenti,"MA Chidambaram Stadium, Chepauk, Chennai",BBL,1,6,9.0,0,0,9.0,9.0,0.0
-BAD Manenti,Melbourne Cricket Ground,BBL,3,45,53.0,1,17,7.07,53.0,37.78
+BAD Manenti,Melbourne Cricket Ground,BBL,4,57,67.0,1,20,7.05,67.0,35.09
 BAD Manenti,Perth Stadium,BBL,4,48,59.0,3,15,7.38,19.67,31.25
 BAD Manenti,"Sportpark Westvliet, Voorburg",T20I,3,72,76.0,2,23,6.33,38.0,31.94
 BAD Manenti,Sydney Cricket Ground,BBL,9,156,188.0,6,49,7.23,31.33,31.41
@@ -9403,7 +9404,7 @@ BJ Dwarshuis,"International Sports Stadium, Coffs Harbour",BBL,4,84,94.0,8,38,6.
 BJ Dwarshuis,"M Chinnaswamy Stadium, Bengaluru",T20I,1,24,30.0,2,10,7.5,15.0,41.67
 BJ Dwarshuis,Manuka Oval,BBL,1,24,40.0,2,9,10.0,20.0,37.5
 BJ Dwarshuis,"Marrara Stadium, Darwin",T20I,2,48,50.0,5,26,6.25,10.0,54.17
-BJ Dwarshuis,Melbourne Cricket Ground,BBL,12,281,392.0,18,120,8.37,21.78,42.7
+BJ Dwarshuis,Melbourne Cricket Ground,BBL,13,293,408.0,18,125,8.35,22.67,42.66
 BJ Dwarshuis,Melbourne Cricket Ground,T20I,1,12,23.0,1,1,11.5,23.0,8.33
 BJ Dwarshuis,"National Stadium, Karachi",PSL,1,12,8.0,0,6,4.0,8.0,50.0
 BJ Dwarshuis,"North Sydney Oval, Sydney",BBL,1,12,18.0,1,5,9.0,18.0,41.67
@@ -9516,7 +9517,7 @@ BJ Rohrer,Sawai Mansingh Stadium,IPL,1,6,12.0,0,1,12.0,12.0,16.67
 BJ Webster,Adelaide Oval,BBL,2,24,41.0,1,7,10.25,41.0,29.17
 BJ Webster,Bellerive Oval,BBL,4,90,103.0,1,21,6.87,103.0,23.33
 BJ Webster,"Bellerive Oval, Hobart",BBL,4,50,101.0,3,13,12.12,33.67,26.0
-BJ Webster,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,1,24,21.0,0,12,5.25,21.0,50.0
+BJ Webster,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,2,42,50.0,1,14,7.14,50.0,33.33
 BJ Webster,Docklands Stadium,BBL,5,48,65.0,0,9,8.12,65.0,18.75
 BJ Webster,"Docklands Stadium, Melbourne",BBL,3,48,57.0,1,15,7.12,57.0,31.25
 BJ Webster,"GMHBA Stadium, South Geelong, Victoria",BBL,1,6,13.0,0,2,13.0,13.0,33.33
@@ -11160,7 +11161,7 @@ CA Soper,"Tribhuvan University International Cricket Ground, Kirtipur",T20I,5,10
 CA Soper,"United Cricket Club Ground, Windhoek",ODI,2,90,65.0,2,59,4.33,32.5,65.56
 CA Soper,"Wanderers Cricket Ground, Windhoek",ODI,5,234,166.0,5,149,4.26,33.2,63.68
 CA Vidler,"Bellerive Oval, Hobart",BBL,1,24,43.0,1,9,10.75,43.0,37.5
-CA Vidler,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,2,48,87.0,2,18,10.88,43.5,37.5
+CA Vidler,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,3,72,132.0,5,27,11.0,26.4,37.5
 CA Vidler,"Junction Oval, Melbourne",BBL,1,24,35.0,4,14,8.75,8.75,58.33
 CA Young,"7he Sevens Stadium, Dubai",T20I,1,6,15.0,1,2,15.0,15.0,33.33
 CA Young,Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1),T20I,6,144,190.0,12,58,7.92,15.83,40.28
@@ -12075,7 +12076,7 @@ CJ Jordan,Mannofield Park,ODI,1,24,24.0,1,12,6.0,24.0,50.0
 CJ Jordan,Manuka Oval,BBL,1,24,34.0,0,7,8.5,34.0,29.17
 CJ Jordan,"Manuka Oval, Canberra",T20I,1,19,39.0,0,2,12.32,39.0,10.53
 CJ Jordan,McLean Park,T20I,1,17,24.0,2,7,8.47,12.0,41.18
-CJ Jordan,Melbourne Cricket Ground,BBL,6,132,195.0,2,38,8.86,97.5,28.79
+CJ Jordan,Melbourne Cricket Ground,BBL,7,156,221.0,5,49,8.5,44.2,31.41
 CJ Jordan,Melbourne Cricket Ground,ODI,1,60,50.0,1,40,5.0,50.0,66.67
 CJ Jordan,Melbourne Cricket Ground,T20I,2,42,53.0,4,17,7.57,13.25,40.48
 CJ Jordan,Multan Cricket Stadium,PSL,2,37,53.0,3,8,8.59,17.67,21.62
@@ -20680,7 +20681,7 @@ H Kerr,Carrara Oval,BBL,2,42,50.0,6,18,7.14,8.33,42.86
 H Kerr,"Docklands Stadium, Melbourne",BBL,3,60,97.0,5,16,9.7,19.4,26.67
 H Kerr,"GMHBA Stadium, South Geelong, Victoria",BBL,2,42,43.0,3,11,6.14,14.33,26.19
 H Kerr,"International Sports Stadium, Coffs Harbour",BBL,3,60,69.0,2,21,6.9,34.5,35.0
-H Kerr,Melbourne Cricket Ground,BBL,3,60,83.0,2,20,8.3,41.5,33.33
+H Kerr,Melbourne Cricket Ground,BBL,4,78,99.0,3,27,7.62,33.0,34.62
 H Kerr,"North Sydney Oval, Sydney",BBL,1,18,39.0,1,5,13.0,39.0,27.78
 H Kerr,Perth Stadium,BBL,3,48,88.0,1,9,11.0,88.0,18.75
 H Kerr,Sydney Cricket Ground,BBL,21,355,506.0,22,121,8.55,23.0,34.08
@@ -24685,7 +24686,7 @@ J Edwards,"Gaddafi Stadium, Lahore",T20I,1,12,25.0,0,0,12.5,25.0,0.0
 J Edwards,"International Sports Stadium, Coffs Harbour",BBL,2,42,47.0,2,17,6.71,23.5,40.48
 J Edwards,"Kingsmead, Durban",ODI,1,60,56.0,0,30,5.6,56.0,50.0
 J Edwards,"Manuka Oval, Canberra",T20I,1,20,15.0,1,7,4.5,15.0,35.0
-J Edwards,Melbourne Cricket Ground,BBL,3,55,66.0,4,22,7.2,16.5,40.0
+J Edwards,Melbourne Cricket Ground,BBL,4,79,110.0,6,28,8.35,18.33,35.44
 J Edwards,Melbourne Cricket Ground,T20I,1,18,27.0,2,8,9.0,13.5,44.44
 J Edwards,Perth Stadium,BBL,4,84,132.0,4,29,9.43,33.0,34.52
 J Edwards,Perth Stadium,ODI,1,24,10.0,0,19,2.5,10.0,79.17
@@ -25927,7 +25928,7 @@ JD Davies,Carrara Oval,T20I,1,12,39.0,0,4,19.5,39.0,33.33
 JD Davies,"Docklands Stadium, Melbourne",BBL,1,18,26.0,0,7,8.67,26.0,38.89
 JD Davies,"International Sports Stadium, Coffs Harbour",BBL,1,24,19.0,2,6,4.75,9.5,25.0
 JD Davies,"Manuka Oval, Canberra",T20I,1,18,12.0,3,11,4.0,4.0,61.11
-JD Davies,Melbourne Cricket Ground,BBL,1,24,15.0,2,11,3.75,7.5,45.83
+JD Davies,Melbourne Cricket Ground,BBL,2,48,45.0,3,21,5.62,15.0,43.75
 JD Davies,Melbourne Cricket Ground,T20I,1,18,22.0,1,4,7.33,22.0,22.22
 JD Davies,Perth Stadium,BBL,3,42,62.0,1,10,8.86,62.0,23.81
 JD Davies,Sydney Cricket Ground,BBL,9,126,165.0,9,35,7.86,18.33,27.78
@@ -35679,6 +35680,7 @@ M Heingo,"Namibia Cricket Ground, Windhoek",ODI,4,155,171.0,3,79,6.62,57.0,50.97
 M Heingo,"Namibia Cricket Ground, Windhoek",T20I,11,206,299.0,12,71,8.71,24.92,34.47
 M Hennig,"Junction Oval, Melbourne",BBL,1,24,23.0,3,10,5.75,7.67,41.67
 M Hennig,"MA Chidambaram Stadium, Chepauk, Chennai",BBL,1,18,42.0,1,5,14.0,42.0,27.78
+M Hennig,Melbourne Cricket Ground,BBL,1,24,29.0,1,7,7.25,29.0,29.17
 M Hennig,Sydney Cricket Ground,BBL,1,24,36.0,0,7,9.0,36.0,29.17
 M Hennig,Sydney Showground Stadium,BBL,1,18,21.0,1,9,7.0,21.0,50.0
 M Hill,Asian Institute of Technology Ground,T20I,4,49,38.0,2,31,4.65,19.0,63.27
@@ -36110,7 +36112,7 @@ M Labuschagne,Brisbane Cricket Ground,BBL,1,18,13.0,3,7,4.33,4.33,38.89
 M Labuschagne,Brisbane Cricket Ground,Test,1,12,4.0,0,11,2.0,4.0,91.67
 M Labuschagne,"Brisbane Cricket Ground, Woolloongabba",BBL,3,24,54.0,1,6,13.5,54.0,25.0
 M Labuschagne,"Brisbane Cricket Ground, Woolloongabba",Test,1,78,62.0,0,40,4.77,62.0,51.28
-M Labuschagne,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,6,61,109.0,1,6,10.72,109.0,9.84
+M Labuschagne,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,7,79,124.0,1,11,9.42,124.0,13.92
 M Labuschagne,"Brisbane Cricket Ground, Woolloongabba, Brisbane",Test,3,30,18.0,0,16,3.6,18.0,53.33
 M Labuschagne,"Cazaly's Stadium, Cairns",ODI,1,12,14.0,0,4,7.0,14.0,33.33
 M Labuschagne,Docklands Stadium,BBL,3,24,26.0,1,12,6.5,26.0,50.0
@@ -38038,6 +38040,7 @@ MG Bracewell,"Kotambi Stadium, Vadodara",ODI,1,48,56.0,0,11,7.0,56.0,22.92
 MG Bracewell,"M Chinnaswamy Stadium, Bengaluru",IPL,2,18,32.0,1,8,10.67,32.0,44.44
 MG Bracewell,"MA Chidambaram Stadium, Chepauk, Chennai",BBL,1,18,29.0,0,3,9.67,29.0,16.67
 MG Bracewell,"McLean Park, Napier",ODI,1,60,60.0,1,29,6.0,60.0,48.33
+MG Bracewell,Melbourne Cricket Ground,BBL,1,12,20.0,2,3,10.0,10.0,25.0
 MG Bracewell,Multan Cricket Stadium,PSL,2,42,51.0,3,19,7.29,17.0,45.24
 MG Bracewell,"Narendra Modi Stadium, Ahmedabad",T20I,1,6,8.0,1,1,8.0,8.0,16.67
 MG Bracewell,"National Stadium, Karachi",ODI,5,300,193.0,7,173,3.86,27.57,57.67
@@ -43368,6 +43371,7 @@ Mustafizur Rahman,McLean Park,ODI,1,48,36.0,0,27,4.5,36.0,56.25
 Mustafizur Rahman,McLean Park,T20I,1,24,21.0,1,9,5.25,21.0,37.5
 Mustafizur Rahman,"McLean Park, Napier",ODI,1,46,36.0,1,30,4.7,36.0,65.22
 Mustafizur Rahman,"McLean Park, Napier",T20I,1,24,15.0,2,15,3.75,7.5,62.5
+Mustafizur Rahman,Melbourne Cricket Ground,BBL,1,24,36.0,1,7,9.0,36.0,29.17
 Mustafizur Rahman,"Nassau County International Cricket Stadium, New York",T20I,1,24,18.0,0,16,4.5,18.0,66.67
 Mustafizur Rahman,"National Stadium, Karachi",PSL,2,36,46.0,2,10,7.67,23.0,27.78
 Mustafizur Rahman,P Sara Oval,Test,1,264,128.0,5,202,2.91,25.6,76.52
@@ -44335,7 +44339,7 @@ NA Karnik,"UKM-YSD Cricket Oval, Bangi",T20I,2,48,84.0,1,15,10.5,84.0,31.25
 NA Maiolo,College Field,T20I,2,48,50.0,1,23,6.25,50.0,47.92
 NA Maiolo,King George V Sports Ground,T20I,1,25,29.0,1,8,6.96,29.0,32.0
 NA Maiolo,Sportpark Maarschalkerweerd,T20I,1,24,13.0,2,15,3.25,6.5,62.5
-NA McSweeney,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,3,24,21.0,0,5,5.25,21.0,20.83
+NA McSweeney,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,4,30,27.0,0,6,5.4,27.0,20.0
 NA McSweeney,Carrara Oval,BBL,1,5,3.0,3,3,3.6,1.0,60.0
 NA McSweeney,"Docklands Stadium, Melbourne",BBL,1,6,7.0,0,4,7.0,7.0,66.67
 NA McSweeney,"GMHBA Stadium, South Geelong, Victoria",BBL,1,8,24.0,0,0,18.0,24.0,0.0
@@ -45537,7 +45541,7 @@ NT Ellis,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",T20I
 NT Ellis,"Brabourne Stadium, Mumbai",IPL,1,12,15.0,0,5,7.5,15.0,41.67
 NT Ellis,Brisbane Cricket Ground,BBL,2,42,64.0,2,14,9.14,32.0,33.33
 NT Ellis,"Brisbane Cricket Ground, Woolloongabba",BBL,1,24,22.0,0,13,5.5,22.0,54.17
-NT Ellis,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,3,72,107.0,6,21,8.92,17.83,29.17
+NT Ellis,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,4,94,151.0,6,26,9.64,25.17,27.66
 NT Ellis,"Brisbane Cricket Ground, Woolloongabba, Brisbane",T20I,2,18,21.0,3,10,7.0,7.0,55.56
 NT Ellis,Carrara Oval,T20I,1,24,21.0,3,12,5.25,7.0,50.0
 NT Ellis,"Cazaly's Stadium, Cairns",ODI,1,60,54.0,0,29,5.4,54.0,48.33
@@ -53240,6 +53244,7 @@ Rishad Hossain,"Arun Jaitley Stadium, Delhi",T20I,1,24,55.0,3,6,13.75,18.33,25.0
 Rishad Hossain,"Bay Oval, Mount Maunganui",T20I,2,30,29.0,0,13,5.8,29.0,43.33
 Rishad Hossain,"Bellerive Oval, Hobart",BBL,8,174,232.0,8,56,8.0,29.0,32.18
 Rishad Hossain,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",T20I,8,174,258.0,13,57,8.9,19.85,32.76
+Rishad Hossain,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,1,18,29.0,1,4,9.67,29.0,22.22
 Rishad Hossain,"Diamond Oval, Kimberley",T20I,1,25,53.0,0,6,12.72,53.0,24.0
 Rishad Hossain,Dubai International Cricket Stadium,ODI,1,60,38.0,2,31,3.8,19.0,51.67
 Rishad Hossain,Dubai International Cricket Stadium,T20I,2,42,45.0,4,17,6.43,11.25,40.48
@@ -55860,7 +55865,7 @@ SA Abbott,Manuka Oval,ODI,1,60,84.0,1,23,8.4,84.0,38.33
 SA Abbott,Manuka Oval,T20I,1,12,23.0,0,2,11.5,23.0,16.67
 SA Abbott,"Manuka Oval, Canberra",ODI,1,24,14.0,1,16,3.5,14.0,66.67
 SA Abbott,"Marrara Stadium, Darwin",T20I,1,25,44.0,0,3,10.56,44.0,12.0
-SA Abbott,Melbourne Cricket Ground,BBL,13,282,384.0,19,112,8.17,20.21,39.72
+SA Abbott,Melbourne Cricket Ground,BBL,14,300,412.0,20,119,8.24,20.6,39.67
 SA Abbott,Melbourne Cricket Ground,ODI,3,155,121.0,5,87,4.68,24.2,56.13
 SA Abbott,Melbourne Cricket Ground,T20I,1,12,16.0,0,5,8.0,16.0,41.67
 SA Abbott,"National Stadium, Karachi",PSL,1,24,33.0,1,6,8.25,33.0,25.0
@@ -56875,7 +56880,7 @@ SH Johnson,"Bellerive Oval, Hobart",ODI,1,36,45.0,0,18,7.5,45.0,50.0
 SH Johnson,"Bellerive Oval, Hobart",T20I,1,19,24.0,2,8,7.58,12.0,42.11
 SH Johnson,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",IPL,2,48,71.0,1,24,8.88,71.0,50.0
 SH Johnson,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",T20I,2,37,45.0,2,23,7.3,22.5,62.16
-SH Johnson,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,13,295,380.0,19,148,7.73,20.0,50.17
+SH Johnson,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,14,319,417.0,19,155,7.84,21.95,48.59
 SH Johnson,"Brisbane Cricket Ground, Woolloongabba, Brisbane",T20I,1,12,29.0,1,4,14.5,29.0,33.33
 SH Johnson,Carrara Oval,BBL,2,48,34.0,5,30,4.25,6.8,62.5
 SH Johnson,"Docklands Stadium, Melbourne",BBL,3,72,103.0,3,34,8.58,34.33,47.22
@@ -63858,7 +63863,7 @@ TK Curran,Bellerive Oval,T20I,1,24,39.0,0,3,9.75,39.0,12.5
 TK Curran,"Bellerive Oval, Hobart",BBL,1,12,36.0,1,4,18.0,36.0,33.33
 TK Curran,Boland Park,T20I,1,24,37.0,1,6,9.25,37.0,25.0
 TK Curran,"Brisbane Cricket Ground, Woolloongabba",BBL,1,24,25.0,2,10,6.25,12.5,41.67
-TK Curran,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,2,48,97.0,1,12,12.12,97.0,25.0
+TK Curran,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,3,72,116.0,3,19,9.67,38.67,26.39
 TK Curran,Buffalo Park,T20I,1,18,41.0,1,4,13.67,41.0,22.22
 TK Curran,Carrara Oval,BBL,1,24,25.0,3,13,6.25,8.33,54.17
 TK Curran,County Ground,ODI,1,60,74.0,2,21,7.4,37.0,35.0
@@ -64524,7 +64529,7 @@ TS Rogers,"GMHBA Stadium, South Geelong, Victoria",BBL,4,72,79.0,9,36,6.58,8.78,
 TS Rogers,"Junction Oval, Melbourne",BBL,1,24,27.0,3,10,6.75,9.0,41.67
 TS Rogers,"MA Chidambaram Stadium, Chepauk, Chennai",BBL,1,21,26.0,2,11,7.43,13.0,52.38
 TS Rogers,"Manuka Oval, Canberra",BBL,1,18,25.0,0,7,8.33,25.0,38.89
-TS Rogers,Melbourne Cricket Ground,BBL,5,106,144.0,9,48,8.15,16.0,45.28
+TS Rogers,Melbourne Cricket Ground,BBL,6,130,178.0,9,57,8.22,19.78,43.85
 TS Rogers,Perth Stadium,BBL,5,121,158.0,10,51,7.83,15.8,42.15
 TS Rogers,Sydney Cricket Ground,BBL,6,114,209.0,2,27,11.0,104.5,23.68
 TS Rogers,Sydney Showground Stadium,BBL,3,66,91.0,3,23,8.27,30.33,34.85
@@ -66743,7 +66748,7 @@ W Peatfield,Kerava National Cricket Ground,T20I,3,60,49.0,6,33,4.9,8.17,55.0
 W Peatfield,King George V Sports Ground,T20I,4,78,80.0,5,35,6.15,16.0,44.87
 W Peatfield,Tikkurila Cricket Ground,T20I,2,42,33.0,3,24,4.71,11.0,57.14
 W Perchard,"Grainville, St Saviour",T20I,1,6,12.0,0,2,12.0,12.0,33.33
-W Prestwidge,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,4,75,112.0,6,24,8.96,18.67,32.0
+W Prestwidge,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,5,81,117.0,6,28,8.67,19.5,34.57
 W Prestwidge,"GMHBA Stadium, South Geelong, Victoria",BBL,1,12,22.0,0,5,11.0,22.0,41.67
 W Prestwidge,Melbourne Cricket Ground,BBL,1,6,13.0,0,2,13.0,13.0,33.33
 W Prestwidge,Perth Stadium,BBL,1,6,17.0,0,2,17.0,17.0,33.33
@@ -66768,7 +66773,7 @@ W Sutherland,"Junction Oval, Melbourne",BBL,1,24,20.0,1,10,5.0,20.0,41.67
 W Sutherland,Manuka Oval,BBL,1,18,27.0,1,5,9.0,27.0,27.78
 W Sutherland,"Manuka Oval, Canberra",BBL,1,18,20.0,0,7,6.67,20.0,38.89
 W Sutherland,"Manuka Oval, Canberra",ODI,1,3,5.0,0,1,10.0,5.0,33.33
-W Sutherland,Melbourne Cricket Ground,BBL,7,138,200.0,4,40,8.7,50.0,28.99
+W Sutherland,Melbourne Cricket Ground,BBL,8,162,228.0,5,44,8.44,45.6,27.16
 W Sutherland,Perth Stadium,BBL,4,92,132.0,6,36,8.61,22.0,39.13
 W Sutherland,"Simonds Stadium, South Geelong, Victoria",BBL,1,6,17.0,0,1,17.0,17.0,16.67
 W Sutherland,Sydney Cricket Ground,BBL,5,103,119.0,10,42,6.93,11.9,40.78
@@ -67715,7 +67720,7 @@ XC Bartlett,"Bellerive Oval, Hobart",BBL,2,48,74.0,7,17,9.25,10.57,35.42
 XC Bartlett,"Bellerive Oval, Hobart",ODI,1,42,66.0,1,17,9.43,66.0,40.48
 XC Bartlett,"Bellerive Oval, Hobart",T20I,2,43,55.0,2,16,7.67,27.5,37.21
 XC Bartlett,Brisbane Cricket Ground,BBL,6,103,145.0,7,34,8.45,20.71,33.01
-XC Bartlett,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,18,413,595.0,32,170,8.64,18.59,41.16
+XC Bartlett,"Brisbane Cricket Ground, Woolloongabba, Brisbane",BBL,19,437,628.0,34,176,8.62,18.47,40.27
 XC Bartlett,"Brisbane Cricket Ground, Woolloongabba, Brisbane",T20I,2,23,26.0,3,9,6.78,8.67,39.13
 XC Bartlett,Carrara Oval,BBL,5,102,164.0,3,36,9.65,54.67,35.29
 XC Bartlett,Carrara Oval,T20I,1,24,26.0,1,9,6.5,26.0,37.5
