@@ -4704,6 +4704,7 @@ A Zampa,T Stubbs,ODI,34,31.0,2,14,1,1,5.47,17.0,41.18
 A Zampa,T Stubbs,T20I,38,64.0,2,9,10,0,10.11,19.0,23.68
 A Zampa,TA Boult,ODI,10,7.0,1,7,1,0,4.2,10.0,70.0
 A Zampa,TAM Siriwardana,T20I,14,20.0,0,3,0,1,8.57,14.0,21.43
+A Zampa,TB Robinson,BBL,16,17.0,0,6,0,1,6.38,16.0,37.5
 A Zampa,TB Robinson,T20I,13,15.0,0,3,0,1,6.92,13.0,23.08
 A Zampa,TD Paine,BBL,16,27.0,0,4,2,1,10.12,16.0,25.0
 A Zampa,TF Rogers,BBL,18,22.0,0,3,2,0,7.33,18.0,16.67
@@ -4716,7 +4717,7 @@ A Zampa,TWM Latham,ODI,34,35.0,2,15,4,0,6.18,17.0,44.12
 A Zampa,Tamim Iqbal,ODI,14,13.0,0,4,1,0,5.57,14.0,28.57
 A Zampa,Towhid Hridoy,ODI,58,50.0,0,25,4,1,5.17,58.0,43.1
 A Zampa,Towhid Hridoy,T20I,22,34.0,0,6,4,1,9.27,22.0,27.27
-A Zampa,UT Khawaja,BBL,17,33.0,0,3,1,2,11.65,17.0,17.65
+A Zampa,UT Khawaja,BBL,21,35.0,0,5,1,2,10.0,21.0,23.81
 A Zampa,Umar Akmal,ODI,55,42.0,0,22,3,0,4.58,55.0,40.0
 A Zampa,Usman Khan,T20I,27,24.0,1,10,0,1,5.33,27.0,37.04
 A Zampa,V Kohli,IPL,16,33.0,0,2,3,2,12.38,16.0,12.5
@@ -16961,6 +16962,7 @@ B Stanlake,EJG Morgan,ODI,22,19.0,1,14,3,0,5.18,22.0,63.64
 B Stanlake,Fakhar Zaman,T20I,33,48.0,2,15,8,1,8.73,16.5,45.45
 B Stanlake,GJ Maxwell,BBL,12,16.0,0,5,2,0,8.0,12.0,41.67
 B Stanlake,Ghazi Ghori,ODI,10,11.0,0,5,2,0,6.6,10.0,50.0
+B Stanlake,HD Weibgen,BBL,10,7.0,1,5,0,0,4.2,10.0,50.0
 B Stanlake,HM Amla,IPL,10,14.0,0,2,2,0,8.4,10.0,20.0
 B Stanlake,Iftikhar Ahmed,T20I,13,12.0,0,5,1,0,5.54,13.0,38.46
 B Stanlake,J Avendano,BBL,12,20.0,0,4,2,1,10.0,12.0,33.33
@@ -17013,7 +17015,7 @@ B Stanlake,Shoaib Malik,T20I,13,6.0,0,7,0,0,2.77,13.0,53.85
 B Stanlake,TD Paine,BBL,19,13.0,0,13,1,0,4.11,19.0,68.42
 B Stanlake,TF Rogers,BBL,12,9.0,0,5,0,0,4.5,12.0,41.67
 B Stanlake,TLW Cooper,BBL,12,10.0,1,8,2,0,5.0,12.0,66.67
-B Stanlake,UT Khawaja,BBL,36,47.0,2,20,8,1,7.83,18.0,55.56
+B Stanlake,UT Khawaja,BBL,41,57.0,2,23,9,2,8.34,20.5,56.1
 B Stanlake,Umar Akmal,ODI,14,11.0,0,9,1,0,4.71,14.0,64.29
 B Stanlake,V Kohli,ODI,24,17.0,0,17,3,0,4.25,24.0,70.83
 B Stanlake,WG Bosisto,BBL,11,9.0,0,6,1,0,4.91,11.0,54.55
@@ -18453,7 +18455,7 @@ BJ Dwarshuis,HD Weibgen,BBL,13,12.0,1,6,1,0,5.54,13.0,46.15
 BJ Dwarshuis,HWR Cartwright,BBL,39,49.0,3,15,5,1,7.54,13.0,38.46
 BJ Dwarshuis,Hassan Khan,BBL,10,22.0,1,2,1,2,13.2,10.0,20.0
 BJ Dwarshuis,IA Cockbain,BBL,13,25.0,0,3,3,1,11.54,13.0,23.08
-BJ Dwarshuis,J Brown,BBL,24,48.0,2,8,3,4,12.0,12.0,33.33
+BJ Dwarshuis,J Brown,BBL,30,58.0,2,11,5,4,11.6,15.0,36.67
 BJ Dwarshuis,J Fraser-McGurk,BBL,23,54.0,2,4,5,3,14.09,11.5,17.39
 BJ Dwarshuis,J Overton,BBL,13,25.0,0,2,2,1,11.54,13.0,15.38
 BJ Dwarshuis,J Weatherald,BBL,37,30.0,3,25,2,1,4.86,12.33,67.57
@@ -18780,6 +18782,7 @@ BJ Webster,SR Hain,BBL,14,14.0,0,6,2,0,6.0,14.0,42.86
 BJ Webster,SR Harmer,Test,38,26.0,0,28,3,1,4.11,38.0,73.68
 BJ Webster,Shubman Gill,Test,23,2.0,1,21,0,0,0.52,23.0,91.3
 BJ Webster,T Bavuma,Test,85,33.0,0,67,5,0,2.33,85.0,78.82
+BJ Webster,TB Robinson,BBL,12,22.0,0,2,2,0,11.0,12.0,16.67
 BJ Webster,TM Head,BBL,15,16.0,0,7,1,1,6.4,15.0,46.67
 BJ Webster,Tanzid Hasan,Test,21,13.0,0,16,0,1,3.71,21.0,76.19
 BK Stroud,Adil Butt,T20I,14,17.0,0,6,1,0,7.29,14.0,42.86
@@ -21958,6 +21961,7 @@ CA Soper,Zeeshan Maqsood,ODI,18,13.0,0,11,1,0,4.33,18.0,61.11
 CA Soper,Zeeshan Maqsood,T20I,12,20.0,1,6,3,1,10.0,12.0,50.0
 CA Vidler,MS Chapman,BBL,10,17.0,0,4,0,2,10.2,10.0,40.0
 CA Vidler,O Davies,BBL,11,13.0,1,6,1,1,7.09,11.0,54.55
+CA Vidler,TH David,BBL,12,28.0,1,3,3,1,14.0,12.0,25.0
 CA Young,A Saud,ODI,10,3.0,0,7,0,0,1.8,10.0,70.0
 CA Young,AL Phehlukwayo,ODI,13,8.0,0,8,1,0,3.69,13.0,61.54
 CA Young,Adnan Mufti,ODI,10,3.0,0,8,0,0,1.8,10.0,80.0
@@ -23962,6 +23966,7 @@ CJ Jordan,HH Pandya,T20I,58,122.0,4,13,2,12,12.62,14.5,22.41
 CJ Jordan,HM Amla,ODI,16,21.0,1,7,3,0,7.88,16.0,43.75
 CJ Jordan,HM Amla,T20I,20,52.0,0,3,9,1,15.6,20.0,15.0
 CJ Jordan,HMRKB Herath,Test,23,11.0,0,20,2,0,2.87,23.0,86.96
+CJ Jordan,HT Dixon,BBL,11,14.0,1,4,2,0,7.64,11.0,36.36
 CJ Jordan,HV Patel,T20I,11,10.0,2,8,0,1,5.45,5.5,72.73
 CJ Jordan,HWR Cartwright,BBL,31,27.0,0,14,3,0,5.23,31.0,45.16
 CJ Jordan,Haider Ali,PSL,13,19.0,1,6,4,0,8.77,13.0,46.15
@@ -24115,11 +24120,12 @@ CJ Jordan,TK Curran,BBL,12,12.0,0,4,1,0,6.0,12.0,33.33
 CJ Jordan,TL Seifert,T20I,27,31.0,3,13,1,2,6.89,9.0,48.15
 CJ Jordan,TM Dilshan,ODI,71,64.0,4,33,6,0,5.41,17.75,46.48
 CJ Jordan,TM Head,ODI,13,18.0,1,4,3,0,8.31,13.0,30.77
+CJ Jordan,TS Rogers,BBL,13,18.0,1,5,3,0,8.31,13.0,38.46
 CJ Jordan,V Kohli,T20I,68,95.0,3,24,10,3,8.38,22.67,35.29
 CJ Jordan,V Kohli,Test,43,36.0,2,30,5,0,5.02,21.5,69.77
 CJ Jordan,V Shankar,IPL,10,10.0,0,4,1,0,6.0,10.0,40.0
 CJ Jordan,VR Aaron,Test,24,10.0,1,20,2,0,2.5,24.0,83.33
-CJ Jordan,W Sutherland,BBL,13,17.0,1,5,2,0,7.85,13.0,38.46
+CJ Jordan,W Sutherland,BBL,20,25.0,1,8,3,0,7.5,20.0,40.0
 CJ Jordan,Z Crawley,BBL,10,20.0,0,3,4,0,12.0,10.0,30.0
 CJ Langford,A Dowling,T20I,10,4.0,0,6,0,0,2.4,10.0,60.0
 CJ Langford,Ali Masood,T20I,10,6.0,0,7,0,0,3.6,10.0,70.0
@@ -40751,7 +40757,7 @@ H Kerr,NA McSweeney,BBL,25,25.0,0,5,1,0,6.0,25.0,20.0
 H Kerr,SE Marsh,BBL,19,16.0,2,11,1,1,5.05,9.5,57.89
 H Kerr,SS Eskinazi,BBL,10,14.0,0,3,2,0,8.4,10.0,30.0
 H Kerr,SW Billings,BBL,15,29.0,1,3,4,1,11.6,15.0,20.0
-H Kerr,W Sutherland,BBL,16,19.0,0,3,1,0,7.12,16.0,18.75
+H Kerr,W Sutherland,BBL,20,23.0,0,5,1,0,6.9,20.0,25.0
 H Kerr,Z Crawley,BBL,10,12.0,0,5,2,0,7.2,10.0,50.0
 H Khogiyani,A Mundra,T20I,12,24.0,0,6,4,1,12.0,12.0,50.0
 H Khogiyani,Awais Ahmad,T20I,10,19.0,0,3,2,1,11.4,10.0,30.0
@@ -49121,7 +49127,7 @@ J Edwards,FH Allen,BBL,13,34.0,0,1,2,3,15.69,13.0,7.69
 J Edwards,HD Weibgen,BBL,16,21.0,0,9,1,2,7.88,16.0,56.25
 J Edwards,HWR Cartwright,BBL,10,12.0,1,2,1,0,7.2,10.0,20.0
 J Edwards,J Brown,BBL,31,22.0,0,19,3,0,4.26,31.0,61.29
-J Edwards,J Fraser-McGurk,BBL,24,52.0,0,7,5,3,13.0,24.0,29.17
+J Edwards,J Fraser-McGurk,BBL,30,70.0,0,9,8,4,14.0,30.0,30.0
 J Edwards,JE Root,ODI,18,17.0,0,8,2,0,5.67,18.0,44.44
 J Edwards,JP Inglis,BBL,15,13.0,0,9,2,0,5.2,15.0,60.0
 J Edwards,LA Dawson,T20I,13,20.0,1,3,1,1,9.23,13.0,23.08
@@ -51522,7 +51528,8 @@ JD Cook,TM Head,BBL,11,11.0,1,5,1,0,6.0,11.0,45.45
 JD Davies,AJ Turner,BBL,10,18.0,0,2,1,1,10.8,10.0,20.0
 JD Davies,CJ Green,BBL,11,15.0,1,3,0,1,8.18,11.0,27.27
 JD Davies,CT Bancroft,BBL,12,28.0,1,1,0,3,14.0,12.0,8.33
-JD Davies,J Fraser-McGurk,BBL,16,45.0,0,4,4,4,16.88,16.0,25.0
+JD Davies,J Brown,BBL,11,13.0,2,4,0,1,7.09,5.5,36.36
+JD Davies,J Fraser-McGurk,BBL,21,58.0,0,5,5,5,16.57,21.0,23.81
 JD Davies,JM Coles,T20I,10,16.0,0,2,1,1,9.6,10.0,20.0
 JD Davies,M Labuschagne,BBL,12,14.0,1,4,2,0,7.0,12.0,33.33
 JD Davies,MP Stoinis,BBL,12,7.0,0,6,0,0,3.5,12.0,50.0
@@ -51531,6 +51538,7 @@ JD Davies,PD Salt,T20I,17,40.0,1,7,2,4,14.12,17.0,41.18
 JD Davies,SB Harper,BBL,18,13.0,1,7,0,0,4.33,18.0,38.89
 JD Davies,Shadab Khan,BBL,10,13.0,0,1,1,0,7.8,10.0,10.0
 JD Davies,TL Seifert,BBL,10,8.0,0,3,0,0,4.8,10.0,30.0
+JD Davies,W Sutherland,BBL,10,15.0,0,0,1,0,9.0,10.0,0.0
 JD Nel,A Bagai,ODI,11,9.0,0,4,0,0,4.91,11.0,36.36
 JD Nel,AB de Villiers,ODI,11,13.0,0,5,2,0,7.09,11.0,45.45
 JD Nel,AC Botha,ODI,11,11.0,0,7,2,0,6.0,11.0,63.64
@@ -71173,6 +71181,7 @@ M Heingo,Shakeel Ahmed,ODI,11,10.0,0,7,1,0,5.45,11.0,63.64
 M Heingo,Shayan Jahangir,ODI,10,8.0,0,3,0,0,4.8,10.0,30.0
 M Heingo,T de Zorzi,ODI,12,11.0,0,5,1,0,5.5,12.0,41.67
 M Heingo,Yasin Patel,ODI,11,5.0,0,9,1,0,2.73,11.0,81.82
+M Hennig,JR Philippe,BBL,11,18.0,0,2,2,0,9.82,11.0,18.18
 M Hill,A Chandel,T20I,23,13.0,2,14,0,0,3.39,11.5,60.87
 M Hill,A Kano,T20I,18,18.0,0,5,1,0,6.0,18.0,27.78
 M Hill,B Shanti,T20I,13,7.0,0,8,0,0,3.23,13.0,61.54
@@ -72062,11 +72071,11 @@ M Labuschagne,Asad Shafiq,Test,48,33.0,2,24,2,0,4.12,24.0,50.0
 M Labuschagne,Azhar Ali,Test,34,28.0,1,17,3,0,4.94,34.0,50.0
 M Labuschagne,BA Stokes,Test,43,24.0,0,28,1,1,3.35,43.0,65.12
 M Labuschagne,BJ Watling,Test,26,9.0,0,18,0,0,2.08,26.0,69.23
-M Labuschagne,BJ Webster,BBL,14,10.0,1,8,1,0,4.29,14.0,57.14
+M Labuschagne,BJ Webster,BBL,21,14.0,1,11,1,0,4.0,21.0,52.38
 M Labuschagne,BKG Mendis,ODI,28,33.0,0,9,2,1,7.07,28.0,32.14
 M Labuschagne,BKG Mendis,Test,14,2.0,1,12,0,0,0.86,14.0,85.71
 M Labuschagne,BM Duckett,ODI,12,11.0,2,2,0,0,5.5,6.0,16.67
-M Labuschagne,BR McDermott,BBL,10,11.0,1,2,1,0,6.6,10.0,20.0
+M Labuschagne,BR McDermott,BBL,15,16.0,1,3,1,0,6.4,15.0,20.0
 M Labuschagne,Babar Azam,ODI,17,18.0,0,5,1,0,6.35,17.0,29.41
 M Labuschagne,Babar Azam,Test,75,58.0,0,44,6,1,4.64,75.0,58.67
 M Labuschagne,Bilal Asif,Test,17,17.0,1,11,1,1,6.0,17.0,64.71
@@ -72118,7 +72127,7 @@ M Labuschagne,T Chanderpaul,Test,13,6.0,0,9,0,0,2.77,13.0,69.23
 M Labuschagne,T Stubbs,ODI,14,10.0,0,4,0,0,4.29,14.0,28.57
 M Labuschagne,TA Blundell,Test,18,11.0,1,14,2,0,3.67,18.0,77.78
 M Labuschagne,TD Astle,Test,20,14.0,0,15,3,0,4.2,20.0,75.0
-M Labuschagne,TH David,BBL,10,6.0,0,7,1,0,3.6,10.0,70.0
+M Labuschagne,TH David,BBL,14,10.0,0,8,1,0,4.29,14.0,57.14
 M Labuschagne,V Kohli,Test,12,20.0,0,3,3,0,10.0,12.0,25.0
 M Labuschagne,WG Jacks,Test,16,14.0,0,9,0,1,5.25,16.0,56.25
 M Labuschagne,Yasir Shah,Test,75,47.0,0,48,3,1,3.76,75.0,64.0
@@ -92563,6 +92572,7 @@ NT Ellis,GJ Maxwell,BBL,15,18.0,1,9,2,0,7.2,15.0,60.0
 NT Ellis,GS Sandhu,BBL,13,14.0,2,5,1,0,6.46,6.5,38.46
 NT Ellis,Ghazi Ghori,ODI,18,15.0,1,9,2,0,5.0,18.0,50.0
 NT Ellis,H Klaasen,ODI,22,27.0,0,5,1,1,7.36,22.0,22.73
+NT Ellis,HD Weibgen,BBL,15,37.0,0,2,6,1,14.8,15.0,13.33
 NT Ellis,HE van der Dussen,ODI,22,18.0,0,12,0,1,4.91,22.0,54.55
 NT Ellis,HH Pandya,ODI,12,7.0,1,9,1,0,3.5,12.0,75.0
 NT Ellis,HWR Cartwright,BBL,48,56.0,2,19,4,1,7.0,24.0,39.58
@@ -92652,7 +92662,7 @@ NT Ellis,TP Alsop,BBL,10,15.0,1,3,2,0,9.0,10.0,30.0
 NT Ellis,Tilak Varma,T20I,16,26.0,0,3,1,1,9.75,16.0,18.75
 NT Ellis,Towhid Hridoy,ODI,21,7.0,0,15,0,0,2.0,21.0,71.43
 NT Ellis,Towhid Hridoy,T20I,18,26.0,0,6,0,2,8.67,18.0,33.33
-NT Ellis,UT Khawaja,BBL,28,45.0,1,10,5,2,9.64,28.0,35.71
+NT Ellis,UT Khawaja,BBL,33,51.0,1,12,5,2,9.27,33.0,36.36
 NT Ellis,V Kohli,ODI,38,39.0,1,15,5,0,6.16,38.0,39.47
 NT Ellis,VR Iyer,IPL,20,35.0,0,4,4,1,10.5,20.0,20.0
 NT Ellis,W Madhevere,ODI,18,14.0,1,11,2,0,4.67,18.0,61.11
@@ -113232,15 +113242,15 @@ SA Abbott,HC Brook,ODI,28,36.0,0,10,4,1,7.71,28.0,35.71
 SA Abbott,HE van der Dussen,ODI,21,6.0,1,18,1,0,1.71,21.0,85.71
 SA Abbott,HH Pandya,ODI,42,61.0,1,16,6,2,8.71,42.0,38.1
 SA Abbott,HR Walsh,ODI,13,7.0,1,8,0,0,3.23,13.0,61.54
-SA Abbott,HT Dixon,BBL,13,21.0,0,6,2,1,9.69,13.0,46.15
+SA Abbott,HT Dixon,BBL,15,23.0,0,6,2,1,9.2,15.0,40.0
 SA Abbott,HWR Cartwright,BBL,43,63.0,1,15,7,2,8.79,43.0,34.88
 SA Abbott,IA Cockbain,BBL,12,25.0,1,4,2,2,12.5,12.0,33.33
 SA Abbott,IR Bell,BBL,13,21.0,0,4,2,1,9.69,13.0,30.77
 SA Abbott,Imam-ul-Haq,ODI,33,40.0,0,11,3,1,7.27,33.0,33.33
 SA Abbott,Irfan Khan,ODI,11,5.0,0,7,0,0,2.73,11.0,63.64
 SA Abbott,J Botha,BBL,18,27.0,0,5,2,1,9.0,18.0,27.78
-SA Abbott,J Brown,BBL,31,33.0,1,20,2,3,6.39,31.0,64.52
-SA Abbott,J Fraser-McGurk,BBL,14,26.0,2,6,4,1,11.14,7.0,42.86
+SA Abbott,J Brown,BBL,37,53.0,2,22,2,6,8.59,18.5,59.46
+SA Abbott,J Fraser-McGurk,BBL,18,28.0,2,8,4,1,9.33,9.0,44.44
 SA Abbott,J Liyanage,ODI,26,25.0,1,18,2,2,5.77,26.0,69.23
 SA Abbott,J Weatherald,BBL,12,8.0,1,5,0,0,4.0,12.0,41.67
 SA Abbott,JA Burns,BBL,12,11.0,1,5,0,0,5.5,12.0,41.67
@@ -113324,7 +113334,7 @@ SA Abbott,Towhid Hridoy,ODI,12,11.0,0,5,1,0,5.5,12.0,41.67
 SA Abbott,UT Khawaja,BBL,13,24.0,2,5,2,1,11.08,6.5,38.46
 SA Abbott,V Kohli,ODI,28,24.0,0,12,2,0,5.14,28.0,42.86
 SA Abbott,V Kohli,T20I,10,23.0,0,0,1,1,13.8,10.0,0.0
-SA Abbott,W Sutherland,BBL,12,14.0,0,3,1,0,7.0,12.0,25.0
+SA Abbott,W Sutherland,BBL,13,15.0,0,3,1,0,6.92,13.0,23.08
 SA Abbott,WG Jacks,ODI,41,49.0,0,18,6,1,7.17,41.0,43.9
 SA Ahmad,A Sarma,T20I,14,11.0,0,6,1,0,4.71,14.0,42.86
 SA Ahmad,C Bogdanos,T20I,13,15.0,0,4,2,0,6.92,13.0,30.77
@@ -115354,8 +115364,8 @@ SH Johnson,MR Marsh,IPL,14,30.0,0,5,3,2,12.86,14.0,35.71
 SH Johnson,MS Wade,BBL,10,17.0,1,4,3,0,10.2,10.0,40.0
 SH Johnson,MW Short,BBL,19,41.0,1,7,3,3,12.95,19.0,36.84
 SH Johnson,N Pooran,IPL,16,19.0,0,9,2,1,7.12,16.0,56.25
-SH Johnson,NR Hobson,BBL,13,23.0,0,3,0,2,10.62,13.0,23.08
-SH Johnson,Nikhil Chaudhary,BBL,14,23.0,0,3,4,0,9.86,14.0,21.43
+SH Johnson,NR Hobson,BBL,20,33.0,0,5,1,2,9.9,20.0,25.0
+SH Johnson,Nikhil Chaudhary,BBL,22,38.0,0,5,6,0,10.36,22.0,22.73
 SH Johnson,RD Rickelton,IPL,11,13.0,0,7,1,1,7.09,11.0,63.64
 SH Johnson,RR Hendricks,T20I,17,23.0,1,6,2,1,8.12,17.0,35.29
 SH Johnson,SA Abbott,BBL,13,12.0,1,7,2,0,5.54,13.0,53.85
@@ -130856,7 +130866,8 @@ TK Curran,AT Carey,ODI,38,18.0,0,23,1,0,2.84,38.0,60.53
 TK Curran,Agha Salman,PSL,10,17.0,0,4,2,1,10.2,10.0,40.0
 TK Curran,Asif Ali,ODI,14,26.0,0,1,2,1,11.14,14.0,7.14
 TK Curran,B Fernando,ODI,17,20.0,1,10,4,0,7.06,17.0,58.82
-TK Curran,BR McDermott,BBL,23,27.0,1,8,3,0,7.04,23.0,34.78
+TK Curran,BJ Webster,BBL,14,28.0,1,5,1,3,12.0,14.0,35.71
+TK Curran,BR McDermott,BBL,30,32.0,2,11,3,0,6.4,15.0,36.67
 TK Curran,Babar Azam,ODI,37,36.0,1,18,4,0,5.84,37.0,48.65
 TK Curran,Babar Azam,PSL,17,24.0,0,6,4,0,8.47,17.0,35.29
 TK Curran,Babar Azam,T20I,35,39.0,1,12,4,0,6.69,35.0,34.29
@@ -130938,7 +130949,7 @@ TK Curran,Mohammad Rizwan,T20I,10,14.0,0,2,2,0,8.4,10.0,20.0
 TK Curran,N Dickwella,ODI,22,20.0,1,10,2,0,5.45,22.0,45.45
 TK Curran,NA McSweeney,BBL,13,15.0,1,5,2,0,6.92,13.0,38.46
 TK Curran,NLTC Perera,ODI,16,17.0,1,5,0,1,6.38,16.0,31.25
-TK Curran,NT Ellis,BBL,11,15.0,1,3,0,1,8.18,11.0,27.27
+TK Curran,NT Ellis,BBL,13,17.0,1,3,0,1,7.85,13.0,23.08
 TK Curran,PR Stirling,ODI,25,17.0,1,11,0,0,4.08,25.0,44.0
 TK Curran,PSP Handscomb,BBL,20,31.0,1,7,4,1,9.3,20.0,35.0
 TK Curran,PVD Chameera,ODI,16,7.0,0,12,1,0,2.62,16.0,75.0
@@ -132056,7 +132067,7 @@ TS Rogers,DA Warner,BBL,20,33.0,0,9,4,1,9.9,20.0,45.0
 TS Rogers,DJM Short,BBL,11,16.0,1,5,2,0,8.73,11.0,45.45
 TS Rogers,GJ Maxwell,BBL,22,40.0,0,9,2,3,10.91,22.0,40.91
 TS Rogers,HWR Cartwright,BBL,29,46.0,2,11,3,3,9.52,14.5,37.93
-TS Rogers,J Edwards,BBL,15,29.0,0,7,4,1,11.6,15.0,46.67
+TS Rogers,J Edwards,BBL,20,39.0,0,9,4,2,11.7,20.0,45.0
 TS Rogers,J Weatherald,BBL,35,30.0,0,17,3,0,5.14,35.0,48.57
 TS Rogers,JC Buttler,BBL,11,34.0,0,2,1,4,18.55,11.0,18.18
 TS Rogers,JJ Bazley,BBL,10,8.0,1,3,0,0,4.8,10.0,30.0
@@ -132064,7 +132075,7 @@ TS Rogers,JJ Peirson,BBL,21,42.0,0,4,4,2,12.0,21.0,19.05
 TS Rogers,JM Clarke,BBL,13,26.0,1,5,0,3,12.0,13.0,38.46
 TS Rogers,JM Vince,BBL,22,29.0,1,5,2,0,7.91,22.0,22.73
 TS Rogers,JP Inglis,BBL,20,29.0,1,7,3,1,8.7,20.0,35.0
-TS Rogers,JR Philippe,BBL,29,57.0,1,6,7,2,11.79,29.0,20.69
+TS Rogers,JR Philippe,BBL,33,61.0,1,9,8,2,11.09,33.0,27.27
 TS Rogers,JW Wells,BBL,16,22.0,0,3,1,0,8.25,16.0,18.75
 TS Rogers,KR Patterson,BBL,34,56.0,0,14,10,1,9.88,34.0,41.18
 TS Rogers,LD Pfeffer,BBL,10,10.0,0,6,2,0,6.0,10.0,60.0
@@ -132080,7 +132091,7 @@ TS Rogers,NA McSweeney,BBL,12,7.0,0,6,0,0,3.5,12.0,50.0
 TS Rogers,NJ Maddinson,BBL,15,18.0,1,7,3,0,7.2,15.0,46.67
 TS Rogers,NR Hobson,BBL,12,10.0,3,6,1,0,5.0,4.0,50.0
 TS Rogers,NT Ellis,BBL,16,18.0,0,7,0,1,6.75,16.0,43.75
-TS Rogers,O Davies,BBL,10,31.0,0,2,4,2,18.6,10.0,20.0
+TS Rogers,O Davies,BBL,13,39.0,0,3,6,2,18.0,13.0,23.08
 TS Rogers,RR Rossouw,BBL,12,23.0,1,7,2,2,11.5,12.0,58.33
 TS Rogers,SD Hope,BBL,11,19.0,0,5,2,1,10.36,11.0,45.45
 TS Rogers,SE Marsh,BBL,28,55.0,1,7,7,2,11.79,28.0,25.0
@@ -136813,10 +136824,11 @@ W Sutherland,DT Christian,BBL,11,8.0,1,6,1,0,4.36,11.0,54.55
 W Sutherland,FH Allen,BBL,13,18.0,1,6,3,0,8.31,13.0,46.15
 W Sutherland,GJ Maxwell,BBL,27,53.0,0,9,1,6,11.78,27.0,33.33
 W Sutherland,HWR Cartwright,BBL,11,21.0,0,3,4,0,11.45,11.0,27.27
-W Sutherland,JC Silk,BBL,16,14.0,1,7,1,0,5.25,16.0,43.75
+W Sutherland,J Edwards,BBL,18,27.0,2,4,3,0,9.0,9.0,22.22
+W Sutherland,JC Silk,BBL,19,17.0,1,7,1,0,5.37,19.0,36.84
 W Sutherland,JM Vince,BBL,27,22.0,3,15,2,0,4.89,9.0,55.56
 W Sutherland,JP Inglis,BBL,27,31.0,2,14,3,1,6.89,13.5,51.85
-W Sutherland,JR Philippe,BBL,41,59.0,6,15,6,0,8.63,6.83,36.59
+W Sutherland,JR Philippe,BBL,47,70.0,6,15,7,0,8.94,7.83,31.91
 W Sutherland,JW Wells,BBL,11,15.0,0,4,1,1,8.18,11.0,36.36
 W Sutherland,KU Carty,ODI,13,12.0,0,6,0,1,5.54,13.0,46.15
 W Sutherland,MC Henriques,BBL,22,25.0,0,6,2,0,6.82,22.0,27.27
@@ -138743,9 +138755,9 @@ XC Bartlett,AT Carey,BBL,14,22.0,0,3,1,1,9.43,14.0,21.43
 XC Bartlett,Abhishek Sharma,T20I,36,63.0,0,12,5,3,10.5,36.0,33.33
 XC Bartlett,BJ Bennett,ODI,21,29.0,0,11,4,1,8.29,21.0,52.38
 XC Bartlett,BJ McMullen,T20I,12,9.0,1,8,1,0,4.5,12.0,66.67
-XC Bartlett,BJ Webster,BBL,17,30.0,0,4,3,1,10.59,17.0,23.53
+XC Bartlett,BJ Webster,BBL,20,33.0,0,4,3,1,9.9,20.0,20.0
 XC Bartlett,BM Duckett,ODI,29,31.0,1,17,5,0,6.41,29.0,58.62
-XC Bartlett,BR McDermott,BBL,22,39.0,1,8,1,4,10.64,22.0,36.36
+XC Bartlett,BR McDermott,BBL,24,40.0,1,9,1,4,10.0,24.0,37.5
 XC Bartlett,C Connolly,BBL,21,35.0,1,9,4,1,10.0,21.0,42.86
 XC Bartlett,CA Lynn,BBL,21,47.0,1,5,4,3,13.43,21.0,23.81
 XC Bartlett,CJ Green,BBL,13,24.0,2,4,4,0,11.08,6.5,30.77
@@ -138785,9 +138797,9 @@ XC Bartlett,Mohammad Rizwan,T20I,11,2.0,1,9,0,0,1.09,11.0,81.82
 XC Bartlett,Mosaddek Hossain,ODI,24,28.0,0,8,2,0,7.0,24.0,33.33
 XC Bartlett,N Rana,IPL,12,44.0,1,1,6,3,22.0,12.0,8.33
 XC Bartlett,NJ Maddinson,BBL,20,53.0,0,5,8,2,15.9,20.0,25.0
-XC Bartlett,NR Hobson,BBL,23,45.0,1,7,2,4,11.74,23.0,30.43
+XC Bartlett,NR Hobson,BBL,25,47.0,2,8,2,4,11.28,12.5,32.0
 XC Bartlett,Nazmul Hossain Shanto,ODI,36,35.0,0,23,6,0,5.83,36.0,63.89
-XC Bartlett,Nikhil Chaudhary,BBL,13,18.0,1,3,1,0,8.31,13.0,23.08
+XC Bartlett,Nikhil Chaudhary,BBL,17,27.0,1,3,2,0,9.53,17.0,17.65
 XC Bartlett,P Nissanka,T20I,10,17.0,0,5,2,1,10.2,10.0,50.0
 XC Bartlett,PD Salt,BBL,13,13.0,1,6,1,0,6.0,13.0,46.15
 XC Bartlett,Q de Kock,IPL,16,26.0,1,3,2,1,9.75,16.0,18.75
